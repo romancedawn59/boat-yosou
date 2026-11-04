@@ -140,7 +140,7 @@ A_, B_, C_ = PERM3.T
 # 実際の進入コース・STを学習用に付ける
 act_st = hist[["race_id", "lane", "course", "st_time"]].drop_duplicates(["race_id", "lane"])
 df = df.merge(act_st, on=["race_id", "lane"], how="left")
-df = df[df["race_id"].isin(LED)].sort_values(["race_id", "lane"]).reset_index(drop=True)
+df = df.sort_values(["race_id", "lane"]).reset_index(drop=True)
 df["course"] = df["course"].fillna(df["lane"]).astype(int)
 ST_MED = float(df.loc[df["date"] < "2026-07-01", "st_time"].clip(0, .5).median())
 SD_MED = float(df.loc[df["date"] < "2026-07-01", "st_std10"].median())
@@ -200,7 +200,7 @@ def eval_tri(tri, act):
 
 recs = []
 for start, end in LBLOCKS:
-    te = df[(df["date"] >= start) & (df["date"] <= end)].reset_index(drop=True)
+    te = df[(df["date"] >= start) & (df["date"] <= end) & df["race_id"].isin(LED)].reset_index(drop=True)
     tr = df[df["date"] < start]
     rids = te["race_id"].values[::6]; n = len(rids)
     if n == 0:
