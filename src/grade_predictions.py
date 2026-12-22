@@ -14,7 +14,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 import db
-from config import DB_PATH, JST, PROJECT_DIR, VENUE_NAMES, jst_today
+from config import DB_PATH, JST, PROJECT_DIR, PURCHASE_RECORD_SINCE, VENUE_NAMES, jst_today
 
 SITE_DIR = PROJECT_DIR / "reports" / "site"
 DATA_DIR = SITE_DIR / "data"
@@ -30,6 +30,9 @@ PREDICTOR_LABELS = {
     "ken_extra": "ken 推奨外(自己判断)",
     "ken_jun": "ken 要注目(観測・購入なし)",
 }
+
+RECOMMENDED = ("本命", "超混戦")           # 推奨(購入対象)のラベル
+NO_RECORD_REASON = "購入記録なし(紙上)"
 
 
 def _zero():
@@ -52,6 +55,19 @@ def load_purchase_gaps() -> list:
     return []
 
 
+def load_purchases() -> list:
+    """配信プランどおりに買ったレースの記録(docs/data/purchases.json)。
+
+    形式: {"date": "2026-09-18", "venue": "江戸川", "race_no": 6, "source": "本人申告"}
+    買い目と金額はpicksのプランから計算する。プランを変えて買った分は
+    extra_purchases.jsonに書く。PURCHASE_RECORD_SINCE以降はここに無ければ未購入扱い。
+    """
+    path = DATA_DIR / "purchases.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return []
+
+
 def load_extra_purchases() -> list:
     """推奨外に自己判断で買ったレースの記録(docs/data/extra_purchases.json)。
 
@@ -59,6 +75,9 @@ def load_extra_purchases() -> list:
            "stake": 2000, "ret": 5000, "note": "自己判断"}
     推奨レースは買い目が分かるので払戻を自動計算するが、こちらは買い目が不明なため
     投資額と払戻額をケンさんの報告どおりに記録する(ret=0なら全外れ)。
+    当たりは "lines": [{"label": "3連複 1=2=3（200円）", "payout": 1000}] も書く
+    (確定申告で当たり券の購入額を引くため。無い場合は購入額0円として集計される)。
+    レースが特定できない場合はrace_noをnullにする。
     実キャッシュ(ken_jissai)に合算し、内訳をken_extraで別に持つ。
     """
     path = DATA_DIR / "extra_purchases.json"
@@ -91,15 +110,40 @@ def gap_reason(race: dict, gaps: list) -> str | None:
     return None
 
 
+def is_recorded(race: dict, purchases: list) -> bool:
+    """購入記録(purchases.json)にあるレースか"""
+    return any(p["date"] == race["_date"] and p["race_no"] == race["race_no"]
+               and p["venue"] == VENUE_NAMES.get(race["venue_code"]) for p in purchases)
+
+
+def actual_status(race: dict, gaps: list, purchases: list) -> tuple[list[str], str | None]:
+    """(実際側で加算するキー, 推奨レースを買っていない場合の理由)を返す。
+
+    推奨レース(本命/超混戦)の購入はken_jissaiだけ、それ以外のプラン購入は
+    自己判断なのでken_extraにも載せる。
+    """
+    recommended = race["shobusho"] in RECOMMENDED
+    if race["_date"] >= PURCHASE_RECORD_SINCE:
+        if is_recorded(race, purchases):
+            return ["ken_jissai"] if recommended else ["ken_jissai", "ken_extra"], None
+        return [], (gap_reason(race, gaps) or NO_RECORD_REASON) if recommended else None
+    if not recommended:
+        return [], None
+    reason = gap_reason(race, gaps)
+    return (["ken_jissai"], None) if reason is None else ([], reason)
+
+
 def grade_day(picks: dict, conn) -> tuple[dict, list] | tuple[None, list]:
     """1日分のpicksを採点。(集計, 取りこぼし明細)。結果未確定ならNone。
 
     理想=本命/超混戦の全レース(ken_hon/ken_konsen)。買う買わないと無関係の固定値。
     実際=実キャッシュ(ken_jissai)。推奨レースのうち買えた分+推奨外の自己判断買い
     (ken_extra)の合算。買えなかった分は取りこぼしとして理由つきで返す。
-    既定は「言及がなければ推奨どおり買った」(ユーザー運用・2026-07-21確認)。
+    PURCHASE_RECORD_SINCEより前の既定は「言及がなければ推奨どおり買った」
+    (ユーザー運用・2026-07-21確認)、以降は「記録がなければ買っていない」。
     """
     gaps_log = load_purchase_gaps()
+    purchases = load_purchases()
     day = {k: _zero() for k in PREDICTOR_LABELS}
     gap_detail = []
     graded_races = 0
@@ -134,17 +178,14 @@ def grade_day(picks: dict, conn) -> tuple[dict, list] | tuple[None, list]:
                 else ["ken_konsen"] if race["shobusho"] == "超混戦"
                 else ["ken_jun"] if race["shobusho"] in ("準", "要注目") else []
             )
-            reason = None
-            if race["shobusho"] in ("本命", "超混戦"):
-                reason = gap_reason(race, gaps_log)
-                if reason is None:
-                    keys.append("ken_jissai")  # 実際に買えたレース
-                else:
-                    gap_detail.append({
-                        "venue": VENUE_NAMES.get(race["venue_code"]),
-                        "race_no": race["race_no"], "reason": reason,
-                        "stake": stake, "ret": ret,  # 理想上の収支(買えていたら)
-                    })
+            actual_keys, reason = actual_status(race, gaps_log, purchases)
+            keys += actual_keys
+            if reason is not None:
+                gap_detail.append({
+                    "venue": VENUE_NAMES.get(race["venue_code"]),
+                    "race_no": race["race_no"], "reason": reason,
+                    "stake": stake, "ret": ret,  # 理想上の収支(買えていたら)
+                })
             for key in keys:
                 s = day[key]
                 s["races"] += 1
@@ -179,13 +220,28 @@ def _chaku(payout: dict) -> str:
     return "?"
 
 
+def _extra_hit(extra: dict, conn) -> dict:
+    """推奨外の自己判断買いの的中明細(成績ページと確定申告の集計用)"""
+    code = next((c for c, name in VENUE_NAMES.items() if name == extra["venue"]), None)
+    chaku = "?"
+    if code and extra.get("race_no"):
+        rid = db.make_race_id(extra["date"], code, extra["race_no"])
+        chaku = _chaku({(bt, comb): None for bt, comb in conn.execute(
+            "SELECT bet_type, combination FROM payouts WHERE race_id = ?", (rid,))})
+    return {"date": extra["date"], "venue": extra["venue"], "race_no": extra.get("race_no"),
+            "chaku": chaku, "stake": int(extra["stake"]), "ret": int(extra["ret"]),
+            "lines": extra.get("lines")
+            or [{"label": "自己判断(買い目の内訳なし)", "payout": int(extra["ret"])}]}
+
+
 def collect_hits(picks: dict, conn, day_iso: str) -> dict:
-    gaps_log = load_purchase_gaps()
     """1日分のpicksから、各予想者が「的中した(払戻があった)」レースの明細を集める。
 
     返り値: {predictor_key: [ {date,venue,race_no,chaku,stake,ret,lines:[{label,payout}]} ]}
     A/B/Cは各点100円換算、kenはポートフォリオ実額で払戻を計算する。
     """
+    gaps_log = load_purchase_gaps()
+    purchases = load_purchases()
     hits = {k: [] for k in PREDICTOR_LABELS}
 
     for race in picks["races"]:
@@ -238,10 +294,15 @@ def collect_hits(picks: dict, conn, day_iso: str) -> dict:
                        else "ken_jun" if race["shobusho"] in ("準", "要注目") else None)
                 if sub:
                     hits[sub].append(detail)
-                if sub in ("ken_hon", "ken_konsen"):
-                    race["_date"] = day_iso
-                    if gap_reason(race, gaps_log) is None:
-                        hits["ken_jissai"].append(detail)  # 実際に買えた的中
+                race["_date"] = day_iso
+                for key in actual_status(race, gaps_log, purchases)[0]:
+                    hits[key].append(detail)  # 実際に買った的中
+
+    for e in load_extra_purchases():
+        if e.get("date") == day_iso and int(e.get("ret", 0)):
+            detail = _extra_hit(e, conn)
+            hits["ken_jissai"].append(detail)
+            hits["ken_extra"].append(detail)
 
     return hits
 
@@ -376,7 +437,8 @@ def render_stats(ledger: list) -> str:
     {gap_detail_rows}
   </table>
   <p class="note">メンテナンスは自動判定。寝坊・クリックミス等はケンさんの報告で記録
-  (docs/data/purchase_gaps.json)。買えなかったレースは実際の成績・税集計に入らない。</p>
+  (docs/data/purchase_gaps.json)。{PURCHASE_RECORD_SINCE}以降は購入記録がある分だけを
+  実際に数える(docs/data/purchases.json)。買えなかったレースは実際の成績・税集計に入らない。</p>
 </div>"""
     else:
         gap_html = ""

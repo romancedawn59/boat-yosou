@@ -53,6 +53,11 @@ PURCHASE_BLACKOUTS = [
     ("2026-07-19 21:00:00", "2026-07-20 12:30:00"),
 ]
 
+# この日以降の「実際」は、購入記録(docs/data/purchases.json・extra_purchases.json)が
+# ある分だけを数える(2026-12-22ケンさん承認)。それより前は「言及がなければ推奨どおり
+# 買った」。紙上運用の日を実購入として計上し、確定申告の集計が過大になっていたため。
+PURCHASE_RECORD_SINCE = "2026-08-11"
+
 
 def is_buyable(deadline_time) -> bool:
     """締切がメンテナンス等の購入不可窓に入っていないか。締切不明は安全側でFalse"""
