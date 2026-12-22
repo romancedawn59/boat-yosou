@@ -1,0 +1,1 @@
+{"declared": "2026-12-23", "name": "W2 強風時の市場の歪み(3号艇割安・1号艇割高)", "type": "market_bias", "start": "2027-01-01", "end": "2027-06-30", "wind_source": "同じ場・同じ日の1つ前のレース番号の races.wind_speed_m", "strong_wind_m": 5, "metric": "(3号艇単勝の回収率 強風−弱風) − (1号艇単勝の回収率 強風−弱風)", "pass_over_pt": 11, "reject_at_or_below_pt": 0, "min_strong_races": 2500, "extend": false, "purchase": false}
