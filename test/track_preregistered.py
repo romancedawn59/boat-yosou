@@ -6,6 +6,7 @@
 test/preregistered.jsonl に宣言した買い方を、宣言日以降の本番配信picks JSONだけで採点する。
 宣言の追加は1行足してコミットする(gitの履歴が「結果を見る前に宣言した」証拠になる)。
 既存の行は書き換えない。
+配信前に締切が過ぎていたレースは買えないので採点しない(2026-12-23・src/publish_time.py)。
 判定の目安: 50R以上で 回収率100%超かつ的中3本以上 → 昇格候補 / 50R以上で的中0〜1本 → 打ち切り。
 """
 import glob
@@ -14,11 +15,15 @@ import os
 import sqlite3
 import sys
 from collections import defaultdict
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "src"))
+from publish_time import load_publish_times, mark_late  # noqa: E402
 from validation_kit import wilson  # noqa: E402
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = Path(r"Y:\マイドライブ\boat\docs\data")
 decls = [json.loads(x) for x in open(os.path.join(HERE, "preregistered.jsonl"), encoding="utf-8")
          if x.strip()]
 start = min(d["declared"] for d in decls)
@@ -36,14 +41,22 @@ for rid, lane, ao, st in conn.execute(
         "LEFT JOIN results res ON res.race_id=e.race_id AND res.lane=e.lane "
         "WHERE r.date>=?", (start,)):
     fin[rid][lane] = (ao, st)
+deadlines = dict(conn.execute("SELECT race_id, deadline_time FROM races WHERE date>=?", (start,)))
 conn.close()
+publish_times = load_publish_times(DATA_DIR)
 
+late = 0
 agg = {d["name"]: [0, 0, 0, 0] for d in decls}   # R, 的中, 投資, 回収
-for path in sorted(glob.glob(r"Y:\マイドライブ\boat\docs\data\picks_2026-*.json")):
+for path in sorted(glob.glob(str(DATA_DIR / "picks_*.json"))):
     day = os.path.basename(path)[6:16]
     if day < start:
         continue
-    for r in json.load(open(path, encoding="utf-8"))["races"]:
+    picks = json.load(open(path, encoding="utf-8"))
+    mark_late(picks, deadlines, publish_times)
+    for r in picks["races"]:
+        if r["_late"]:
+            late += 1
+            continue
         rid, f = r["race_id"], fin.get(r["race_id"])
         if not r.get("ranked") or len(r["ranked"]) < 6 or rid not in pay or not f \
                 or sum(1 for v in f.values() if v[0] is not None) < 3:
@@ -66,7 +79,7 @@ for path in sorted(glob.glob(r"Y:\マイドライブ\boat\docs\data\picks_2026-*
             a[2] += d["yen"]
             a[3] += got
 
-print(f"事前宣言の紙上採点(宣言日 {start} 以降の本番配信だけ)")
+print(f"事前宣言の紙上採点(宣言日 {start} 以降の本番配信だけ。配信前に締切が過ぎた{late}Rは除外)")
 print(f"{'宣言した買い方':<44}{'R数':>5}{'的中':>5}{'発生確率(90%幅)':>20}{'回収率':>8}{'損益':>10}  判定")
 for d in decls:
     n, h, st, rt = agg[d["name"]]

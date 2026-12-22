@@ -33,6 +33,7 @@ from config import (
 from downloader import download_day
 from features import FEATURE_COLUMNS, build_program_features
 from parser_b import parse_program
+from publish_time import now_text
 
 SITE_DIR = PROJECT_DIR / "reports" / "site"
 
@@ -1140,11 +1141,14 @@ def render_shopping_page(d: date, races: list[dict],
 def _picks_json(d: date, races: list[dict]) -> dict:
     return {
         "date": d.isoformat(),
+        # 配信前に締切が過ぎたレースを採点から外すための時刻(publish_time.py)
+        "published_at": now_text(),
         "races": [
             {
                 "race_id": r["race_id"],
                 "venue_code": r["venue_code"],
                 "race_no": r["race_no"],
+                "deadline": r["deadline"],
                 "confidence": r["bets"]["confidence"],
                 "shobusho": r.get("shobusho"),
                 "buyable": r.get("buyable", True),

@@ -5,6 +5,7 @@
 
 - A/B/Cは各点100円の均等買いとして採点(通算成績の見える化用)
 - 予想屋kenはポートフォリオの実額で採点(全レース、本命/超混戦/要注目の内訳つき)
+- 配信前に締切が過ぎていたレースは買えないので成績から外し、lateに別記する
 - 結果は docs用の ledger.json に日次追記(再実行時は同日を上書き=冪等)
 - stats.html(通算成績ページ)を再生成する
 """
@@ -16,6 +17,7 @@ from typing import Sequence
 
 import db
 from config import DB_PATH, JST, PROJECT_DIR, PURCHASE_RECORD_SINCE, VENUE_NAMES, jst_today
+from publish_time import load_publish_times, mark_late
 
 SITE_DIR = PROJECT_DIR / "reports" / "site"
 DATA_DIR = SITE_DIR / "data"
@@ -99,10 +101,10 @@ def gap_reason(race: dict, gaps: list) -> str | None:
         if g.get("date") != race.get("_date"):
             continue
         if "before" in g:
-            # 締切時刻はpicks JSONに入っていないため採点時にDBから補う(_deadline)。
+            # 締切時刻は採点時に付ける(_mark_late)。
             # ここが空のままだと時刻指定の一括除外が黙って無効化され、買っていない
             # レースが実キャッシュに混ざる(2026-07-20に実際に起きた事故)
-            deadline = race.get("_deadline") or race.get("deadline") or ""
+            deadline = race.get("_deadline") or ""
             if deadline and deadline[11:16] < g["before"]:
                 return g.get("reason", "理由不明")
         elif (g.get("venue") == VENUE_NAMES.get(race["venue_code"])
@@ -134,8 +136,39 @@ def actual_status(race: dict, gaps: list, purchases: list) -> tuple[list[str], s
     return (["ken_jissai"], None) if reason is None else ([], reason)
 
 
+def _mark_late(picks: dict, conn) -> str:
+    """各レースに締切と「配信前に締切が過ぎていたか」を付け、配信時刻を返す"""
+    deadlines = dict(conn.execute(
+        "SELECT race_id, deadline_time FROM races WHERE date = ?", (picks["date"],)))
+    return mark_late(picks, deadlines, load_publish_times(DATA_DIR))
+
+
+def late_summary(picks: dict, conn) -> dict:
+    """成績から外したレースの記録。結果が出た数と、推奨レースだけは買えていた場合の収支"""
+    late = {"published_at": _mark_late(picks, conn), "races": 0, "recommended": []}
+    for race in picks["races"]:
+        if not race["_late"]:
+            continue
+        payout = {(bt, comb): amt for bt, comb, amt in conn.execute(
+            "SELECT bet_type, combination, amount_yen FROM payouts WHERE race_id = ?",
+            (race["race_id"],))}
+        if not payout:
+            continue
+        late["races"] += 1
+        if race["shobusho"] in RECOMMENDED and race["ken"]:
+            late["recommended"].append({
+                "venue": VENUE_NAMES.get(race["venue_code"]), "race_no": race["race_no"],
+                "shobusho": race["shobusho"], "stake": sum(y for _, _, y, _ in race["ken"]),
+                "ret": sum(payout.get((bt, comb), 0) * y // 100
+                           for bt, comb, y, _ in race["ken"])})
+    return late
+
+
 def grade_day(picks: dict, conn) -> tuple[dict, list] | tuple[None, list]:
     """1日分のpicksを採点。(集計, 取りこぼし明細)。結果未確定ならNone。
+
+    配信前に締切が過ぎていたレースは理想とA/B/Cに数えず、取りこぼしにもしない。
+    実際側は購入の記録が正本なので、記録があればそのまま数える。
 
     理想=本命/超混戦の全レース(ken_hon/ken_konsen)。買う買わないと無関係の固定値。
     実際=実キャッシュ(ken_jissai)。推奨レースのうち買えた分+推奨外の自己判断買い
@@ -148,6 +181,7 @@ def grade_day(picks: dict, conn) -> tuple[dict, list] | tuple[None, list]:
     day = {k: _zero() for k in PREDICTOR_LABELS}
     gap_detail = []
     graded_races = 0
+    _mark_late(picks, conn)
 
     for race in picks["races"]:
         rid = race["race_id"]
@@ -156,12 +190,8 @@ def grade_day(picks: dict, conn) -> tuple[dict, list] | tuple[None, list]:
         if not payout:
             continue  # 未確定 or 中止
         graded_races += 1
-        # 時刻指定の一括除外(gapのbefore形式)で使う締切。picksには入っていない
-        drow = conn.execute(
-            "SELECT deadline_time FROM races WHERE race_id = ?", (rid,)).fetchone()
-        race["_deadline"] = drow[0] if drow and drow[0] else ""
 
-        for key in ("a", "b", "c"):
+        for key in ("a", "b", "c") if not race["_late"] else ():
             s = day[key]
             s["races"] += 1
             ret = sum(payout.get((bt, comb), 0) for bt, comb, _p in race[key])
@@ -174,14 +204,14 @@ def grade_day(picks: dict, conn) -> tuple[dict, list] | tuple[None, list]:
             stake = sum(y for _, _, y, _ in ken)
             ret = sum(payout.get((bt, comb), 0) * y // 100 for bt, comb, y, _ in ken)
             race["_date"] = picks["date"]
-            keys = ["ken"] + (
+            keys = [] if race["_late"] else ["ken"] + (
                 ["ken_hon"] if race["shobusho"] == "本命"
                 else ["ken_konsen"] if race["shobusho"] == "超混戦"
                 else ["ken_jun"] if race["shobusho"] in ("準", "要注目") else []
             )
             actual_keys, reason = actual_status(race, gaps_log, purchases)
             keys += actual_keys
-            if reason is not None:
+            if reason is not None and not race["_late"]:
                 gap_detail.append({
                     "venue": VENUE_NAMES.get(race["venue_code"]),
                     "race_no": race["race_no"], "reason": reason,
@@ -244,6 +274,7 @@ def collect_hits(picks: dict, conn, day_iso: str) -> dict:
     gaps_log = load_purchase_gaps()
     purchases = load_purchases()
     hits = {k: [] for k in PREDICTOR_LABELS}
+    _mark_late(picks, conn)
 
     for race in picks["races"]:
         rid = race["race_id"]
@@ -258,7 +289,7 @@ def collect_hits(picks: dict, conn, day_iso: str) -> dict:
             "chaku": _chaku(payout),
         }
 
-        for key in ("a", "b", "c"):
+        for key in ("a", "b", "c") if not race["_late"] else ():
             lines, ret = [], 0
             for bt, comb, _p in race[key]:
                 amt = payout.get((bt, comb), 0)
@@ -289,12 +320,12 @@ def collect_hits(picks: dict, conn, day_iso: str) -> dict:
                     ret += r
             if ret:
                 detail = {**base, "stake": stake, "ret": ret, "lines": lines}
-                hits["ken"].append(detail)
                 sub = ("ken_hon" if race["shobusho"] == "本命"
                        else "ken_konsen" if race["shobusho"] == "超混戦"
                        else "ken_jun" if race["shobusho"] in ("準", "要注目") else None)
-                if sub:
-                    hits[sub].append(detail)
+                for key in ("ken", sub) if not race["_late"] else ():
+                    if key:
+                        hits[key].append(detail)
                 race["_date"] = day_iso
                 for key in actual_status(race, gaps_log, purchases)[0]:
                     hits[key].append(detail)  # 実際に買った的中
@@ -335,8 +366,8 @@ def merge_entry(ledger: list[dict], entry: dict) -> list[dict]:
 
 
 def graded_races(entry: dict) -> int:
-    """採点できたレース数(Aは全レースを買う想定なので件数がそのまま採点数になる)"""
-    return entry["stats"]["a"]["races"]
+    """採点できたレース数(Aは全レースを買う想定。配信前に締切が過ぎて外した分も含む)"""
+    return entry["stats"]["a"]["races"] + entry.get("late", {}).get("races", 0)
 
 
 def ungraded_dates(ledger: list[dict], today: str) -> list[str]:
@@ -352,7 +383,8 @@ def grade_date(d: str, conn) -> dict | None:
     if day is None:
         return None
     return {"date": d, "stats": day, "hits": collect_hits(picks, conn, d),
-            "gaps": gaps}  # 取りこぼし(理想と実際の差・理由つき)
+            "gaps": gaps,  # 取りこぼし(理想と実際の差・理由つき)
+            "late": late_summary(picks, conn)}
 
 
 def save_results(ledger: list[dict]) -> None:
@@ -484,6 +516,12 @@ def render_stats(ledger: list, ungraded: Sequence[str] = ()) -> str:
     ungraded_html = (f"<p class='note'>⚠ 採点できていない日: {', '.join(ungraded)}</p>"
                      if ungraded else "")
 
+    late = [e["late"] for e in ledger if e.get("late", {}).get("races")]
+    late_html = (f"<p class='note'>配信が遅れ、配信前に締切が過ぎていた"
+                 f"{sum(x['races'] for x in late):,}レース"
+                 f"(うち本命・超混戦{sum(len(x['recommended']) for x in late)}レース)は、"
+                 f"買えないため成績に入れていません。</p>" if late else "")
+
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -538,6 +576,7 @@ def render_stats(ledger: list, ungraded: Sequence[str] = ()) -> str:
 <div class="card">
   <h2 style="margin-top:0">予想者別 通算成績(採点開始 {ledger[0]['date'] if ledger else '-'} 〜)</h2>
   {ungraded_html}
+  {late_html}
   <table>
     <tr><th>予想者</th><th class="num">レース数</th><th class="num">的中率</th>
         <th class="num">回収率</th><th class="num">損益</th></tr>

@@ -229,7 +229,8 @@ class TestIdealActualSplit(unittest.TestCase):
             db.upsert_payout(conn, {"race_id": rid, "bet_type": "3連複",
                                     "combination": "1=2=3", "amount_yen": 500})
             gaps_log = [{"date": "2026-07-07", "before": "12:00", "reason": "寝坊"}]
-            with patch.object(G, "load_purchase_gaps", return_value=gaps_log):
+            with patch.object(G, "load_purchase_gaps", return_value=gaps_log), \
+                    patch.object(G, "load_publish_times", return_value={}):
                 day, gaps = G.grade_day(picks, conn)
             conn.close()
         self.assertEqual(day["ken_hon"]["races"], 1)      # 理想には残る
