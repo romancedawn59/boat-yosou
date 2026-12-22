@@ -12818,6 +12818,12 @@
     "ret": 1690,
     "races": 4,
     "hits": 2
+   },
+   "ken_extra": {
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    }
   },
   "hits": {
@@ -16872,7 +16878,8 @@
       }
      ]
     }
-   ]
+   ],
+   "ken_extra": []
   },
   "gaps": []
  },
@@ -37195,15 +37202,15 @@
     "hits": 2
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 2830,
-    "races": 8,
-    "hits": 3
+    "stake": 11100,
+    "ret": 1380,
+    "races": 7,
+    "hits": 2
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 5100,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -41591,23 +41598,6 @@
        "implied": 6.643223469179872
       }
      ]
-    },
-    {
-     "date": "2026-07-25",
-     "venue": "唐津",
-     "race_no": 8,
-     "chaku": "2-3-5",
-     "stake": 1000,
-     "ret": 1450,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 1450,
-       "conf": 0.03166,
-       "odds": 14.5,
-       "implied": 23.68919772583702
-      }
-     ]
     }
    ],
    "ken_extra": [],
@@ -41631,7 +41621,22 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "自己判断で構成変更(134の3連単BOX 1,000円に差し替え)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "締切に間に合わず",
+    "stake": 1000,
+    "ret": 1450
+   }
+  ]
  },
  {
   "date": "2026-07-26",
@@ -50300,15 +50305,15 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 5000,
+    "stake": 6000,
     "ret": 300,
-    "races": 5,
+    "races": 6,
     "hits": 1
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 1000,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -57763,8 +57768,38 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [],
-   "ken_extra": [],
+   "ken_jissai": [
+    {
+     "date": "2026-07-29",
+     "venue": "若松",
+     "race_no": 9,
+     "chaku": "2-1-3",
+     "stake": 2000,
+     "ret": 3000,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（500円）",
+       "payout": 3000
+      }
+     ]
+    }
+   ],
+   "ken_extra": [
+    {
+     "date": "2026-07-29",
+     "venue": "若松",
+     "race_no": 9,
+     "chaku": "2-1-3",
+     "stake": 2000,
+     "ret": 3000,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（500円）",
+       "payout": 3000
+      }
+     ]
+    }
+   ],
    "ken_jun": [
     {
      "date": "2026-07-29",
@@ -61698,8 +61733,66 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [],
-   "ken_extra": [],
+   "ken_jissai": [
+    {
+     "date": "2026-07-30",
+     "venue": "平和島",
+     "race_no": 8,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 780,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（200円）",
+       "payout": 780
+      }
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "venue": "丸亀",
+     "race_no": 11,
+     "chaku": "3-1-2",
+     "stake": 1000,
+     "ret": 880,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（400円）",
+       "payout": 880
+      }
+     ]
+    }
+   ],
+   "ken_extra": [
+    {
+     "date": "2026-07-30",
+     "venue": "平和島",
+     "race_no": 8,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 780,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（200円）",
+       "payout": 780
+      }
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "venue": "丸亀",
+     "race_no": 11,
+     "chaku": "3-1-2",
+     "stake": 1000,
+     "ret": 880,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（400円）",
+       "payout": 880
+      }
+     ]
+    }
+   ],
    "ken_jun": [
     {
      "date": "2026-07-30",
@@ -74904,8 +74997,38 @@
    ],
    "ken_hon": [],
    "ken_konsen": [],
-   "ken_jissai": [],
-   "ken_extra": [],
+   "ken_jissai": [
+    {
+     "date": "2026-08-02",
+     "venue": "尼崎",
+     "race_no": 1,
+     "chaku": "3-1-4",
+     "stake": 1000,
+     "ret": 580,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（100円）",
+       "payout": 580
+      }
+     ]
+    }
+   ],
+   "ken_extra": [
+    {
+     "date": "2026-08-02",
+     "venue": "尼崎",
+     "race_no": 1,
+     "chaku": "3-1-4",
+     "stake": 1000,
+     "ret": 580,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（100円）",
+       "payout": 580
+      }
+     ]
+    }
+   ],
    "ken_jun": [
     {
      "date": "2026-08-02",
@@ -96369,8 +96492,46 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [],
-   "ken_extra": [],
+   "ken_jissai": [
+    {
+     "date": "2026-08-08",
+     "venue": "平和島",
+     "race_no": 4,
+     "chaku": "5-1-3",
+     "stake": 1400,
+     "ret": 14990,
+     "lines": [
+      {
+       "label": "3連複 1=3=5（200円）",
+       "payout": 1960
+      },
+      {
+       "label": "3連単 5-1-3（100円）",
+       "payout": 13030
+      }
+     ]
+    }
+   ],
+   "ken_extra": [
+    {
+     "date": "2026-08-08",
+     "venue": "平和島",
+     "race_no": 4,
+     "chaku": "5-1-3",
+     "stake": 1400,
+     "ret": 14990,
+     "lines": [
+      {
+       "label": "3連複 1=3=5（200円）",
+       "payout": 1960
+      },
+      {
+       "label": "3連単 5-1-3（100円）",
+       "payout": 13030
+      }
+     ]
+    }
+   ],
    "ken_jun": [
     {
      "date": "2026-08-08",
@@ -96465,10 +96626,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 2000,
-    "ret": 3390,
-    "races": 1,
-    "hits": 1
+    "stake": 3400,
+    "ret": 4270,
+    "races": 2,
+    "hits": 2
    },
    "ken_extra": {
     "stake": 2000,
@@ -99657,8 +99818,55 @@
    ],
    "ken_hon": [],
    "ken_konsen": [],
-   "ken_jissai": [],
-   "ken_extra": [],
+   "ken_jissai": [
+    {
+     "date": "2026-08-09",
+     "venue": "若松",
+     "race_no": 3,
+     "chaku": "2-1-6",
+     "stake": 1400,
+     "ret": 880,
+     "lines": [
+      {
+       "label": "3連複 1=2=6（200円）",
+       "payout": 880,
+       "conf": 0.13474,
+       "odds": 4.4,
+       "implied": 5.566275790411162
+      }
+     ]
+    },
+    {
+     "date": "2026-08-09",
+     "venue": "丸亀",
+     "race_no": 5,
+     "chaku": "4-6-1",
+     "stake": 2000,
+     "ret": 3390,
+     "lines": [
+      {
+       "label": "3連単 4-6-1（100円）",
+       "payout": 3390
+      }
+     ]
+    }
+   ],
+   "ken_extra": [
+    {
+     "date": "2026-08-09",
+     "venue": "丸亀",
+     "race_no": 5,
+     "chaku": "4-6-1",
+     "stake": 2000,
+     "ret": 3390,
+     "lines": [
+      {
+       "label": "3連単 4-6-1（100円）",
+       "payout": 3390
+      }
+     ]
+    }
+   ],
    "ken_jun": [
     {
      "date": "2026-08-09",
@@ -109364,9 +109572,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 2000,
+    "stake": 0,
     "ret": 0,
-    "races": 1,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -112970,7 +113178,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "鳴門",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-08-18",
@@ -113012,15 +113228,15 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 0,
+    "stake": 3400,
     "ret": 0,
-    "races": 0,
+    "races": 2,
     "hits": 0
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 1400,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -114434,16 +114650,16 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 1400,
-    "ret": 0,
-    "races": 1,
-    "hits": 0
+    "stake": 7000,
+    "ret": 13290,
+    "races": 5,
+    "hits": 2
    },
    "ken_extra": {
-    "stake": 0,
-    "ret": 0,
-    "races": 0,
-    "hits": 0
+    "stake": 1400,
+    "ret": 12130,
+    "races": 1,
+    "hits": 1
    },
    "ken_jun": {
     "stake": 0,
@@ -114899,8 +115115,89 @@
    ],
    "ken_hon": [],
    "ken_konsen": [],
-   "ken_jissai": [],
-   "ken_extra": [],
+   "ken_jissai": [
+    {
+     "date": "2026-08-20",
+     "venue": "平和島",
+     "race_no": 4,
+     "chaku": "2-6-1",
+     "stake": 1400,
+     "ret": 12130,
+     "lines": [
+      {
+       "label": "3連複 1=2=6（200円）",
+       "payout": 760,
+       "conf": 0.1267,
+       "odds": 3.8,
+       "implied": 5.919494869771112
+      },
+      {
+       "label": "3連単 2-6-1（100円）",
+       "payout": 3790,
+       "conf": 0.01563,
+       "odds": 37.9,
+       "implied": 47.98464491362763
+      },
+      {
+       "label": "3連単 2-6-1（200円）",
+       "payout": 7580,
+       "conf": 0.01563,
+       "odds": 37.9,
+       "implied": 47.98464491362763
+      }
+     ]
+    },
+    {
+     "date": "2026-08-20",
+     "venue": "若松",
+     "race_no": 2,
+     "chaku": "2-1-5",
+     "stake": 1400,
+     "ret": 1160,
+     "lines": [
+      {
+       "label": "3連複 1=2=5（200円）",
+       "payout": 1160,
+       "conf": 0.167245,
+       "odds": 5.8,
+       "implied": 4.484438996681515
+      }
+     ]
+    }
+   ],
+   "ken_extra": [
+    {
+     "date": "2026-08-20",
+     "venue": "平和島",
+     "race_no": 4,
+     "chaku": "2-6-1",
+     "stake": 1400,
+     "ret": 12130,
+     "lines": [
+      {
+       "label": "3連複 1=2=6（200円）",
+       "payout": 760,
+       "conf": 0.1267,
+       "odds": 3.8,
+       "implied": 5.919494869771112
+      },
+      {
+       "label": "3連単 2-6-1（100円）",
+       "payout": 3790,
+       "conf": 0.01563,
+       "odds": 37.9,
+       "implied": 47.98464491362763
+      },
+      {
+       "label": "3連単 2-6-1（200円）",
+       "payout": 7580,
+       "conf": 0.01563,
+       "odds": 37.9,
+       "implied": 47.98464491362763
+      }
+     ]
+    }
+   ],
    "ken_jun": []
   },
   "gaps": []
@@ -114951,9 +115248,9 @@
     "hits": 1
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 1400,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -118712,7 +119009,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-08-22",
@@ -119106,14 +119411,14 @@
    },
    "ken_jissai": {
     "stake": 5600,
-    "ret": 2510,
+    "ret": 1470,
     "races": 4,
-    "hits": 3
+    "hits": 2
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 1400,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -123046,23 +123351,6 @@
     {
      "date": "2026-08-23",
      "venue": "平和島",
-     "race_no": 2,
-     "chaku": "3-2-5",
-     "stake": 1400,
-     "ret": 1040,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 1040,
-       "conf": 0.068825,
-       "odds": 10.4,
-       "implied": 10.897203051216854
-      }
-     ]
-    },
-    {
-     "date": "2026-08-23",
-     "venue": "平和島",
      "race_no": 3,
      "chaku": "1-5-2",
      "stake": 1400,
@@ -123123,7 +123411,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 1040
+   }
+  ]
  },
  {
   "date": "2026-08-24",
@@ -125513,9 +125809,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 2800,
+    "stake": 0,
     "ret": 0,
-    "races": 2,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -126611,7 +126907,22 @@
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "常滑",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-08-26",
@@ -127178,7 +127489,22 @@
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-08-29",
@@ -127220,10 +127546,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 1400,
-    "ret": 1180,
-    "races": 1,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -131088,25 +131414,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-08-29",
-     "venue": "平和島",
-     "race_no": 6,
-     "chaku": "3-6-1",
-     "stake": 1400,
-     "ret": 1180,
-     "lines": [
-      {
-       "label": "3連複 1=3=6（200円）",
-       "payout": 1180,
-       "conf": 0.122976,
-       "odds": 5.9,
-       "implied": 6.098750975800156
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -131128,7 +131436,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 1180
+   }
+  ]
  },
  {
   "date": "2026-08-30",
@@ -131170,10 +131486,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 9400,
-    "ret": 4720,
-    "races": 5,
-    "hits": 2
+    "stake": 6000,
+    "ret": 2060,
+    "races": 3,
+    "hits": 1
    },
    "ken_extra": {
     "stake": 0,
@@ -135202,23 +135518,6 @@
    "ken_jissai": [
     {
      "date": "2026-08-30",
-     "venue": "平和島",
-     "race_no": 7,
-     "chaku": "2-1-5",
-     "stake": 1400,
-     "ret": 2660,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 2660,
-       "conf": 0.074092,
-       "odds": 13.3,
-       "implied": 10.122550342817037
-      }
-     ]
-    },
-    {
-     "date": "2026-08-30",
      "venue": "鳴門",
      "race_no": 8,
      "chaku": "2-4-6",
@@ -135256,7 +135555,22 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 2660
+   },
+   {
+    "venue": "児島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-08-31",
@@ -135298,10 +135612,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9600,
-    "ret": 1680,
-    "races": 6,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -139137,25 +139451,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-08-31",
-     "venue": "常滑",
-     "race_no": 7,
-     "chaku": "2-1-4",
-     "stake": 1400,
-     "ret": 1680,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 1680,
-       "conf": 0.17873,
-       "odds": 8.4,
-       "implied": 4.196273708946456
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -139201,7 +139497,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 1680
+   },
+   {
+    "venue": "若松",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-01",
@@ -139243,15 +139582,15 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 3400,
+    "stake": 4800,
     "ret": 640,
-    "races": 2,
+    "races": 3,
     "hits": 1
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 3400,
     "ret": 0,
-    "races": 0,
+    "races": 2,
     "hits": 0
    },
    "ken_jun": {
@@ -143081,7 +143420,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "大村",
+    "race_no": 5,
+    "reason": "紙上降格中の超混戦を自己判断で購入(extra_purchasesに記録)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-02",
@@ -143123,15 +143470,15 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 1400,
+    "stake": 2400,
     "ret": 0,
-    "races": 1,
+    "races": 2,
     "hits": 0
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 2400,
     "ret": 0,
-    "races": 0,
+    "races": 2,
     "hits": 0
    },
    "ken_jun": {
@@ -147496,7 +147843,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "若松",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1400,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-03",
@@ -147538,15 +147893,15 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 3000,
+    "stake": 2000,
     "ret": 0,
-    "races": 2,
+    "races": 1,
     "hits": 0
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 2000,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -150801,7 +151156,22 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "尼崎",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "若松",
+    "race_no": 2,
+    "reason": "自己判断で構成変更(実購入2,000円→0円はextra_purchasesに記録)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-04",
@@ -150843,9 +151213,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 1000,
+    "stake": 0,
     "ret": 0,
-    "races": 1,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -154303,7 +154673,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "尼崎",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-05",
@@ -154345,10 +154723,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 5030,
-    "races": 6,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -157769,49 +158147,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-05",
-     "venue": "江戸川",
-     "race_no": 4,
-     "chaku": "2-3-1",
-     "stake": 2000,
-     "ret": 3500,
-     "lines": [
-      {
-       "label": "3連単 2-3-1（100円）",
-       "payout": 3500,
-       "conf": 0.025104,
-       "odds": 35.0,
-       "implied": 29.875717017208412
-      }
-     ]
-    },
-    {
-     "date": "2026-09-05",
-     "venue": "尼崎",
-     "race_no": 5,
-     "chaku": "1-4-2",
-     "stake": 1000,
-     "ret": 1530,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 480,
-       "conf": 0.268597,
-       "odds": 2.4,
-       "implied": 2.7922873300893163
-      },
-      {
-       "label": "3連単 1-4-2（100円）",
-       "payout": 1050,
-       "conf": 0.065335,
-       "odds": 10.5,
-       "implied": 11.479298997474553
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -157833,7 +158169,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 3500
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1530
+   }
+  ]
  },
  {
   "date": "2026-09-06",
@@ -157875,9 +158254,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
+    "stake": 0,
     "ret": 0,
-    "races": 5,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -160665,7 +161044,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-07",
@@ -160707,10 +161122,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 13300,
-    "races": 4,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -163772,25 +164187,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-07",
-     "venue": "江戸川",
-     "race_no": 5,
-     "chaku": "6-1-4",
-     "stake": 1000,
-     "ret": 13300,
-     "lines": [
-      {
-       "label": "3連単 6-1-4（200円）",
-       "payout": 13300,
-       "conf": 0.015699,
-       "odds": 66.5,
-       "implied": 47.773743550544616
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -163812,7 +164209,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 13300
+   },
+   {
+    "venue": "平和島",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-08",
@@ -163854,9 +164280,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 3000,
+    "stake": 0,
     "ret": 0,
-    "races": 3,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -166766,7 +167192,29 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-09",
@@ -166808,9 +167256,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 5000,
+    "stake": 3000,
     "ret": 680,
-    "races": 4,
+    "races": 3,
     "hits": 1
    },
    "ken_extra": {
@@ -169169,7 +169617,15 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "鳴門",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-10",
@@ -172178,10 +172634,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 3180,
-    "races": 5,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -175224,42 +175680,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-09-11",
-     "venue": "江戸川",
-     "race_no": 3,
-     "chaku": "3-2-6",
-     "stake": 2000,
-     "ret": 2240,
-     "lines": [
-      {
-       "label": "3連単 3-2-6（100円）",
-       "payout": 2240,
-       "conf": 0.016875,
-       "odds": 22.4,
-       "implied": 44.44444444444444
-      }
-     ]
-    },
-    {
-     "date": "2026-09-11",
-     "venue": "尼崎",
-     "race_no": 2,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 940,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 940,
-       "conf": 0.042611,
-       "odds": 9.4,
-       "implied": 17.601088920701226
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -175305,7 +175726,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 2240
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 940
+   },
+   {
+    "venue": "若松",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-12",
@@ -175347,10 +175804,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 23060,
-    "races": 3,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -178962,66 +179419,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-09-12",
-     "venue": "常滑",
-     "race_no": 5,
-     "chaku": "4-1-3",
-     "stake": 1000,
-     "ret": 15740,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 2180,
-       "conf": 0.192011,
-       "odds": 10.9,
-       "implied": 3.9060262172479705
-      },
-      {
-       "label": "3連単 4-1-3（100円）",
-       "payout": 13560,
-       "conf": 0.043455,
-       "odds": 135.6,
-       "implied": 17.259233690024164
-      }
-     ]
-    },
-    {
-     "date": "2026-09-12",
-     "venue": "常滑",
-     "race_no": 8,
-     "chaku": "2-1-5",
-     "stake": 2000,
-     "ret": 6750,
-     "lines": [
-      {
-       "label": "3連単 2-1-5（100円）",
-       "payout": 6750,
-       "conf": 0.017587,
-       "odds": 67.5,
-       "implied": 42.645135611531245
-      }
-     ]
-    },
-    {
-     "date": "2026-09-12",
-     "venue": "常滑",
-     "race_no": 9,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 570,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 570,
-       "conf": 0.113055,
-       "odds": 5.7,
-       "implied": 6.6339392331166245
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -179067,7 +179465,29 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "常滑",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 15740
+   },
+   {
+    "venue": "常滑",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 6750
+   },
+   {
+    "venue": "常滑",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 570
+   }
+  ]
  },
  {
   "date": "2026-09-13",
@@ -179109,9 +179529,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 1000,
+    "stake": 0,
     "ret": 0,
-    "races": 1,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -182886,7 +183306,15 @@
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "常滑",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-14",
@@ -182928,10 +183356,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 2740,
-    "races": 6,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -186549,42 +186977,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-14",
-     "venue": "平和島",
-     "race_no": 3,
-     "chaku": "2-3-5",
-     "stake": 1000,
-     "ret": 2500,
-     "lines": [
-      {
-       "label": "3連単 2-3-5（200円）",
-       "payout": 2500,
-       "conf": 0.021083,
-       "odds": 12.5,
-       "implied": 35.573684959446
-      }
-     ]
-    },
-    {
-     "date": "2026-09-14",
-     "venue": "平和島",
-     "race_no": 6,
-     "chaku": "3-6-1",
-     "stake": 1000,
-     "ret": 240,
-     "lines": [
-      {
-       "label": "3連複 2=3=6（100円）",
-       "payout": 240,
-       "conf": 0.088255,
-       "odds": 2.4,
-       "implied": 8.498102090533115
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -186613,7 +187006,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2500
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 240
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-15",
@@ -186655,9 +187091,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
+    "stake": 0,
     "ret": 0,
-    "races": 6,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -190187,10 +190623,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 2000,
-    "ret": 2750,
-    "races": 2,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -193811,49 +194247,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-16",
-     "venue": "尼崎",
-     "race_no": 2,
-     "chaku": "2-1-4",
-     "stake": 1000,
-     "ret": 740,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 740,
-       "conf": 0.241621,
-       "odds": 3.7,
-       "implied": 3.1040348314095216
-      }
-     ]
-    },
-    {
-     "date": "2026-09-16",
-     "venue": "尼崎",
-     "race_no": 4,
-     "chaku": "2-3-1",
-     "stake": 1000,
-     "ret": 2010,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 600,
-       "conf": 0.24323,
-       "odds": 3.0,
-       "implied": 3.08350121284381
-      },
-      {
-       "label": "3連単 2-3-1（100円）",
-       "payout": 1410,
-       "conf": 0.051686,
-       "odds": 14.1,
-       "implied": 14.51069922222652
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -193899,7 +194293,22 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "尼崎",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 740
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2010
+   }
+  ]
  },
  {
   "date": "2026-09-17",
@@ -193941,10 +194350,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 1280,
-    "races": 6,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -197815,25 +198224,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-17",
-     "venue": "平和島",
-     "race_no": 4,
-     "chaku": "1-4-3",
-     "stake": 1000,
-     "ret": 1280,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（100円）",
-       "payout": 1280,
-       "conf": 0.070441,
-       "odds": 12.8,
-       "implied": 10.64720830198322
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -197855,7 +198246,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1280
+   },
+   {
+    "venue": "平和島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-18",
@@ -197897,15 +198331,15 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 5000,
-    "ret": 7200,
-    "races": 4,
-    "hits": 2
+    "stake": 2000,
+    "ret": 6060,
+    "races": 2,
+    "hits": 1
    },
    "ken_extra": {
-    "stake": 0,
+    "stake": 1000,
     "ret": 0,
-    "races": 0,
+    "races": 1,
     "hits": 0
    },
    "ken_jun": {
@@ -201875,23 +202309,6 @@
        "implied": 20.802707125620614
       }
      ]
-    },
-    {
-     "date": "2026-09-18",
-     "venue": "平和島",
-     "race_no": 3,
-     "chaku": "3-5-1",
-     "stake": 1000,
-     "ret": 1140,
-     "lines": [
-      {
-       "label": "3連複 1=3=5（100円）",
-       "payout": 1140,
-       "conf": 0.083104,
-       "odds": 11.4,
-       "implied": 9.024836349634194
-      }
-     ]
     }
    ],
    "ken_extra": [],
@@ -201939,7 +202356,29 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1140
+   },
+   {
+    "venue": "平和島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-19",
@@ -201981,10 +202420,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 79560,
-    "races": 4,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -205174,32 +205613,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-09-19",
-     "venue": "児島",
-     "race_no": 6,
-     "chaku": "4-1-5",
-     "stake": 2000,
-     "ret": 79560,
-     "lines": [
-      {
-       "label": "3連単 4-1-5（100円）",
-       "payout": 19890,
-       "conf": 0.01271,
-       "odds": 198.9,
-       "implied": 59.00865460267506
-      },
-      {
-       "label": "3連単 4-1-5（300円）",
-       "payout": 59670,
-       "conf": 0.01271,
-       "odds": 198.9,
-       "implied": 59.00865460267506
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -205221,7 +205635,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "丸亀",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 79560
+   }
+  ]
  },
  {
   "date": "2026-09-20",
@@ -205263,10 +205706,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 3000,
-    "ret": 190,
-    "races": 2,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -208747,25 +209190,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-20",
-     "venue": "江戸川",
-     "race_no": 4,
-     "chaku": "2-4-3",
-     "stake": 1000,
-     "ret": 190,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 190,
-       "conf": 0.086452,
-       "odds": 1.9,
-       "implied": 8.675334289547957
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -208787,7 +209212,22 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 190
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-21",
@@ -208829,10 +209269,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 5000,
-    "ret": 1650,
-    "races": 4,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -211685,63 +212125,40 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-09-21",
-     "venue": "浜名湖",
-     "race_no": 7,
-     "chaku": "2-1-5",
-     "stake": 2000,
-     "ret": 840,
-     "lines": [
-      {
-       "label": "3連単 2-1-5（100円）",
-       "payout": 840,
-       "conf": 0.037284,
-       "odds": 8.4,
-       "implied": 20.115867396202127
-      }
-     ]
-    },
-    {
-     "date": "2026-09-21",
-     "venue": "三国",
-     "race_no": 8,
-     "chaku": "3-2-5",
-     "stake": 1000,
-     "ret": 290,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 290,
-       "conf": 0.07493,
-       "odds": 2.9,
-       "implied": 10.009342052582411
-      }
-     ]
-    },
-    {
-     "date": "2026-09-21",
-     "venue": "宮島",
-     "race_no": 4,
-     "chaku": "2-1-4",
-     "stake": 1000,
-     "ret": 520,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 520,
-       "conf": 0.275789,
-       "odds": 2.6,
-       "implied": 2.719470319700931
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "浜名湖",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 840
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 290
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 520
+   }
+  ]
  },
  {
   "date": "2026-09-22",
@@ -211783,10 +212200,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 1160,
-    "races": 4,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -215249,29 +215666,40 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-22",
-     "venue": "浜名湖",
-     "race_no": 5,
-     "chaku": "1-5-2",
-     "stake": 1000,
-     "ret": 1160,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（100円）",
-       "payout": 1160,
-       "conf": 0.07553,
-       "odds": 11.6,
-       "implied": 9.92982920693764
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1160
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-23",
@@ -215313,10 +215741,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 1060,
-    "races": 5,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -218503,25 +218931,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-23",
-     "venue": "戸田",
-     "race_no": 3,
-     "chaku": "3-1-2",
-     "stake": 1000,
-     "ret": 1060,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1060,
-       "conf": 0.158697,
-       "odds": 5.3,
-       "implied": 4.725987258738351
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -218543,7 +218953,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1060
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-24",
@@ -218585,10 +219031,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 3620,
-    "races": 5,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -221616,25 +222062,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-09-24",
-     "venue": "常滑",
-     "race_no": 2,
-     "chaku": "3-2-6",
-     "stake": 2000,
-     "ret": 3620,
-     "lines": [
-      {
-       "label": "3連単 3-2-6（100円）",
-       "payout": 3620,
-       "conf": 0.014471,
-       "odds": 36.2,
-       "implied": 51.82779351807063
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -221656,7 +222084,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 3620
+   },
+   {
+    "venue": "津",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-25",
@@ -221698,9 +222162,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
+    "stake": 0,
     "ret": 0,
-    "races": 4,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -224809,7 +225273,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "桐生",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "下関",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-26",
@@ -224851,10 +225344,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 3770,
-    "races": 5,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -228327,53 +228820,47 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-26",
-     "venue": "江戸川",
-     "race_no": 3,
-     "chaku": "1-2-4",
-     "stake": 1000,
-     "ret": 3310,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 1120,
-       "conf": 0.168062,
-       "odds": 5.6,
-       "implied": 4.462638788066309
-      },
-      {
-       "label": "3連単 1-2-4（100円）",
-       "payout": 2190,
-       "conf": 0.039472,
-       "odds": 21.9,
-       "implied": 19.000810701256587
-      }
-     ]
-    },
-    {
-     "date": "2026-09-26",
-     "venue": "多摩川",
-     "race_no": 3,
-     "chaku": "2-4-3",
-     "stake": 1000,
-     "ret": 460,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 460,
-       "conf": 0.094701,
-       "odds": 4.6,
-       "implied": 7.919662939145311
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 3310
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 460
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "下関",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-27",
@@ -228415,10 +228902,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 260,
-    "races": 6,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -231824,29 +232311,54 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-27",
-     "venue": "尼崎",
-     "race_no": 2,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 260,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（200円）",
-       "payout": 260,
-       "conf": 0.338293,
-       "odds": 1.3,
-       "implied": 2.217013062640965
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 260
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-28",
@@ -231888,10 +232400,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 1750,
-    "races": 5,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -235245,42 +235757,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-28",
-     "venue": "平和島",
-     "race_no": 4,
-     "chaku": "1-2-4",
-     "stake": 1000,
-     "ret": 1240,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 1240,
-       "conf": 0.185046,
-       "odds": 6.2,
-       "implied": 4.053046269576214
-      }
-     ]
-    },
-    {
-     "date": "2026-09-28",
-     "venue": "鳴門",
-     "race_no": 7,
-     "chaku": "5-4-3",
-     "stake": 1000,
-     "ret": 510,
-     "lines": [
-      {
-       "label": "3連複 3=4=5（100円）",
-       "payout": 510,
-       "conf": 0.082972,
-       "odds": 5.1,
-       "implied": 9.039193944945282
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -235343,7 +235820,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1240
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 510
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-09-29",
@@ -235385,10 +235898,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 1940,
-    "races": 5,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -238432,25 +238945,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-29",
-     "venue": "大村",
-     "race_no": 5,
-     "chaku": "1-5-2",
-     "stake": 1000,
-     "ret": 1940,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 1940,
-       "conf": 0.148074,
-       "odds": 9.7,
-       "implied": 5.065035050042546
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -238489,7 +238984,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1940
+   }
+  ]
  },
  {
   "date": "2026-09-30",
@@ -238531,10 +239062,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 8820,
-    "races": 5,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -241231,29 +241762,47 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-09-30",
-     "venue": "多摩川",
-     "race_no": 3,
-     "chaku": "2-4-1",
-     "stake": 1000,
-     "ret": 8820,
-     "lines": [
-      {
-       "label": "3連単 2-4-1（200円）",
-       "payout": 8820,
-       "conf": 0.013843,
-       "odds": 44.1,
-       "implied": 54.17900744058369
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 8820
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-01",
@@ -241295,10 +241844,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 5810,
-    "races": 6,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -244996,59 +245545,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-10-01",
-     "venue": "江戸川",
-     "race_no": 7,
-     "chaku": "3-6-2",
-     "stake": 1000,
-     "ret": 520,
-     "lines": [
-      {
-       "label": "3連複 2=3=6（100円）",
-       "payout": 520,
-       "conf": 0.062521,
-       "odds": 5.2,
-       "implied": 11.995969354296957
-      }
-     ]
-    },
-    {
-     "date": "2026-10-01",
-     "venue": "津",
-     "race_no": 4,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 820,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 820,
-       "conf": 0.194707,
-       "odds": 4.1,
-       "implied": 3.851941635380341
-      }
-     ]
-    },
-    {
-     "date": "2026-10-01",
-     "venue": "鳴門",
-     "race_no": 9,
-     "chaku": "2-1-3",
-     "stake": 2000,
-     "ret": 4470,
-     "lines": [
-      {
-       "label": "3連単 2-1-3（100円）",
-       "payout": 4470,
-       "conf": 0.012473,
-       "odds": 44.7,
-       "implied": 60.12988054197066
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -245077,7 +245574,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 520
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 820
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 4470
+   },
+   {
+    "venue": "唐津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-02",
@@ -245119,10 +245659,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 1330,
-    "races": 6,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -248572,46 +249112,54 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-02",
-     "venue": "平和島",
-     "race_no": 2,
-     "chaku": "1-3-4",
-     "stake": 1000,
-     "ret": 1080,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1080,
-       "conf": 0.136773,
-       "odds": 5.4,
-       "implied": 5.483538417670154
-      }
-     ]
-    },
-    {
-     "date": "2026-10-02",
-     "venue": "尼崎",
-     "race_no": 7,
-     "chaku": "3-2-6",
-     "stake": 1000,
-     "ret": 250,
-     "lines": [
-      {
-       "label": "3連複 2=3=6（100円）",
-       "payout": 250,
-       "conf": 0.087768,
-       "odds": 2.5,
-       "implied": 8.545255674049768
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1080
+   },
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 250
+   },
+   {
+    "venue": "唐津",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-03",
@@ -248653,10 +249201,10 @@
     "hits": 2
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 19250,
-    "races": 6,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -251734,66 +252282,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-10-03",
-     "venue": "浜名湖",
-     "race_no": 1,
-     "chaku": "1-2-4",
-     "stake": 2000,
-     "ret": 2490,
-     "lines": [
-      {
-       "label": "3連単 1-2-4（100円）",
-       "payout": 2490,
-       "conf": 0.026312,
-       "odds": 24.9,
-       "implied": 28.504104591061115
-      }
-     ]
-    },
-    {
-     "date": "2026-10-03",
-     "venue": "津",
-     "race_no": 3,
-     "chaku": "1-3-2",
-     "stake": 2000,
-     "ret": 7000,
-     "lines": [
-      {
-       "label": "3連単 1-3-2（100円）",
-       "payout": 7000,
-       "conf": 0.018133,
-       "odds": 70.0,
-       "implied": 41.36105443114763
-      }
-     ]
-    },
-    {
-     "date": "2026-10-03",
-     "venue": "唐津",
-     "race_no": 8,
-     "chaku": "3-1-4",
-     "stake": 1000,
-     "ret": 9760,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1520,
-       "conf": 0.180718,
-       "odds": 7.6,
-       "implied": 4.150112329707057
-      },
-      {
-       "label": "3連単 3-1-4（200円）",
-       "payout": 8240,
-       "conf": 0.024593,
-       "odds": 41.2,
-       "implied": 30.49648273899077
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -251815,7 +252304,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 2490
+   },
+   {
+    "venue": "津",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 7000
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 9760
+   }
+  ]
  },
  {
   "date": "2026-10-04",
@@ -251857,9 +252389,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
+    "stake": 0,
     "ret": 0,
-    "races": 4,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -255357,7 +255889,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-06",
@@ -255399,10 +255960,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 1510,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -258773,46 +259334,40 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-06",
-     "venue": "戸田",
-     "race_no": 3,
-     "chaku": "3-1-2",
-     "stake": 1000,
-     "ret": 1000,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1000,
-       "conf": 0.187174,
-       "odds": 5.0,
-       "implied": 4.006966779574086
-      }
-     ]
-    },
-    {
-     "date": "2026-10-06",
-     "venue": "若松",
-     "race_no": 4,
-     "chaku": "4-2-3",
-     "stake": 1000,
-     "ret": 510,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 510,
-       "conf": 0.138546,
-       "odds": 5.1,
-       "implied": 5.413364514312936
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1000
+   },
+   {
+    "venue": "常滑",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "若松",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 510
+   }
+  ]
  },
  {
   "date": "2026-10-07",
@@ -258854,10 +259409,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 1420,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -261995,46 +262550,40 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-07",
-     "venue": "桐生",
-     "race_no": 3,
-     "chaku": "6-4-3",
-     "stake": 1000,
-     "ret": 460,
-     "lines": [
-      {
-       "label": "3連複 3=4=6（100円）",
-       "payout": 460,
-       "conf": 0.079431,
-       "odds": 4.6,
-       "implied": 9.442157344109981
-      }
-     ]
-    },
-    {
-     "date": "2026-10-07",
-     "venue": "児島",
-     "race_no": 6,
-     "chaku": "1-5-3",
-     "stake": 1000,
-     "ret": 960,
-     "lines": [
-      {
-       "label": "3連複 1=3=5（100円）",
-       "payout": 960,
-       "conf": 0.065749,
-       "odds": 9.6,
-       "implied": 11.407017597225813
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 460
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 960
+   }
+  ]
  },
  {
   "date": "2026-10-08",
@@ -262076,10 +262625,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 2170,
-    "races": 5,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -265177,29 +265726,47 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-10-08",
-     "venue": "常滑",
-     "race_no": 2,
-     "chaku": "1-3-6",
-     "stake": 2000,
-     "ret": 2170,
-     "lines": [
-      {
-       "label": "3連単 1-3-6（100円）",
-       "payout": 2170,
-       "conf": 0.026044,
-       "odds": 21.7,
-       "implied": 28.797419751190294
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "常滑",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 2170
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-09",
@@ -265241,10 +265808,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 1230,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -267968,42 +268535,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-09",
-     "venue": "桐生",
-     "race_no": 4,
-     "chaku": "2-4-6",
-     "stake": 1000,
-     "ret": 650,
-     "lines": [
-      {
-       "label": "3連複 2=4=6（100円）",
-       "payout": 650,
-       "conf": 0.082963,
-       "odds": 6.5,
-       "implied": 9.04017453563637
-      }
-     ]
-    },
-    {
-     "date": "2026-10-09",
-     "venue": "若松",
-     "race_no": 1,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 580,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 580,
-       "conf": 0.10422,
-       "odds": 5.8,
-       "implied": 7.196315486470928
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -268042,7 +268574,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 650
+   },
+   {
+    "venue": "桐生",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "若松",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 580
+   }
+  ]
  },
  {
   "date": "2026-10-10",
@@ -268084,10 +268645,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 18680,
-    "races": 6,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -270893,29 +271454,54 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-10",
-     "venue": "福岡",
-     "race_no": 3,
-     "chaku": "2-1-3",
-     "stake": 1000,
-     "ret": 18680,
-     "lines": [
-      {
-       "label": "3連単 2-1-3（200円）",
-       "payout": 18680,
-       "conf": 0.007705,
-       "odds": 93.4,
-       "implied": 97.3393900064893
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 18680
+   }
+  ]
  },
  {
   "date": "2026-10-11",
@@ -270957,10 +271543,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 7950,
-    "races": 5,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -274183,63 +274769,47 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-11",
-     "venue": "江戸川",
-     "race_no": 1,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 560,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 560,
-       "conf": 0.264009,
-       "odds": 2.8,
-       "implied": 2.840812245037101
-      }
-     ]
-    },
-    {
-     "date": "2026-10-11",
-     "venue": "住之江",
-     "race_no": 7,
-     "chaku": "2-1-4",
-     "stake": 1000,
-     "ret": 830,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（100円）",
-       "payout": 830,
-       "conf": 0.087156,
-       "odds": 8.3,
-       "implied": 8.605259534627564
-      }
-     ]
-    },
-    {
-     "date": "2026-10-11",
-     "venue": "唐津",
-     "race_no": 8,
-     "chaku": "5-4-1",
-     "stake": 1000,
-     "ret": 6560,
-     "lines": [
-      {
-       "label": "3連単 5-4-1（200円）",
-       "payout": 6560,
-       "conf": 0.012841,
-       "odds": 32.8,
-       "implied": 58.4066661474963
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 560
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "住之江",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 830
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 6560
+   }
+  ]
  },
  {
   "date": "2026-10-13",
@@ -274281,10 +274851,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 1220,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -277101,42 +277671,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-13",
-     "venue": "住之江",
-     "race_no": 7,
-     "chaku": "2-3-5",
-     "stake": 1000,
-     "ret": 490,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 490,
-       "conf": 0.094295,
-       "odds": 4.9,
-       "implied": 7.953762129487247
-      }
-     ]
-    },
-    {
-     "date": "2026-10-13",
-     "venue": "鳴門",
-     "race_no": 5,
-     "chaku": "5-4-2",
-     "stake": 1000,
-     "ret": 730,
-     "lines": [
-      {
-       "label": "3連複 2=4=5（100円）",
-       "payout": 730,
-       "conf": 0.101376,
-       "odds": 7.3,
-       "implied": 7.398200757575758
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -277158,7 +277693,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "住之江",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 490
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 730
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "若松",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-14",
@@ -277200,10 +277764,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 3000,
-    "ret": 2230,
-    "races": 3,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -280625,25 +281189,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-14",
-     "venue": "鳴門",
-     "race_no": 2,
-     "chaku": "6-1-2",
-     "stake": 1000,
-     "ret": 2230,
-     "lines": [
-      {
-       "label": "3連複 1=2=6（100円）",
-       "payout": 2230,
-       "conf": 0.067801,
-       "odds": 22.3,
-       "implied": 11.06178374950222
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -280665,7 +281211,29 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "鳴門",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2230
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 11,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-15",
@@ -280707,10 +281275,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 1800,
-    "races": 5,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -284111,42 +284679,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-15",
-     "venue": "三国",
-     "race_no": 8,
-     "chaku": "4-2-1",
-     "stake": 1000,
-     "ret": 800,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 800,
-       "conf": 0.137917,
-       "odds": 4.0,
-       "implied": 5.438053321925506
-      }
-     ]
-    },
-    {
-     "date": "2026-10-15",
-     "venue": "びわこ",
-     "race_no": 2,
-     "chaku": "2-5-3",
-     "stake": 1000,
-     "ret": 1000,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 1000,
-       "conf": 0.094579,
-       "odds": 10.0,
-       "implied": 7.9298787257213545
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -284168,7 +284701,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "浜名湖",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 800
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1000
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-16",
@@ -284210,9 +284779,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
+    "stake": 0,
     "ret": 0,
-    "races": 4,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -287439,7 +288008,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-17",
@@ -287481,9 +288079,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
+    "stake": 0,
     "ret": 0,
-    "races": 4,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -290911,7 +291509,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-18",
@@ -290953,10 +291580,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 4970,
-    "races": 4,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -294140,29 +294767,40 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-18",
-     "venue": "常滑",
-     "race_no": 2,
-     "chaku": "4-1-5",
-     "stake": 1000,
-     "ret": 4970,
-     "lines": [
-      {
-       "label": "3連複 1=4=5（100円）",
-       "payout": 4970,
-       "conf": 0.045119,
-       "odds": 49.7,
-       "implied": 16.622708836632018
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 4970
+   },
+   {
+    "venue": "三国",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-19",
@@ -294204,10 +294842,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 6620,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -297012,49 +297650,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-19",
-     "venue": "江戸川",
-     "race_no": 6,
-     "chaku": "3-2-4",
-     "stake": 1000,
-     "ret": 780,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 780,
-       "conf": 0.089095,
-       "odds": 7.8,
-       "implied": 8.41798080700376
-      }
-     ]
-    },
-    {
-     "date": "2026-10-19",
-     "venue": "津",
-     "race_no": 6,
-     "chaku": "2-1-6",
-     "stake": 1000,
-     "ret": 5840,
-     "lines": [
-      {
-       "label": "3連複 1=2=6（200円）",
-       "payout": 1120,
-       "conf": 0.164199,
-       "odds": 5.6,
-       "implied": 4.567628304679078
-      },
-      {
-       "label": "3連単 2-1-6（200円）",
-       "payout": 4720,
-       "conf": 0.025016,
-       "odds": 23.6,
-       "implied": 29.98081228014071
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -297100,7 +297696,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 780
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 5840
+   }
+  ]
  },
  {
   "date": "2026-10-20",
@@ -297142,10 +297767,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 2000,
-    "ret": 6400,
-    "races": 2,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -300555,32 +301180,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-20",
-     "venue": "住之江",
-     "race_no": 8,
-     "chaku": "2-3-1",
-     "stake": 1000,
-     "ret": 6400,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 880,
-       "conf": 0.231466,
-       "odds": 4.4,
-       "implied": 3.240216705693277
-      },
-      {
-       "label": "3連単 2-3-1（200円）",
-       "payout": 5520,
-       "conf": 0.032999,
-       "odds": 27.6,
-       "implied": 22.727961453377375
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -300609,7 +301209,22 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "住之江",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 6400
+   },
+   {
+    "venue": "徳山",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-21",
@@ -300651,10 +301266,10 @@
     "hits": 2
    },
    "ken_jissai": {
-    "stake": 7000,
-    "ret": 4770,
-    "races": 5,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -303974,63 +304589,47 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-10-21",
-     "venue": "桐生",
-     "race_no": 1,
-     "chaku": "2-1-3",
-     "stake": 2000,
-     "ret": 1830,
-     "lines": [
-      {
-       "label": "3連単 2-1-3（100円）",
-       "payout": 1830,
-       "conf": 0.020083,
-       "odds": 18.3,
-       "implied": 37.345018174575515
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "venue": "鳴門",
-     "race_no": 2,
-     "chaku": "1-2-5",
-     "stake": 2000,
-     "ret": 2290,
-     "lines": [
-      {
-       "label": "3連単 1-2-5（100円）",
-       "payout": 2290,
-       "conf": 0.035143,
-       "odds": 22.9,
-       "implied": 21.341376661070484
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "venue": "鳴門",
-     "race_no": 7,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 650,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（100円）",
-       "payout": 650,
-       "conf": 0.068975,
-       "odds": 6.5,
-       "implied": 10.873504893077202
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 1830
+   },
+   {
+    "venue": "住之江",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 2290
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 650
+   },
+   {
+    "venue": "宮島",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-22",
@@ -304072,10 +304671,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 1480,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -307600,42 +308199,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-22",
-     "venue": "江戸川",
-     "race_no": 5,
-     "chaku": "3-6-1",
-     "stake": 1000,
-     "ret": 920,
-     "lines": [
-      {
-       "label": "3連複 1=3=6（200円）",
-       "payout": 920,
-       "conf": 0.181764,
-       "odds": 4.6,
-       "implied": 4.126229616425695
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "venue": "多摩川",
-     "race_no": 3,
-     "chaku": "1-4-5",
-     "stake": 1000,
-     "ret": 560,
-     "lines": [
-      {
-       "label": "3連複 1=4=5（100円）",
-       "payout": 560,
-       "conf": 0.088788,
-       "odds": 5.6,
-       "implied": 8.447087444249222
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -307657,7 +308221,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 920
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 560
+   },
+   {
+    "venue": "宮島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-23",
@@ -307699,10 +308292,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 540,
-    "races": 4,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -311247,25 +311840,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-23",
-     "venue": "平和島",
-     "race_no": 2,
-     "chaku": "1-5-2",
-     "stake": 1000,
-     "ret": 540,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 540,
-       "conf": 0.196483,
-       "odds": 2.7,
-       "implied": 3.817124127787137
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -311287,7 +311862,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 540
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-24",
@@ -311329,10 +311933,10 @@
     "hits": 2
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 13260,
-    "races": 6,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -315264,73 +315868,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-10-24",
-     "venue": "平和島",
-     "race_no": 6,
-     "chaku": "3-1-4",
-     "stake": 1000,
-     "ret": 4040,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1600,
-       "conf": 0.171252,
-       "odds": 8.0,
-       "implied": 4.37951089622311
-      },
-      {
-       "label": "3連単 3-1-4（100円）",
-       "payout": 2440,
-       "conf": 0.038604,
-       "odds": 24.4,
-       "implied": 19.428038545228475
-      }
-     ]
-    },
-    {
-     "date": "2026-10-24",
-     "venue": "びわこ",
-     "race_no": 5,
-     "chaku": "1-2-4",
-     "stake": 2000,
-     "ret": 1820,
-     "lines": [
-      {
-       "label": "3連単 1-2-4（100円）",
-       "payout": 1820,
-       "conf": 0.030911,
-       "odds": 18.2,
-       "implied": 24.263207272491993
-      }
-     ]
-    },
-    {
-     "date": "2026-10-24",
-     "venue": "宮島",
-     "race_no": 9,
-     "chaku": "2-1-4",
-     "stake": 2000,
-     "ret": 7400,
-     "lines": [
-      {
-       "label": "3連単 2-1-4（100円）",
-       "payout": 1850,
-       "conf": 0.024049,
-       "odds": 18.5,
-       "implied": 31.18632791384257
-      },
-      {
-       "label": "3連単 2-1-4（300円）",
-       "payout": 5550,
-       "conf": 0.024049,
-       "odds": 18.5,
-       "implied": 31.18632791384257
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -315369,7 +315907,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 4040
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 1820
+   },
+   {
+    "venue": "住之江",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 7400
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-25",
@@ -315411,10 +315992,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 1850,
-    "races": 6,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -319386,42 +319967,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-25",
-     "venue": "鳴門",
-     "race_no": 7,
-     "chaku": "3-6-4",
-     "stake": 1000,
-     "ret": 1110,
-     "lines": [
-      {
-       "label": "3連複 3=4=6（100円）",
-       "payout": 1110,
-       "conf": 0.033115,
-       "odds": 11.1,
-       "implied": 22.64834667069304
-      }
-     ]
-    },
-    {
-     "date": "2026-10-25",
-     "venue": "鳴門",
-     "race_no": 9,
-     "chaku": "1-4-3",
-     "stake": 1000,
-     "ret": 740,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（100円）",
-       "payout": 740,
-       "conf": 0.130044,
-       "odds": 7.4,
-       "implied": 5.767278767186491
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -319443,7 +319989,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "桐生",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1110
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 740
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-26",
@@ -319485,10 +320074,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 13960,
-    "races": 4,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -322898,46 +323487,40 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-26",
-     "venue": "桐生",
-     "race_no": 1,
-     "chaku": "3-2-1",
-     "stake": 1000,
-     "ret": 13280,
-     "lines": [
-      {
-       "label": "3連単 3-2-1（200円）",
-       "payout": 13280,
-       "conf": 0.027315,
-       "odds": 66.4,
-       "implied": 27.457440966501924
-      }
-     ]
-    },
-    {
-     "date": "2026-10-26",
-     "venue": "芦屋",
-     "race_no": 9,
-     "chaku": "3-1-2",
-     "stake": 1000,
-     "ret": 680,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 680,
-       "conf": 0.177708,
-       "odds": 3.4,
-       "implied": 4.2204065095550005
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 13280
+   },
+   {
+    "venue": "桐生",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 680
+   }
+  ]
  },
  {
   "date": "2026-10-27",
@@ -322979,9 +323562,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
+    "stake": 0,
     "ret": 0,
-    "races": 5,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -326634,7 +327217,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-28",
@@ -326676,10 +327295,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 10000,
-    "ret": 1160,
-    "races": 8,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -328867,46 +329486,68 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-28",
-     "venue": "三国",
-     "race_no": 7,
-     "chaku": "1-2-4",
-     "stake": 1000,
-     "ret": 720,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 720,
-       "conf": 0.166968,
-       "odds": 3.6,
-       "implied": 4.49187868334052
-      }
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "venue": "福岡",
-     "race_no": 3,
-     "chaku": "1-3-2",
-     "stake": 1000,
-     "ret": 440,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 440,
-       "conf": 0.271872,
-       "odds": 2.2,
-       "implied": 2.7586511299435026
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 720
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 440
+   }
+  ]
  },
  {
   "date": "2026-10-29",
@@ -328948,10 +329589,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 6520,
-    "races": 9,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -331755,66 +332396,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-10-29",
-     "venue": "常滑",
-     "race_no": 3,
-     "chaku": "2-1-4",
-     "stake": 1000,
-     "ret": 1000,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 1000,
-       "conf": 0.161545,
-       "odds": 5.0,
-       "implied": 4.642669225293262
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "venue": "徳山",
-     "race_no": 8,
-     "chaku": "1-5-2",
-     "stake": 1000,
-     "ret": 4660,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 1980,
-       "conf": 0.147093,
-       "odds": 9.9,
-       "implied": 5.098815035385776
-      },
-      {
-       "label": "3連単 1-5-2（100円）",
-       "payout": 2680,
-       "conf": 0.03824,
-       "odds": 26.8,
-       "implied": 19.61297071129707
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "venue": "唐津",
-     "race_no": 8,
-     "chaku": "3-4-1",
-     "stake": 1000,
-     "ret": 860,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 860,
-       "conf": 0.263018,
-       "odds": 4.3,
-       "implied": 2.8515158658342776
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -331853,7 +332435,71 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1000
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "徳山",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 4660
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 860
+   }
+  ]
  },
  {
   "date": "2026-10-30",
@@ -331895,9 +332541,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
+    "stake": 0,
     "ret": 0,
-    "races": 6,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -335265,7 +335911,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-10-31",
@@ -335307,9 +335996,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
+    "stake": 0,
     "ret": 0,
-    "races": 7,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -338452,7 +339141,57 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "徳山",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "徳山",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-01",
@@ -338494,10 +339233,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 7000,
-    "ret": 1640,
-    "races": 6,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -342310,59 +343049,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-01",
-     "venue": "津",
-     "race_no": 7,
-     "chaku": "5-3-4",
-     "stake": 1000,
-     "ret": 490,
-     "lines": [
-      {
-       "label": "3連複 3=4=5（100円）",
-       "payout": 490,
-       "conf": 0.07506,
-       "odds": 4.9,
-       "implied": 9.992006394884093
-      }
-     ]
-    },
-    {
-     "date": "2026-11-01",
-     "venue": "徳山",
-     "race_no": 5,
-     "chaku": "3-2-5",
-     "stake": 1000,
-     "ret": 570,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 570,
-       "conf": 0.082483,
-       "odds": 5.7,
-       "implied": 9.092782755234412
-      }
-     ]
-    },
-    {
-     "date": "2026-11-01",
-     "venue": "徳山",
-     "race_no": 10,
-     "chaku": "2-3-1",
-     "stake": 1000,
-     "ret": 580,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 580,
-       "conf": 0.273637,
-       "odds": 2.9,
-       "implied": 2.7408574132884076
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -342384,7 +343071,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 490
+   },
+   {
+    "venue": "徳山",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 570
+   },
+   {
+    "venue": "徳山",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 580
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-03",
@@ -342426,10 +343156,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 14000,
-    "ret": 23900,
-    "races": 14,
-    "hits": 5
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -345811,114 +346541,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-03",
-     "venue": "戸田",
-     "race_no": 8,
-     "chaku": "1-2-4",
-     "stake": 1000,
-     "ret": 3710,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 1700,
-       "conf": 0.131001,
-       "odds": 8.5,
-       "implied": 5.725147136281402
-      },
-      {
-       "label": "3連単 1-2-4（100円）",
-       "payout": 2010,
-       "conf": 0.028112,
-       "odds": 20.1,
-       "implied": 26.678998292544108
-      }
-     ]
-    },
-    {
-     "date": "2026-11-03",
-     "venue": "平和島",
-     "race_no": 1,
-     "chaku": "3-2-1",
-     "stake": 1000,
-     "ret": 450,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（100円）",
-       "payout": 450,
-       "conf": 0.124153,
-       "odds": 4.5,
-       "implied": 6.040933364477701
-      }
-     ]
-    },
-    {
-     "date": "2026-11-03",
-     "venue": "平和島",
-     "race_no": 2,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 1580,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 420,
-       "conf": 0.317132,
-       "odds": 2.1,
-       "implied": 2.3649458269742567
-      },
-      {
-       "label": "3連単 1-2-3（100円）",
-       "payout": 1160,
-       "conf": 0.055565,
-       "odds": 11.6,
-       "implied": 13.497705390083684
-      }
-     ]
-    },
-    {
-     "date": "2026-11-03",
-     "venue": "宮島",
-     "race_no": 3,
-     "chaku": "3-2-1",
-     "stake": 1000,
-     "ret": 17340,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 660,
-       "conf": 0.154262,
-       "odds": 3.3,
-       "implied": 4.861858396753575
-      },
-      {
-       "label": "3連単 3-2-1（200円）",
-       "payout": 16680,
-       "conf": 0.022517,
-       "odds": 83.4,
-       "implied": 33.30816716258827
-      }
-     ]
-    },
-    {
-     "date": "2026-11-03",
-     "venue": "宮島",
-     "race_no": 5,
-     "chaku": "1-3-2",
-     "stake": 1000,
-     "ret": 820,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 820,
-       "conf": 0.213788,
-       "odds": 4.1,
-       "implied": 3.508148259022957
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -345947,7 +346570,106 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "桐生",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 3710
+   },
+   {
+    "venue": "平和島",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 450
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1580
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 17340
+   },
+   {
+    "venue": "宮島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 820
+   },
+   {
+    "venue": "下関",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-04",
@@ -345989,10 +346711,10 @@
     "hits": 3
    },
    "ken_jissai": {
-    "stake": 14000,
-    "ret": 17880,
-    "races": 11,
-    "hits": 6
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -349147,124 +349869,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-11-04",
-     "venue": "三国",
-     "race_no": 6,
-     "chaku": "1-2-5",
-     "stake": 1000,
-     "ret": 5220,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 800,
-       "conf": 0.294549,
-       "odds": 4.0,
-       "implied": 2.5462656468023996
-      },
-      {
-       "label": "3連単 1-2-5（200円）",
-       "payout": 4420,
-       "conf": 0.04578,
-       "odds": 22.1,
-       "implied": 16.3826998689384
-      }
-     ]
-    },
-    {
-     "date": "2026-11-04",
-     "venue": "三国",
-     "race_no": 10,
-     "chaku": "5-2-1",
-     "stake": 2000,
-     "ret": 1370,
-     "lines": [
-      {
-       "label": "3連単 5-2-1（100円）",
-       "payout": 1370,
-       "conf": 0.024282,
-       "odds": 13.7,
-       "implied": 30.887076847047194
-      }
-     ]
-    },
-    {
-     "date": "2026-11-04",
-     "venue": "丸亀",
-     "race_no": 4,
-     "chaku": "3-4-1",
-     "stake": 2000,
-     "ret": 3810,
-     "lines": [
-      {
-       "label": "3連単 3-4-1（100円）",
-       "payout": 3810,
-       "conf": 0.031798,
-       "odds": 38.1,
-       "implied": 23.58638908107428
-      }
-     ]
-    },
-    {
-     "date": "2026-11-04",
-     "venue": "丸亀",
-     "race_no": 5,
-     "chaku": "1-2-3",
-     "stake": 2000,
-     "ret": 5030,
-     "lines": [
-      {
-       "label": "3連単 1-2-3（100円）",
-       "payout": 5030,
-       "conf": 0.035984,
-       "odds": 50.3,
-       "implied": 20.84259670964873
-      }
-     ]
-    },
-    {
-     "date": "2026-11-04",
-     "venue": "下関",
-     "race_no": 3,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 1510,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 460,
-       "conf": 0.233755,
-       "odds": 2.3,
-       "implied": 3.208487518983551
-      },
-      {
-       "label": "3連単 1-2-3（100円）",
-       "payout": 1050,
-       "conf": 0.047171,
-       "odds": 10.5,
-       "implied": 15.899599330096882
-      }
-     ]
-    },
-    {
-     "date": "2026-11-04",
-     "venue": "福岡",
-     "race_no": 7,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 940,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 940,
-       "conf": 0.182072,
-       "odds": 4.7,
-       "implied": 4.119249527659387
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -349303,7 +349908,85 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 5220
+   },
+   {
+    "venue": "三国",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 1370
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 3810
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 5030
+   },
+   {
+    "venue": "宮島",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "下関",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1510
+   },
+   {
+    "venue": "福岡",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 940
+   }
+  ]
  },
  {
   "date": "2026-11-05",
@@ -349345,10 +350028,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 2810,
-    "races": 9,
-    "hits": 4
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -352546,76 +353229,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-05",
-     "venue": "桐生",
-     "race_no": 4,
-     "chaku": "2-6-1",
-     "stake": 1000,
-     "ret": 1000,
-     "lines": [
-      {
-       "label": "3連複 1=2=6（200円）",
-       "payout": 1000,
-       "conf": 0.177743,
-       "odds": 5.0,
-       "implied": 4.219575454448276
-      }
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "venue": "平和島",
-     "race_no": 8,
-     "chaku": "3-5-4",
-     "stake": 1000,
-     "ret": 720,
-     "lines": [
-      {
-       "label": "3連複 3=4=5（100円）",
-       "payout": 720,
-       "conf": 0.061119,
-       "odds": 7.2,
-       "implied": 12.27114317969862
-      }
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "venue": "びわこ",
-     "race_no": 3,
-     "chaku": "3-5-6",
-     "stake": 1000,
-     "ret": 670,
-     "lines": [
-      {
-       "label": "3連複 3=5=6（100円）",
-       "payout": 670,
-       "conf": 0.060459,
-       "odds": 6.7,
-       "implied": 12.405100977521958
-      }
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "venue": "丸亀",
-     "race_no": 6,
-     "chaku": "2-1-4",
-     "stake": 1000,
-     "ret": 420,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 420,
-       "conf": 0.405446,
-       "odds": 2.1,
-       "implied": 1.8498147718808424
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -352661,7 +353275,71 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "桐生",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1000
+   },
+   {
+    "venue": "桐生",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 720
+   },
+   {
+    "venue": "津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 670
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 420
+   }
+  ]
  },
  {
   "date": "2026-11-06",
@@ -352703,10 +353381,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 10000,
-    "ret": 2160,
-    "races": 10,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -355715,42 +356393,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-06",
-     "venue": "三国",
-     "race_no": 6,
-     "chaku": "4-1-5",
-     "stake": 1000,
-     "ret": 900,
-     "lines": [
-      {
-       "label": "3連複 1=4=5（200円）",
-       "payout": 900,
-       "conf": 0.164592,
-       "odds": 4.5,
-       "implied": 4.556722076407116
-      }
-     ]
-    },
-    {
-     "date": "2026-11-06",
-     "venue": "宮島",
-     "race_no": 4,
-     "chaku": "4-3-5",
-     "stake": 1000,
-     "ret": 1260,
-     "lines": [
-      {
-       "label": "3連複 3=4=5（100円）",
-       "payout": 1260,
-       "conf": 0.048259,
-       "odds": 12.6,
-       "implied": 15.541142584802834
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -355803,7 +356446,78 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 900
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1260
+   }
+  ]
  },
  {
   "date": "2026-11-07",
@@ -355845,10 +356559,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 5610,
-    "races": 9,
-    "hits": 4
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -358491,83 +359205,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-07",
-     "venue": "戸田",
-     "race_no": 3,
-     "chaku": "1-3-2",
-     "stake": 1000,
-     "ret": 1990,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 720,
-       "conf": 0.172609,
-       "odds": 3.6,
-       "implied": 4.34508049985806
-      },
-      {
-       "label": "3連単 1-3-2（100円）",
-       "payout": 1270,
-       "conf": 0.032886,
-       "odds": 12.7,
-       "implied": 22.80605728881591
-      }
-     ]
-    },
-    {
-     "date": "2026-11-07",
-     "venue": "多摩川",
-     "race_no": 5,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 3060,
-     "lines": [
-      {
-       "label": "3連単 2-3-4（200円）",
-       "payout": 3060,
-       "conf": 0.018596,
-       "odds": 15.3,
-       "implied": 40.3312540331254
-      }
-     ]
-    },
-    {
-     "date": "2026-11-07",
-     "venue": "びわこ",
-     "race_no": 2,
-     "chaku": "5-3-4",
-     "stake": 1000,
-     "ret": 320,
-     "lines": [
-      {
-       "label": "3連複 3=4=5（100円）",
-       "payout": 320,
-       "conf": 0.087267,
-       "odds": 3.2,
-       "implied": 8.594314001856372
-      }
-     ]
-    },
-    {
-     "date": "2026-11-07",
-     "venue": "下関",
-     "race_no": 4,
-     "chaku": "2-6-3",
-     "stake": 1000,
-     "ret": 240,
-     "lines": [
-      {
-       "label": "3連複 2=3=6（100円）",
-       "payout": 240,
-       "conf": 0.062377,
-       "odds": 2.4,
-       "implied": 12.023662567933693
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -358606,7 +359244,71 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1990
+   },
+   {
+    "venue": "戸田",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 3060
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 320
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "下関",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 240
+   }
+  ]
  },
  {
   "date": "2026-11-08",
@@ -358648,10 +359350,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 4000,
-    "races": 9,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -361726,66 +362428,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-08",
-     "venue": "戸田",
-     "race_no": 2,
-     "chaku": "4-1-5",
-     "stake": 1000,
-     "ret": 960,
-     "lines": [
-      {
-       "label": "3連複 1=4=5（200円）",
-       "payout": 960,
-       "conf": 0.214499,
-       "odds": 4.8,
-       "implied": 3.4965197972950923
-      }
-     ]
-    },
-    {
-     "date": "2026-11-08",
-     "venue": "びわこ",
-     "race_no": 6,
-     "chaku": "4-3-1",
-     "stake": 1000,
-     "ret": 920,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 920,
-       "conf": 0.196572,
-       "odds": 4.6,
-       "implied": 3.815395885477077
-      }
-     ]
-    },
-    {
-     "date": "2026-11-08",
-     "venue": "下関",
-     "race_no": 2,
-     "chaku": "1-3-4",
-     "stake": 1000,
-     "ret": 2120,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1000,
-       "conf": 0.167899,
-       "odds": 5.0,
-       "implied": 4.466971214837492
-      },
-      {
-       "label": "3連単 1-3-4（100円）",
-       "payout": 1120,
-       "conf": 0.045949,
-       "odds": 11.2,
-       "implied": 16.322444449280724
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -361807,7 +362450,71 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 960
+   },
+   {
+    "venue": "戸田",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 920
+   },
+   {
+    "venue": "下関",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2120
+   }
+  ]
  },
  {
   "date": "2026-11-10",
@@ -361849,10 +362556,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 9520,
-    "races": 8,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -364942,70 +365649,68 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-10",
-     "venue": "蒲郡",
-     "race_no": 2,
-     "chaku": "3-1-2",
-     "stake": 1000,
-     "ret": 7780,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 600,
-       "conf": 0.236127,
-       "odds": 3.0,
-       "implied": 3.1762568448335005
-      },
-      {
-       "label": "3連単 3-1-2（200円）",
-       "payout": 7180,
-       "conf": 0.027556,
-       "odds": 35.9,
-       "implied": 27.217302946726665
-      }
-     ]
-    },
-    {
-     "date": "2026-11-10",
-     "venue": "三国",
-     "race_no": 9,
-     "chaku": "2-5-1",
-     "stake": 1000,
-     "ret": 860,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 860,
-       "conf": 0.163361,
-       "odds": 4.3,
-       "implied": 4.59105906550523
-      }
-     ]
-    },
-    {
-     "date": "2026-11-10",
-     "venue": "宮島",
-     "race_no": 9,
-     "chaku": "4-3-2",
-     "stake": 1000,
-     "ret": 880,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 880,
-       "conf": 0.089752,
-       "odds": 8.8,
-       "implied": 8.35635974685801
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "蒲郡",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 7780
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 860
+   },
+   {
+    "venue": "宮島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 880
+   },
+   {
+    "venue": "下関",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-11",
@@ -365047,10 +365752,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 14000,
-    "ret": 6320,
-    "races": 12,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -368033,46 +368738,96 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-11",
-     "venue": "平和島",
-     "race_no": 4,
-     "chaku": "6-3-1",
-     "stake": 1000,
-     "ret": 5080,
-     "lines": [
-      {
-       "label": "3連単 6-3-1（200円）",
-       "payout": 5080,
-       "conf": 0.013674,
-       "odds": 25.4,
-       "implied": 54.848617814831066
-      }
-     ]
-    },
-    {
-     "date": "2026-11-11",
-     "venue": "三国",
-     "race_no": 10,
-     "chaku": "5-1-2",
-     "stake": 1000,
-     "ret": 1240,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（100円）",
-       "payout": 1240,
-       "conf": 0.068886,
-       "odds": 12.4,
-       "implied": 10.88755334901141
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 5080
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1240
+   },
+   {
+    "venue": "下関",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "下関",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-12",
@@ -368114,10 +368869,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
-    "ret": 7560,
-    "races": 6,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -371286,42 +372041,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-12",
-     "venue": "平和島",
-     "race_no": 4,
-     "chaku": "2-5-4",
-     "stake": 1000,
-     "ret": 620,
-     "lines": [
-      {
-       "label": "3連複 2=4=5（200円）",
-       "payout": 620,
-       "conf": 0.163072,
-       "odds": 3.1,
-       "implied": 4.599195447409733
-      }
-     ]
-    },
-    {
-     "date": "2026-11-12",
-     "venue": "児島",
-     "race_no": 6,
-     "chaku": "3-2-1",
-     "stake": 1000,
-     "ret": 6940,
-     "lines": [
-      {
-       "label": "3連単 3-2-1（200円）",
-       "payout": 6940,
-       "conf": 0.013506,
-       "odds": 34.7,
-       "implied": 55.53087516659262
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -371343,7 +372063,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 620
+   },
+   {
+    "venue": "津",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 6940
+   },
+   {
+    "venue": "福岡",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-13",
@@ -371385,10 +372148,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 21000,
-    "ret": 9660,
-    "races": 18,
-    "hits": 5
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -374639,100 +375402,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-11-13",
-     "venue": "江戸川",
-     "race_no": 6,
-     "chaku": "1-4-3",
-     "stake": 1000,
-     "ret": 980,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 980,
-       "conf": 0.264617,
-       "odds": 4.9,
-       "implied": 2.8342850232600325
-      }
-     ]
-    },
-    {
-     "date": "2026-11-13",
-     "venue": "平和島",
-     "race_no": 5,
-     "chaku": "2-5-1",
-     "stake": 1000,
-     "ret": 1680,
-     "lines": [
-      {
-       "label": "3連複 1=2=5（200円）",
-       "payout": 1680,
-       "conf": 0.19028,
-       "odds": 8.4,
-       "implied": 3.941559806600799
-      }
-     ]
-    },
-    {
-     "date": "2026-11-13",
-     "venue": "常滑",
-     "race_no": 2,
-     "chaku": "4-2-1",
-     "stake": 2000,
-     "ret": 4760,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 4760,
-       "conf": 0.054073,
-       "odds": 23.8,
-       "implied": 13.870138516449984
-      }
-     ]
-    },
-    {
-     "date": "2026-11-13",
-     "venue": "福岡",
-     "race_no": 6,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 680,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 680,
-       "conf": 0.248061,
-       "odds": 3.4,
-       "implied": 3.023449877247935
-      }
-     ]
-    },
-    {
-     "date": "2026-11-13",
-     "venue": "唐津",
-     "race_no": 5,
-     "chaku": "3-4-2",
-     "stake": 1000,
-     "ret": 1560,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（200円）",
-       "payout": 560,
-       "conf": 0.202458,
-       "odds": 2.8,
-       "implied": 3.7044720386450525
-      },
-      {
-       "label": "3連単 3-4-2（100円）",
-       "payout": 1000,
-       "conf": 0.046325,
-       "odds": 10.0,
-       "implied": 16.189962223421478
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -374754,7 +375424,134 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 980
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1680
+   },
+   {
+    "venue": "平和島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 4760
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "若松",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 680
+   },
+   {
+    "venue": "唐津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1560
+   }
+  ]
  },
  {
   "date": "2026-11-14",
@@ -374796,10 +375593,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 2940,
-    "races": 8,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -378615,49 +379412,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-14",
-     "venue": "尼崎",
-     "race_no": 3,
-     "chaku": "2-1-3",
-     "stake": 1000,
-     "ret": 2300,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 820,
-       "conf": 0.286319,
-       "odds": 4.1,
-       "implied": 2.6194559215420563
-      },
-      {
-       "label": "3連単 2-1-3（100円）",
-       "payout": 1480,
-       "conf": 0.055347,
-       "odds": 14.8,
-       "implied": 13.550869965851808
-      }
-     ]
-    },
-    {
-     "date": "2026-11-14",
-     "venue": "唐津",
-     "race_no": 6,
-     "chaku": "2-6-3",
-     "stake": 1000,
-     "ret": 640,
-     "lines": [
-      {
-       "label": "3連複 2=3=6（100円）",
-       "payout": 640,
-       "conf": 0.095284,
-       "odds": 6.4,
-       "implied": 7.871206078670082
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -378696,7 +379451,64 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2300
+   },
+   {
+    "venue": "若松",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 640
+   }
+  ]
  },
  {
   "date": "2026-11-15",
@@ -378738,10 +379550,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
-    "ret": 13470,
-    "races": 8,
-    "hits": 4
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -382091,83 +382903,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-15",
-     "venue": "戸田",
-     "race_no": 10,
-     "chaku": "3-4-1",
-     "stake": 1000,
-     "ret": 1180,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1180,
-       "conf": 0.128806,
-       "odds": 5.9,
-       "implied": 5.822710122199276
-      }
-     ]
-    },
-    {
-     "date": "2026-11-15",
-     "venue": "常滑",
-     "race_no": 3,
-     "chaku": "2-3-1",
-     "stake": 1000,
-     "ret": 1020,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1020,
-       "conf": 0.291235,
-       "odds": 5.1,
-       "implied": 2.5752399265198207
-      }
-     ]
-    },
-    {
-     "date": "2026-11-15",
-     "venue": "若松",
-     "race_no": 1,
-     "chaku": "3-2-4",
-     "stake": 1000,
-     "ret": 730,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 730,
-       "conf": 0.047376,
-       "odds": 7.3,
-       "implied": 15.83080040526849
-      }
-     ]
-    },
-    {
-     "date": "2026-11-15",
-     "venue": "唐津",
-     "race_no": 5,
-     "chaku": "6-1-2",
-     "stake": 1000,
-     "ret": 10540,
-     "lines": [
-      {
-       "label": "3連複 1=2=6（200円）",
-       "payout": 580,
-       "conf": 0.254789,
-       "odds": 2.9,
-       "implied": 2.9436121653603573
-      },
-      {
-       "label": "3連単 6-1-2（200円）",
-       "payout": 9960,
-       "conf": 0.031775,
-       "odds": 49.8,
-       "implied": 23.603461841070025
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -382189,7 +382925,64 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1180
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1020
+   },
+   {
+    "venue": "若松",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 730
+   },
+   {
+    "venue": "福岡",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 10540
+   },
+   {
+    "venue": "唐津",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-18",
@@ -382231,10 +383024,10 @@
     "hits": 2
    },
    "ken_jissai": {
-    "stake": 15000,
-    "ret": 38840,
-    "races": 13,
-    "hits": 5
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -384814,111 +385607,103 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-11-18",
-     "venue": "江戸川",
-     "race_no": 1,
-     "chaku": "3-2-5",
-     "stake": 2000,
-     "ret": 1790,
-     "lines": [
-      {
-       "label": "3連単 3-2-5（100円）",
-       "payout": 1790,
-       "conf": 0.014476,
-       "odds": 17.9,
-       "implied": 51.80989223542415
-      }
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "venue": "江戸川",
-     "race_no": 4,
-     "chaku": "3-2-4",
-     "stake": 1000,
-     "ret": 3900,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 3900,
-       "conf": 0.060655,
-       "odds": 39.0,
-       "implied": 12.365015250185476
-      }
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "venue": "宮島",
-     "race_no": 5,
-     "chaku": "1-4-2",
-     "stake": 1000,
-     "ret": 5000,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 560,
-       "conf": 0.268841,
-       "odds": 2.8,
-       "implied": 2.78975305105992
-      },
-      {
-       "label": "3連単 1-4-2（200円）",
-       "payout": 4440,
-       "conf": 0.042199,
-       "odds": 22.2,
-       "implied": 17.772933007891183
-      }
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "venue": "徳山",
-     "race_no": 5,
-     "chaku": "2-1-3",
-     "stake": 1000,
-     "ret": 17220,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 2500,
-       "conf": 0.196039,
-       "odds": 12.5,
-       "implied": 3.8257693622187423
-      },
-      {
-       "label": "3連単 2-1-3（200円）",
-       "payout": 14720,
-       "conf": 0.026013,
-       "odds": 73.6,
-       "implied": 28.83173797716526
-      }
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "venue": "徳山",
-     "race_no": 11,
-     "chaku": "2-3-1",
-     "stake": 2000,
-     "ret": 10930,
-     "lines": [
-      {
-       "label": "3連単 2-3-1（100円）",
-       "payout": 10930,
-       "conf": 0.015116,
-       "odds": 109.3,
-       "implied": 49.616300608626624
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 1790
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 3900
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "江戸川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 5000
+   },
+   {
+    "venue": "徳山",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 17220
+   },
+   {
+    "venue": "徳山",
+    "race_no": 11,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 10930
+   }
+  ]
  },
  {
   "date": "2026-11-19",
@@ -384960,10 +385745,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 12780,
-    "races": 9,
-    "hits": 5
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -387563,93 +388348,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-19",
-     "venue": "戸田",
-     "race_no": 9,
-     "chaku": "1-3-5",
-     "stake": 1000,
-     "ret": 1020,
-     "lines": [
-      {
-       "label": "3連複 1=3=5（200円）",
-       "payout": 1020,
-       "conf": 0.151558,
-       "odds": 5.1,
-       "implied": 4.948600535768485
-      }
-     ]
-    },
-    {
-     "date": "2026-11-19",
-     "venue": "宮島",
-     "race_no": 7,
-     "chaku": "2-4-1",
-     "stake": 1000,
-     "ret": 520,
-     "lines": [
-      {
-       "label": "3連複 1=2=4（200円）",
-       "payout": 520,
-       "conf": 0.226502,
-       "odds": 2.6,
-       "implied": 3.3112290399201774
-      }
-     ]
-    },
-    {
-     "date": "2026-11-19",
-     "venue": "福岡",
-     "race_no": 2,
-     "chaku": "3-5-2",
-     "stake": 1000,
-     "ret": 320,
-     "lines": [
-      {
-       "label": "3連複 2=3=5（100円）",
-       "payout": 320,
-       "conf": 0.089958,
-       "odds": 3.2,
-       "implied": 8.337224037884347
-      }
-     ]
-    },
-    {
-     "date": "2026-11-19",
-     "venue": "福岡",
-     "race_no": 4,
-     "chaku": "5-2-3",
-     "stake": 1000,
-     "ret": 6800,
-     "lines": [
-      {
-       "label": "3連単 5-2-3（200円）",
-       "payout": 6800,
-       "conf": 0.013027,
-       "odds": 34.0,
-       "implied": 57.572733553389114
-      }
-     ]
-    },
-    {
-     "date": "2026-11-19",
-     "venue": "福岡",
-     "race_no": 5,
-     "chaku": "2-4-3",
-     "stake": 1000,
-     "ret": 4120,
-     "lines": [
-      {
-       "label": "3連単 2-4-3（200円）",
-       "payout": 4120,
-       "conf": 0.02393,
-       "odds": 20.6,
-       "implied": 31.341412452987882
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -387705,7 +388404,71 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1020
+   },
+   {
+    "venue": "平和島",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 520
+   },
+   {
+    "venue": "宮島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 320
+   },
+   {
+    "venue": "福岡",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 6800
+   },
+   {
+    "venue": "福岡",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 4120
+   }
+  ]
  },
  {
   "date": "2026-11-20",
@@ -387747,9 +388510,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 8000,
+    "stake": 0,
     "ret": 0,
-    "races": 7,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -390438,7 +391201,57 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "宮島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-11-21",
@@ -390480,10 +391293,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 11000,
-    "ret": 1600,
-    "races": 11,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -394078,49 +394891,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-21",
-     "venue": "津",
-     "race_no": 2,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 1220,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 540,
-       "conf": 0.228745,
-       "odds": 2.7,
-       "implied": 3.278760191479595
-      },
-      {
-       "label": "3連単 1-2-3（100円）",
-       "payout": 680,
-       "conf": 0.057305,
-       "odds": 6.8,
-       "implied": 13.087863188203473
-      }
-     ]
-    },
-    {
-     "date": "2026-11-21",
-     "venue": "福岡",
-     "race_no": 7,
-     "chaku": "1-5-3",
-     "stake": 1000,
-     "ret": 380,
-     "lines": [
-      {
-       "label": "3連複 1=3=5（200円）",
-       "payout": 380,
-       "conf": 0.225861,
-       "odds": 1.9,
-       "implied": 3.3206264029646553
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -394142,7 +394913,85 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "津",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1220
+   },
+   {
+    "venue": "住之江",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "住之江",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 380
+   }
+  ]
  },
  {
   "date": "2026-11-22",
@@ -394184,10 +395033,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 16000,
-    "ret": 12540,
-    "races": 14,
-    "hits": 5
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -398304,93 +399153,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-11-22",
-     "venue": "桐生",
-     "race_no": 1,
-     "chaku": "2-1-3",
-     "stake": 1000,
-     "ret": 4680,
-     "lines": [
-      {
-       "label": "3連単 2-1-3（200円）",
-       "payout": 4680,
-       "conf": 0.017152,
-       "odds": 23.4,
-       "implied": 43.72667910447761
-      }
-     ]
-    },
-    {
-     "date": "2026-11-22",
-     "venue": "多摩川",
-     "race_no": 6,
-     "chaku": "5-3-1",
-     "stake": 2000,
-     "ret": 6410,
-     "lines": [
-      {
-       "label": "3連単 5-3-1（100円）",
-       "payout": 6410,
-       "conf": 0.0246,
-       "odds": 64.1,
-       "implied": 30.48780487804878
-      }
-     ]
-    },
-    {
-     "date": "2026-11-22",
-     "venue": "鳴門",
-     "race_no": 5,
-     "chaku": "2-5-4",
-     "stake": 1000,
-     "ret": 440,
-     "lines": [
-      {
-       "label": "3連複 2=4=5（100円）",
-       "payout": 440,
-       "conf": 0.079653,
-       "odds": 4.4,
-       "implied": 9.415841211253813
-      }
-     ]
-    },
-    {
-     "date": "2026-11-22",
-     "venue": "宮島",
-     "race_no": 4,
-     "chaku": "4-5-1",
-     "stake": 1000,
-     "ret": 780,
-     "lines": [
-      {
-       "label": "3連複 1=4=5（100円）",
-       "payout": 780,
-       "conf": 0.070672,
-       "odds": 7.8,
-       "implied": 10.612406610821825
-      }
-     ]
-    },
-    {
-     "date": "2026-11-22",
-     "venue": "大村",
-     "race_no": 6,
-     "chaku": "3-2-4",
-     "stake": 1000,
-     "ret": 230,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 230,
-       "conf": 0.118795,
-       "odds": 2.3,
-       "implied": 6.313397028494466
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -398453,7 +399216,106 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 4680
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "平和島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 6410
+   },
+   {
+    "venue": "住之江",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 440
+   },
+   {
+    "venue": "宮島",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 780
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 230
+   }
+  ]
  },
  {
   "date": "2026-11-28",
@@ -398495,10 +399357,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 5000,
-    "ret": 3280,
-    "races": 5,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -401422,42 +402284,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-28",
-     "venue": "桐生",
-     "race_no": 2,
-     "chaku": "6-2-4",
-     "stake": 1000,
-     "ret": 320,
-     "lines": [
-      {
-       "label": "3連複 2=4=6（100円）",
-       "payout": 320,
-       "conf": 0.097432,
-       "odds": 3.2,
-       "implied": 7.697676328105755
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "venue": "鳴門",
-     "race_no": 8,
-     "chaku": "3-2-5",
-     "stake": 1000,
-     "ret": 2960,
-     "lines": [
-      {
-       "label": "3連単 3-2-5（200円）",
-       "payout": 2960,
-       "conf": 0.019024,
-       "odds": 14.8,
-       "implied": 39.42388561816653
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -401496,7 +402323,43 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 320
+   },
+   {
+    "venue": "桐生",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2960
+   }
+  ]
  },
  {
   "date": "2026-11-29",
@@ -401538,10 +402401,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 16000,
-    "ret": 1760,
-    "races": 14,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -405204,46 +406067,110 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-11-29",
-     "venue": "浜名湖",
-     "race_no": 2,
-     "chaku": "4-2-5",
-     "stake": 1000,
-     "ret": 600,
-     "lines": [
-      {
-       "label": "3連複 2=4=5（100円）",
-       "payout": 600,
-       "conf": 0.119202,
-       "odds": 6.0,
-       "implied": 6.2918407409271655
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "venue": "大村",
-     "race_no": 2,
-     "chaku": "3-4-1",
-     "stake": 1000,
-     "ret": 1160,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1160,
-       "conf": 0.165414,
-       "odds": 5.8,
-       "implied": 4.534078131234358
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "多摩川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 600
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "尼崎",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "下関",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1160
+   },
+   {
+    "venue": "大村",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-12-03",
@@ -405285,10 +406212,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 3000,
-    "ret": 3170,
-    "races": 3,
-    "hits": 2
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -406066,53 +406993,33 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-12-03",
-     "venue": "びわこ",
-     "race_no": 2,
-     "chaku": "1-3-2",
-     "stake": 1000,
-     "ret": 1000,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1000,
-       "conf": 0.166681,
-       "odds": 5.0,
-       "implied": 4.499613033279138
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "venue": "びわこ",
-     "race_no": 3,
-     "chaku": "1-4-3",
-     "stake": 1000,
-     "ret": 2170,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 740,
-       "conf": 0.1719,
-       "odds": 3.7,
-       "implied": 4.363001745200698
-      },
-      {
-       "label": "3連単 1-4-3（100円）",
-       "payout": 1430,
-       "conf": 0.037379,
-       "odds": 14.3,
-       "implied": 20.064742234944752
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": []
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "浜名湖",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1000
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2170
+   }
+  ]
  },
  {
   "date": "2026-12-05",
@@ -406154,10 +407061,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 14000,
-    "ret": 14870,
-    "races": 14,
-    "hits": 6
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -409500,110 +410407,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-12-05",
-     "venue": "常滑",
-     "race_no": 7,
-     "chaku": "1-3-2",
-     "stake": 1000,
-     "ret": 1060,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1060,
-       "conf": 0.232516,
-       "odds": 5.3,
-       "implied": 3.2255844759070342
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "venue": "びわこ",
-     "race_no": 3,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 380,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（200円）",
-       "payout": 380,
-       "conf": 0.219513,
-       "odds": 1.9,
-       "implied": 3.4166541389348235
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "venue": "住之江",
-     "race_no": 1,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 1120,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1120,
-       "conf": 0.167677,
-       "odds": 5.6,
-       "implied": 4.472885368893766
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "venue": "丸亀",
-     "race_no": 5,
-     "chaku": "4-5-2",
-     "stake": 1000,
-     "ret": 3200,
-     "lines": [
-      {
-       "label": "3連複 2=4=5（100円）",
-       "payout": 3200,
-       "conf": 0.052546,
-       "odds": 32.0,
-       "implied": 14.2732082365927
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "venue": "下関",
-     "race_no": 3,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 950,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（100円）",
-       "payout": 950,
-       "conf": 0.065463,
-       "odds": 9.5,
-       "implied": 11.456853489757574
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "venue": "福岡",
-     "race_no": 4,
-     "chaku": "2-3-1",
-     "stake": 1000,
-     "ret": 8160,
-     "lines": [
-      {
-       "label": "3連単 2-3-1（200円）",
-       "payout": 8160,
-       "conf": 0.01427,
-       "odds": 40.8,
-       "implied": 52.55781359495445
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -409625,7 +410429,106 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1060
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 380
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "住之江",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1120
+   },
+   {
+    "venue": "丸亀",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 3200
+   },
+   {
+    "venue": "下関",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 950
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "芦屋",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "福岡",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 8160
+   },
+   {
+    "venue": "唐津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "大村",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-12-06",
@@ -409667,10 +410570,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 9000,
-    "ret": 4730,
-    "races": 8,
-    "hits": 4
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -413005,83 +413908,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-12-06",
-     "venue": "戸田",
-     "race_no": 6,
-     "chaku": "2-5-6",
-     "stake": 1000,
-     "ret": 320,
-     "lines": [
-      {
-       "label": "3連複 2=5=6（100円）",
-       "payout": 320,
-       "conf": 0.048159,
-       "odds": 3.2,
-       "implied": 15.573413069208248
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "venue": "びわこ",
-     "race_no": 2,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 600,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 600,
-       "conf": 0.260585,
-       "odds": 3.0,
-       "implied": 2.8781395705815758
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "venue": "唐津",
-     "race_no": 4,
-     "chaku": "2-1-3",
-     "stake": 1000,
-     "ret": 780,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 780,
-       "conf": 0.308627,
-       "odds": 3.9,
-       "implied": 2.4301179093209604
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "venue": "唐津",
-     "race_no": 8,
-     "chaku": "1-3-2",
-     "stake": 1000,
-     "ret": 3030,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 940,
-       "conf": 0.184181,
-       "odds": 4.7,
-       "implied": 4.072081267883223
-      },
-      {
-       "label": "3連単 1-3-2（100円）",
-       "payout": 2090,
-       "conf": 0.041702,
-       "odds": 20.9,
-       "implied": 17.984748932904896
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -413103,7 +413930,64 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 320
+   },
+   {
+    "venue": "戸田",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 600
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 780
+   },
+   {
+    "venue": "唐津",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 3030
+   }
+  ]
  },
  {
   "date": "2026-12-17",
@@ -413145,10 +414029,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 4000,
-    "ret": 420,
-    "races": 4,
-    "hits": 1
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -416511,25 +417395,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-12-17",
-     "venue": "三国",
-     "race_no": 5,
-     "chaku": "5-3-4",
-     "stake": 1000,
-     "ret": 420,
-     "lines": [
-      {
-       "label": "3連複 3=4=5（100円）",
-       "payout": 420,
-       "conf": 0.103479,
-       "odds": 4.2,
-       "implied": 7.24784738932537
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -416592,7 +417458,36 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "多摩川",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 420
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-12-18",
@@ -416634,10 +417529,10 @@
     "hits": 1
    },
    "ken_jissai": {
-    "stake": 7000,
-    "ret": 11450,
-    "races": 6,
-    "hits": 5
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -420064,107 +420959,7 @@
      ]
     }
    ],
-   "ken_jissai": [
-    {
-     "date": "2026-12-18",
-     "venue": "三国",
-     "race_no": 8,
-     "chaku": "2-1-4",
-     "stake": 2000,
-     "ret": 5800,
-     "lines": [
-      {
-       "label": "3連単 2-1-4（100円）",
-       "payout": 1450,
-       "conf": 0.033756,
-       "odds": 14.5,
-       "implied": 22.218272307145394
-      },
-      {
-       "label": "3連単 2-1-4（300円）",
-       "payout": 4350,
-       "conf": 0.033756,
-       "odds": 14.5,
-       "implied": 22.218272307145394
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "venue": "鳴門",
-     "race_no": 7,
-     "chaku": "3-4-1",
-     "stake": 1000,
-     "ret": 1880,
-     "lines": [
-      {
-       "label": "3連複 1=3=4（200円）",
-       "payout": 1880,
-       "conf": 0.219051,
-       "odds": 9.4,
-       "implied": 3.4238601969404385
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "venue": "鳴門",
-     "race_no": 8,
-     "chaku": "5-1-3",
-     "stake": 1000,
-     "ret": 800,
-     "lines": [
-      {
-       "label": "3連複 1=3=5（200円）",
-       "payout": 800,
-       "conf": 0.131624,
-       "odds": 4.0,
-       "implied": 5.6980489880265
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "venue": "児島",
-     "race_no": 2,
-     "chaku": "1-2-3",
-     "stake": 1000,
-     "ret": 2470,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 1340,
-       "conf": 0.122013,
-       "odds": 6.7,
-       "implied": 6.1468859875587025
-      },
-      {
-       "label": "3連単 1-2-3（100円）",
-       "payout": 1130,
-       "conf": 0.029243,
-       "odds": 11.3,
-       "implied": 25.647163423725335
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "venue": "宮島",
-     "race_no": 5,
-     "chaku": "3-1-2",
-     "stake": 1000,
-     "ret": 500,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 500,
-       "conf": 0.170292,
-       "odds": 2.5,
-       "implied": 4.404199844972165
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -420186,7 +420981,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "江戸川",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 2000,
+    "ret": 5800
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 1880
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 800
+   },
+   {
+    "venue": "児島",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 2470
+   },
+   {
+    "venue": "宮島",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 500
+   }
+  ]
  },
  {
   "date": "2026-12-19",
@@ -420228,9 +421066,9 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 6000,
+    "stake": 0,
     "ret": 0,
-    "races": 6,
+    "races": 0,
     "hits": 0
    },
    "ken_extra": {
@@ -423196,7 +424034,50 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 2,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "三国",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  },
  {
   "date": "2026-12-20",
@@ -423238,10 +424119,10 @@
     "hits": 0
    },
    "ken_jissai": {
-    "stake": 15000,
-    "ret": 6890,
-    "races": 15,
-    "hits": 3
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
    },
    "ken_extra": {
     "stake": 0,
@@ -427045,66 +427926,7 @@
     }
    ],
    "ken_konsen": [],
-   "ken_jissai": [
-    {
-     "date": "2026-12-20",
-     "venue": "戸田",
-     "race_no": 10,
-     "chaku": "3-2-1",
-     "stake": 1000,
-     "ret": 5740,
-     "lines": [
-      {
-       "label": "3連複 1=2=3（200円）",
-       "payout": 480,
-       "conf": 0.230612,
-       "odds": 2.4,
-       "implied": 3.252215843061072
-      },
-      {
-       "label": "3連単 3-2-1（200円）",
-       "payout": 5260,
-       "conf": 0.028186,
-       "odds": 26.3,
-       "implied": 26.608954800255447
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "venue": "蒲郡",
-     "race_no": 3,
-     "chaku": "6-2-3",
-     "stake": 1000,
-     "ret": 360,
-     "lines": [
-      {
-       "label": "3連複 2=3=6（100円）",
-       "payout": 360,
-       "conf": 0.058819,
-       "odds": 3.6,
-       "implied": 12.75098182560057
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "venue": "蒲郡",
-     "race_no": 4,
-     "chaku": "2-3-4",
-     "stake": 1000,
-     "ret": 790,
-     "lines": [
-      {
-       "label": "3連複 2=3=4（100円）",
-       "payout": 790,
-       "conf": 0.083225,
-       "odds": 7.9,
-       "implied": 9.011715229798739
-      }
-     ]
-    }
-   ],
+   "ken_jissai": [],
    "ken_extra": [],
    "ken_jun": [
     {
@@ -427167,6 +427989,112 @@
     }
    ]
   },
-  "gaps": []
+  "gaps": [
+   {
+    "venue": "戸田",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 5740
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 1,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "多摩川",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 360
+   },
+   {
+    "venue": "蒲郡",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 790
+   },
+   {
+    "venue": "びわこ",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "鳴門",
+    "race_no": 10,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 8,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "唐津",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ]
  }
 ]

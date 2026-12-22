@@ -23,10 +23,10 @@
 </head>
 <body>
 <h1>2026年 確定申告用集計(舟券払戻・一時所得)</h1>
-<p class="note">対象期間: 2026-07-08 〜 2026-07-13(採点済みの実戦記録・実購入開始日2026-07-08以降のみ) /
-生成: 2026-07-14 07:47 / 再実行: py -X utf8 test/tax_summary.py(冪等・毎回全期間を再集計)</p>
+<p class="note">対象期間: 2026-07-08 〜 2026-12-20(採点済みの実戦記録・実購入開始日2026-07-08以降のみ) /
+生成: 2026-12-22 23:49 / 再実行: py -X utf8 test/tax_summary.py(冪等・毎回全期間を再集計)</p>
 <p class="note">除外した試運転日(未購入): 2026-07-07</p>
-
+<div class="warn">⚠ <b>採点漏れの疑い:</b> 2026-08-11, 2026-08-12, 2026-08-14, 2026-08-15, 2026-08-16, 2026-08-19, 2026-08-27, 2026-08-28, 2026-10-05, 2026-10-12, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-17, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-21 は予想(picks)があるのにledgerに採点記録がない。この日に購入していた場合、本集計から漏れている。夜間採点の手動実行で補完してから再集計すること。</div>
 
 <div class="card">
   <h2 style="margin-top:0">年間サマリー(スコープ別)</h2>
@@ -34,19 +34,20 @@
     <tr><th>スコープ</th><th class="num">①払戻合計</th><th class="num">②当たり券購入費</th>
         <th class="num">一時所得<br>(①-②-50万)</th><th class="num">課税対象<br>(×1/2)</th>
         <th class="num">参考:総投資</th><th class="num">参考:実収支</th></tr>
-    <tr class=adopt><td>本命勝負所のみ(推奨運用)</td><td class='num'>16,710円</td><td class='num'>3,000円</td><td class='num'><b>0円</b></td><td class='num'><b>0円</b></td><td class='num'>36,000円</td><td class='num neg'>-19,290円</td></tr><tr><td>本命+準勝負所</td><td class='num'>24,760円</td><td class='num'>4,800円</td><td class='num'><b>0円</b></td><td class='num'><b>0円</b></td><td class='num'>57,000円</td><td class='num neg'>-32,240円</td></tr><tr><td>全レース(紙上・参考)</td><td class='num'>165,070円</td><td class='num'>36,900円</td><td class='num'><b>0円</b></td><td class='num'><b>0円</b></td><td class='num'>212,000円</td><td class='num neg'>-46,930円</td></tr>
+    <tr class=adopt><td>実購入(実際に買えた分)</td><td class='num'>131,880円</td><td class='num'>14,600円</td><td class='num'><b>0円</b></td><td class='num'><b>0円</b></td><td class='num'>213,300円</td><td class='num neg'>-81,420円</td></tr><tr><td>要注目(観測・参考)</td><td class='num'>467,480円</td><td class='num'>38,800円</td><td class='num'><b>0円</b></td><td class='num'><b>0円</b></td><td class='num'>509,000円</td><td class='num neg'>-41,520円</td></tr><tr><td>全レース(紙上・参考)</td><td class='num'>8,159,690円</td><td class='num'>1,296,900円</td><td class='num'><b>6,362,790円</b></td><td class='num'><b>3,181,395円</b></td><td class='num'>10,295,800円</td><td class='num neg'>-2,136,110円</td></tr>
   </table>
-  <p class="note"><b>実購入は「本命勝負所のみ」(2026-07-12ケンさん確認。準は未購入)</b>。
-  申告にはこの行と明細CSVを使う。「本命+準」「全レース」はシステムの紙上採点の参考値で
+  <p class="note"><b>実購入=実際に買えたレースのみ(メンテ・寝坊等で買えなかった日は自動除外。
+  2026-07-19から理想/実際を分離)</b>。
+  申告にはこの行と明細CSVを使う。「要注目」「全レース」はシステムの紙上採点の参考値で
   申告対象ではない。一時所得がマイナスの場合は0(他の所得との損益通算は不可)。</p>
 </div>
 
 <div class="card">
-  <h2 style="margin-top:0">月別(本命勝負所)</h2>
+  <h2 style="margin-top:0">月別(実購入=実際に買えた分)</h2>
   <table>
     <tr><th>月</th><th class="num">レース数</th><th class="num">的中数</th>
         <th class="num">投資</th><th class="num">払戻</th><th class="num">実収支</th></tr>
-    <tr><td>2026-07</td><td class='num'>36</td><td class='num'>15</td><td class='num'>36,000円</td><td class='num'>16,710円</td><td class='num neg'>-19,290円</td></tr>
+    <tr><td>2026-07</td><td class='num'>120</td><td class='num'>48</td><td class='num'>125,100円</td><td class='num'>65,680円</td><td class='num neg'>-59,420円</td></tr><tr><td>2026-08</td><td class='num'>47</td><td class='num'>18</td><td class='num'>70,000円</td><td class='num'>58,140円</td><td class='num neg'>-11,860円</td></tr><tr><td>2026-09</td><td class='num'>15</td><td class='num'>4</td><td class='num'>18,200円</td><td class='num'>8,060円</td><td class='num neg'>-10,140円</td></tr><tr><td>2026-10</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0円</td><td class='num'>0円</td><td class='num pos'>+0円</td></tr><tr><td>2026-11</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0円</td><td class='num'>0円</td><td class='num pos'>+0円</td></tr><tr><td>2026-12</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0円</td><td class='num'>0円</td><td class='num pos'>+0円</td></tr>
   </table>
 </div>
 
