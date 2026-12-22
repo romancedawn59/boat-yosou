@@ -50,8 +50,7 @@ def main() -> None:
     conn = sqlite3.connect(f"file:{args.db.as_posix()}?mode=ro", uri=True)
     ledger = rebuild(G.load_ledger(), load_picks, conn)
     conn.close()
-    G.save_ledger(ledger)
-    (G.SITE_DIR / "stats.html").write_text(G.render_stats(ledger), encoding="utf-8")
+    G.save_results(ledger)
     print(f"{len(ledger)}日分の実際欄を作り直しました。")
 
 

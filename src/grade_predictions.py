@@ -12,6 +12,7 @@ import json
 import sys
 from datetime import date, datetime
 from pathlib import Path
+from typing import Sequence
 
 import db
 from config import DB_PATH, JST, PROJECT_DIR, PURCHASE_RECORD_SINCE, VENUE_NAMES, jst_today
@@ -324,7 +325,44 @@ def save_ledger(ledger: list) -> None:
 SHOW_DAYS = 4
 
 
-def render_stats(ledger: list) -> str:
+def merge_entry(ledger: list[dict], entry: dict) -> list[dict]:
+    """1日分を差し替えて日付順に返す。採点できたレースが減る場合は元の採点を残す"""
+    old = next((e for e in ledger if e["date"] == entry["date"]), None)
+    if old and graded_races(old) > graded_races(entry):
+        print(f"{entry['date']}: 採点できたレースが前回より少ないため、前回の採点を残します。")
+        return ledger
+    return sorted([e for e in ledger if e is not old] + [entry], key=lambda e: e["date"])
+
+
+def graded_races(entry: dict) -> int:
+    """採点できたレース数(Aは全レースを買う想定なので件数がそのまま採点数になる)"""
+    return entry["stats"]["a"]["races"]
+
+
+def ungraded_dates(ledger: list[dict], today: str) -> list[str]:
+    """予想を配信したのに採点が無い過去の日"""
+    published = {p.stem.removeprefix("picks_") for p in DATA_DIR.glob("picks_*.json")}
+    return sorted(d for d in published - {e["date"] for e in ledger} if d < today)
+
+
+def grade_date(d: str, conn) -> dict | None:
+    """指定日を採点してledgerの1日分を返す。結果が1件も無ければNone"""
+    picks = json.loads((DATA_DIR / f"picks_{d}.json").read_text(encoding="utf-8"))
+    day, gaps = grade_day(picks, conn)
+    if day is None:
+        return None
+    return {"date": d, "stats": day, "hits": collect_hits(picks, conn, d),
+            "gaps": gaps}  # 取りこぼし(理想と実際の差・理由つき)
+
+
+def save_results(ledger: list[dict]) -> None:
+    """ledger.jsonと通算成績ページを書き出す"""
+    save_ledger(ledger)
+    missing = ungraded_dates(ledger, jst_today().isoformat())
+    (SITE_DIR / "stats.html").write_text(render_stats(ledger, missing), encoding="utf-8")
+
+
+def render_stats(ledger: list, ungraded: Sequence[str] = ()) -> str:
     # 表示専用の生成時刻(JST)。採点結果そのものには影響しない
     updated = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
     totals = {k: _zero() for k in PREDICTOR_LABELS}
@@ -443,6 +481,9 @@ def render_stats(ledger: list) -> str:
     else:
         gap_html = ""
 
+    ungraded_html = (f"<p class='note'>⚠ 採点できていない日: {', '.join(ungraded)}</p>"
+                     if ungraded else "")
+
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -496,6 +537,7 @@ def render_stats(ledger: list) -> str:
 </div>
 <div class="card">
   <h2 style="margin-top:0">予想者別 通算成績(採点開始 {ledger[0]['date'] if ledger else '-'} 〜)</h2>
+  {ungraded_html}
   <table>
     <tr><th>予想者</th><th class="num">レース数</th><th class="num">的中率</th>
         <th class="num">回収率</th><th class="num">損益</th></tr>
@@ -617,25 +659,18 @@ def main(d: date) -> None:
         print(f"{d}: picksファイルがありません({picks_path})。予想未実行の日はスキップ。")
         return
 
-    picks = json.loads(picks_path.read_text(encoding="utf-8"))
     conn = db.connect(DB_PATH)
-    day, gap_detail = grade_day(picks, conn)
-    hits = collect_hits(picks, conn, d.isoformat()) if day is not None else None
+    entry = grade_date(d.isoformat(), conn)
     conn.close()
 
-    if day is None:
+    if entry is None:
         print(f"{d}: 結果がまだ確定していないため採点をスキップ。")
         return
 
-    ledger = [e for e in load_ledger() if e["date"] != d.isoformat()]
-    ledger.append({"date": d.isoformat(), "stats": day, "hits": hits,
-                   "gaps": gap_detail})  # 取りこぼし(理想と実際の差・理由つき)
-    ledger.sort(key=lambda e: e["date"])
-    save_ledger(ledger)
+    ledger = merge_entry(load_ledger(), entry)
+    save_results(ledger)
 
-    (SITE_DIR / "stats.html").write_text(render_stats(ledger), encoding="utf-8")
-
-    ken = day.get("ken_jissai", _zero())
+    ken = entry["stats"]["ken_jissai"]
     print(f"{d}: 採点完了。実購入 {ken['races']}レース 損益{ken['ret'] - ken['stake']:+,}円。"
           f"通算 {len(ledger)}日分をstats.htmlへ出力。")
 

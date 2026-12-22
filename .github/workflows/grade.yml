@@ -1,9 +1,9 @@
 name: 夜間採点(通算成績更新)
 
-# 毎日 JST 21:30 / 23:30(UTC 12:30 / 14:30)の2回、当日の予想を採点し通算成績を更新する。
-# GitHubの定期実行は大きく遅延することがある(2026-07-08/09に2晩連続の実績)ため2回建て。
-# 採点は同一日付の上書き(冪等)なので、21:30に結果が出揃っていれば23:30は同じ内容になるだけ。
-# 21:30時点で未確定のレースがあっても23:30の回が全レース分で上書きする。
+# 毎日 JST 21:30 / 23:30(UTC 12:30 / 14:30)の2回、予想を採点し通算成績を更新する。
+# GitHubの定期実行は6〜20時間遅れることがあるため、起動した日ではなく
+# 「予想があるのに採点が済んでいない日(直近14日)」を探し、結果を取り直して採点する。
+# 21:30時点で未確定のレースがあっても、次の回が全レース分で上書きする。
 on:
   schedule:
     - cron: "30 12 * * *"
@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       target_date:
-        description: "採点する日付(YYYY-MM-DD)。空なら今日(JST)"
+        description: "採点する日付(YYYY-MM-DD)。空なら直近14日の採点もれ"
         required: false
         default: ""
 
@@ -49,13 +49,6 @@ jobs:
         run: python collect.py
         working-directory: src
 
-      - name: DBキャッシュ保存
-        if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: boat.db
-          key: boatdb-${{ github.run_id }}
-
       # 朝の予想ワークフローがdocs/dataへ保存したpicksと過去のledgerを採点環境へ持ち込む
       - name: 採点データ準備
         run: |
@@ -63,13 +56,21 @@ jobs:
           cp docs/data/*.json reports/site/data/ 2>/dev/null || true
 
       - name: 採点と通算成績ページ生成
-        run: python grade_predictions.py ${{ github.event.inputs.target_date }}
+        run: python grade_catchup.py ${{ github.event.inputs.target_date }}
         working-directory: src
+
+      # 採点時に取り直した過去日の結果も残すため、採点の後に保存する
+      - name: DBキャッシュ保存
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: boat.db
+          key: boatdb-${{ github.run_id }}
 
       - name: 成績をPagesへ公開
         run: |
           if [ ! -f reports/site/stats.html ]; then
-            echo "採点対象なし(非開催 or 結果未確定)。公開はスキップ。"
+            echo "更新なし(採点もれなし or 結果未確定)。公開はスキップ。"
             exit 0
           fi
           mkdir -p docs/data
