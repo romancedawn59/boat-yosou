@@ -536697,5 +536697,3166 @@
    "races": 0,
    "recommended": []
   }
+ },
+ {
+  "date": "2026-12-23",
+  "stats": {
+   "a": {
+    "stake": 59000,
+    "ret": 56700,
+    "races": 118,
+    "hits": 95
+   },
+   "b": {
+    "stake": 118000,
+    "ret": 96630,
+    "races": 118,
+    "hits": 69
+   },
+   "c": {
+    "stake": 59000,
+    "ret": 58600,
+    "races": 118,
+    "hits": 4
+   },
+   "ken": {
+    "stake": 52000,
+    "ret": 42410,
+    "races": 52,
+    "hits": 20
+   },
+   "ken_hon": {
+    "stake": 7000,
+    "ret": 0,
+    "races": 7,
+    "hits": 0
+   },
+   "ken_konsen": {
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
+   },
+   "ken_jissai": {
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
+   },
+   "ken_extra": {
+    "stake": 0,
+    "ret": 0,
+    "races": 0,
+    "hits": 0
+   },
+   "ken_jun": {
+    "stake": 4000,
+    "ret": 470,
+    "races": 4,
+    "hits": 1
+   }
+  },
+  "hits": {
+   "a": [
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 1,
+     "chaku": "1-3-2",
+     "stake": 500,
+     "ret": 930,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 290
+      },
+      {
+       "label": "2連複 1=3",
+       "payout": 640
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 2,
+     "chaku": "1-2-5",
+     "stake": 500,
+     "ret": 470,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 130
+      },
+      {
+       "label": "3連複 1=2=5",
+       "payout": 340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 4,
+     "chaku": "3-4-1",
+     "stake": 500,
+     "ret": 480,
+     "lines": [
+      {
+       "label": "3連複 1=3=4",
+       "payout": 170
+      },
+      {
+       "label": "2連複 3=4",
+       "payout": 310
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 5,
+     "chaku": "1-2-5",
+     "stake": 500,
+     "ret": 460,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 160
+      },
+      {
+       "label": "3連複 1=2=5",
+       "payout": 300
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 6,
+     "chaku": "2-1-3",
+     "stake": 500,
+     "ret": 680,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 170
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 510
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 9,
+     "chaku": "1-2-6",
+     "stake": 500,
+     "ret": 550,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 550
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 3,
+     "chaku": "1-6-2",
+     "stake": 500,
+     "ret": 650,
+     "lines": [
+      {
+       "label": "2連複 1=6",
+       "payout": 650
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 6,
+     "chaku": "6-1-2",
+     "stake": 500,
+     "ret": 650,
+     "lines": [
+      {
+       "label": "2連複 1=6",
+       "payout": 650
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 7,
+     "chaku": "3-1-6",
+     "stake": 500,
+     "ret": 310,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 310
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 8,
+     "chaku": "1-4-6",
+     "stake": 500,
+     "ret": 2070,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 980
+      },
+      {
+       "label": "3連複 1=4=6",
+       "payout": 1090
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 9,
+     "chaku": "1-5-3",
+     "stake": 500,
+     "ret": 490,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 490
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 10,
+     "chaku": "1-3-5",
+     "stake": 500,
+     "ret": 240,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 240
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 11,
+     "chaku": "1-4-2",
+     "stake": 500,
+     "ret": 1080,
+     "lines": [
+      {
+       "label": "3連複 1=2=4",
+       "payout": 480
+      },
+      {
+       "label": "2連複 1=4",
+       "payout": 600
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 12,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 160,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 160
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 4,
+     "chaku": "2-1-5",
+     "stake": 500,
+     "ret": 560,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 560
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 5,
+     "chaku": "1-4-6",
+     "stake": 500,
+     "ret": 460,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 460
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 6,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 590,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 290
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 300
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 7,
+     "chaku": "1-6-2",
+     "stake": 500,
+     "ret": 2950,
+     "lines": [
+      {
+       "label": "2連複 1=6",
+       "payout": 2950
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 8,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 500,
+     "lines": [
+      {
+       "label": "3連複 1=3=4",
+       "payout": 290
+      },
+      {
+       "label": "2連複 1=3",
+       "payout": 210
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 9,
+     "chaku": "2-1-5",
+     "stake": 500,
+     "ret": 580,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 220
+      },
+      {
+       "label": "3連複 1=2=5",
+       "payout": 360
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 10,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 1830,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 410
+      },
+      {
+       "label": "2連複 1=2",
+       "payout": 1420
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 11,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 780,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 180
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 600
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 12,
+     "chaku": "1-3-5",
+     "stake": 500,
+     "ret": 240,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 240
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 4,
+     "chaku": "1-4-3",
+     "stake": 500,
+     "ret": 310,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 140
+      },
+      {
+       "label": "3連複 1=3=4",
+       "payout": 170
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 5,
+     "chaku": "1-5-2",
+     "stake": 500,
+     "ret": 570,
+     "lines": [
+      {
+       "label": "3連複 1=2=5",
+       "payout": 570
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 6,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 320,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 110
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 210
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 7,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 410,
+     "lines": [
+      {
+       "label": "3連複 1=2=4",
+       "payout": 280
+      },
+      {
+       "label": "2連複 1=2",
+       "payout": 130
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 8,
+     "chaku": "1-2-6",
+     "stake": 500,
+     "ret": 560,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 240
+      },
+      {
+       "label": "3連複 1=2=6",
+       "payout": 320
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 9,
+     "chaku": "3-1-4",
+     "stake": 500,
+     "ret": 1600,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 1600
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 10,
+     "chaku": "1-4-3",
+     "stake": 500,
+     "ret": 990,
+     "lines": [
+      {
+       "label": "3連複 1=3=4",
+       "payout": 740
+      },
+      {
+       "label": "2連複 1=4",
+       "payout": 250
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 11,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 460,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 170
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 290
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 12,
+     "chaku": "1-2-6",
+     "stake": 500,
+     "ret": 310,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 310
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 3,
+     "chaku": "2-3-6",
+     "stake": 500,
+     "ret": 350,
+     "lines": [
+      {
+       "label": "2連複 2=3",
+       "payout": 350
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 5,
+     "chaku": "3-1-2",
+     "stake": 500,
+     "ret": 340,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 160
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 180
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 6,
+     "chaku": "1-5-6",
+     "stake": 500,
+     "ret": 180,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 180
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 7,
+     "chaku": "1-4-5",
+     "stake": 500,
+     "ret": 660,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 350
+      },
+      {
+       "label": "3連複 1=4=5",
+       "payout": 310
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 8,
+     "chaku": "1-3-6",
+     "stake": 500,
+     "ret": 880,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 110
+      },
+      {
+       "label": "3連複 1=3=6",
+       "payout": 770
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 9,
+     "chaku": "4-1-2",
+     "stake": 500,
+     "ret": 1290,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 310
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 980
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 10,
+     "chaku": "3-1-2",
+     "stake": 500,
+     "ret": 520,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 140
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 380
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 11,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 980,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 550
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 430
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 12,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 130,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 130
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 5,
+     "chaku": "1-2-5",
+     "stake": 500,
+     "ret": 340,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 140
+      },
+      {
+       "label": "3連複 1=2=5",
+       "payout": 200
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 6,
+     "chaku": "1-3-5",
+     "stake": 500,
+     "ret": 1060,
+     "lines": [
+      {
+       "label": "3連複 1=3=5",
+       "payout": 580
+      },
+      {
+       "label": "2連複 1=3",
+       "payout": 480
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 7,
+     "chaku": "1-5-6",
+     "stake": 500,
+     "ret": 270,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 270
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 8,
+     "chaku": "3-2-4",
+     "stake": 500,
+     "ret": 340,
+     "lines": [
+      {
+       "label": "2連複 2=3",
+       "payout": 340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 9,
+     "chaku": "1-3-6",
+     "stake": 500,
+     "ret": 290,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 290
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 10,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 530,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 220
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 310
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 11,
+     "chaku": "1-5-4",
+     "stake": 500,
+     "ret": 340,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 12,
+     "chaku": "1-5-2",
+     "stake": 500,
+     "ret": 530,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 530
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 4,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 290,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 160
+      },
+      {
+       "label": "2連複 1=2",
+       "payout": 130
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 6,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 270,
+     "lines": [
+      {
+       "label": "3連複 1=2=4",
+       "payout": 270
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 8,
+     "chaku": "5-1-2",
+     "stake": 500,
+     "ret": 1210,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 270
+      },
+      {
+       "label": "3連複 1=2=5",
+       "payout": 940
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 9,
+     "chaku": "1-4-2",
+     "stake": 500,
+     "ret": 810,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 600
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 210
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 10,
+     "chaku": "1-4-2",
+     "stake": 500,
+     "ret": 370,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 370
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 12,
+     "chaku": "2-3-1",
+     "stake": 500,
+     "ret": 300,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 300
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 1,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 620,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 280
+      },
+      {
+       "label": "2連複 1=2",
+       "payout": 340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 2,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 700,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 700
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 4,
+     "chaku": "4-3-6",
+     "stake": 500,
+     "ret": 480,
+     "lines": [
+      {
+       "label": "2連複 3=4",
+       "payout": 480
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 6,
+     "chaku": "1-5-4",
+     "stake": 500,
+     "ret": 920,
+     "lines": [
+      {
+       "label": "3連複 1=4=5",
+       "payout": 920
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 7,
+     "chaku": "5-4-1",
+     "stake": 500,
+     "ret": 420,
+     "lines": [
+      {
+       "label": "3連複 1=4=5",
+       "payout": 420
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 8,
+     "chaku": "1-4-3",
+     "stake": 500,
+     "ret": 240,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 240
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 3,
+     "chaku": "1-2-6",
+     "stake": 500,
+     "ret": 450,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 450
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 4,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 500,
+     "lines": [
+      {
+       "label": "3連複 1=3=4",
+       "payout": 280
+      },
+      {
+       "label": "2連複 1=3",
+       "payout": 220
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 5,
+     "chaku": "4-1-5",
+     "stake": 500,
+     "ret": 420,
+     "lines": [
+      {
+       "label": "3連複 1=4=5",
+       "payout": 200
+      },
+      {
+       "label": "2連複 1=4",
+       "payout": 220
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 6,
+     "chaku": "1-5-3",
+     "stake": 500,
+     "ret": 990,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 990
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 7,
+     "chaku": "2-1-3",
+     "stake": 500,
+     "ret": 710,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 710
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 8,
+     "chaku": "4-1-6",
+     "stake": 500,
+     "ret": 230,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 230
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 9,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 400,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 150
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 250
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 10,
+     "chaku": "1-3-6",
+     "stake": 500,
+     "ret": 210,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 210
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 11,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 630,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 270
+      },
+      {
+       "label": "3連複 1=3=4",
+       "payout": 360
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 12,
+     "chaku": "1-4-6",
+     "stake": 500,
+     "ret": 840,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 840
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 8,
+     "chaku": "2-1-4",
+     "stake": 500,
+     "ret": 440,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 200
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 240
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 10,
+     "chaku": "1-3-2",
+     "stake": 500,
+     "ret": 680,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 320
+      },
+      {
+       "label": "2連複 1=3",
+       "payout": 360
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 12,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 640,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 300
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 1,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 420,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 120
+      },
+      {
+       "label": "3連複 1=3=4",
+       "payout": 300
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 2,
+     "chaku": "1-4-3",
+     "stake": 500,
+     "ret": 450,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 210
+      },
+      {
+       "label": "3連複 1=3=4",
+       "payout": 240
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 3,
+     "chaku": "1-4-2",
+     "stake": 500,
+     "ret": 570,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 280
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 290
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 5,
+     "chaku": "4-3-1",
+     "stake": 500,
+     "ret": 190,
+     "lines": [
+      {
+       "label": "3連複 1=3=4",
+       "payout": 190
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 6,
+     "chaku": "1-3-2",
+     "stake": 500,
+     "ret": 600,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 200
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 400
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 7,
+     "chaku": "1-5-2",
+     "stake": 500,
+     "ret": 1140,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 1140
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 8,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 380,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 150
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 230
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 9,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 250,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 250
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 10,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 450,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 160
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 290
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "若松",
+     "race_no": 1,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 540,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 220
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 320
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "若松",
+     "race_no": 4,
+     "chaku": "1-5-2",
+     "stake": 500,
+     "ret": 560,
+     "lines": [
+      {
+       "label": "2連複 1=5",
+       "payout": 560
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 7,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 550,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 150
+      },
+      {
+       "label": "3連複 1=3=4",
+       "payout": 400
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 8,
+     "chaku": "1-3-4",
+     "stake": 500,
+     "ret": 1070,
+     "lines": [
+      {
+       "label": "2連複 1=3",
+       "payout": 410
+      },
+      {
+       "label": "3連複 1=3=4",
+       "payout": 660
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 10,
+     "chaku": "1-3-2",
+     "stake": 500,
+     "ret": 760,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 370
+      },
+      {
+       "label": "2連複 1=3",
+       "payout": 390
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 11,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 160,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 160
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 12,
+     "chaku": "1-4-5",
+     "stake": 500,
+     "ret": 270,
+     "lines": [
+      {
+       "label": "2連複 1=4",
+       "payout": 270
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 7,
+     "chaku": "1-2-4",
+     "stake": 500,
+     "ret": 530,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 120
+      },
+      {
+       "label": "3連複 1=2=4",
+       "payout": 410
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 9,
+     "chaku": "2-1-3",
+     "stake": 500,
+     "ret": 710,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 190
+      },
+      {
+       "label": "3連複 1=2=3",
+       "payout": 520
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 10,
+     "chaku": "1-2-3",
+     "stake": 500,
+     "ret": 360,
+     "lines": [
+      {
+       "label": "3連複 1=2=3",
+       "payout": 130
+      },
+      {
+       "label": "2連複 1=2",
+       "payout": 230
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 11,
+     "chaku": "1-2-5",
+     "stake": 500,
+     "ret": 380,
+     "lines": [
+      {
+       "label": "2連複 1=2",
+       "payout": 130
+      },
+      {
+       "label": "3連複 1=2=5",
+       "payout": 250
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 12,
+     "chaku": "4-2-1",
+     "stake": 500,
+     "ret": 320,
+     "lines": [
+      {
+       "label": "3連複 1=2=4",
+       "payout": 320
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 1,
+     "chaku": "1-3-2",
+     "stake": 1000,
+     "ret": 1290,
+     "lines": [
+      {
+       "label": "3連単 1-3-2",
+       "payout": 1290
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 2,
+     "chaku": "1-2-5",
+     "stake": 1000,
+     "ret": 700,
+     "lines": [
+      {
+       "label": "3連単 1-2-5",
+       "payout": 700
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 4,
+     "chaku": "3-4-1",
+     "stake": 1000,
+     "ret": 1170,
+     "lines": [
+      {
+       "label": "3連単 3-4-1",
+       "payout": 1170
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 5,
+     "chaku": "1-2-5",
+     "stake": 1000,
+     "ret": 710,
+     "lines": [
+      {
+       "label": "3連単 1-2-5",
+       "payout": 710
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 6,
+     "chaku": "2-1-3",
+     "stake": 1000,
+     "ret": 3970,
+     "lines": [
+      {
+       "label": "3連単 2-1-3",
+       "payout": 3970
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 8,
+     "chaku": "1-4-6",
+     "stake": 1000,
+     "ret": 4000,
+     "lines": [
+      {
+       "label": "3連単 1-4-6",
+       "payout": 4000
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 9,
+     "chaku": "1-5-3",
+     "stake": 1000,
+     "ret": 4470,
+     "lines": [
+      {
+       "label": "3連単 1-5-3",
+       "payout": 4470
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 10,
+     "chaku": "1-3-5",
+     "stake": 1000,
+     "ret": 1120,
+     "lines": [
+      {
+       "label": "3連単 1-3-5",
+       "payout": 1120
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 11,
+     "chaku": "1-4-2",
+     "stake": 1000,
+     "ret": 1960,
+     "lines": [
+      {
+       "label": "3連単 1-4-2",
+       "payout": 1960
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 12,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 610,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 610
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 6,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 850,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 850
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 8,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 970,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 970
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 9,
+     "chaku": "2-1-5",
+     "stake": 1000,
+     "ret": 870,
+     "lines": [
+      {
+       "label": "3連単 2-1-5",
+       "payout": 870
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 10,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 2040,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 2040
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 11,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 870,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 870
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 12,
+     "chaku": "1-3-5",
+     "stake": 1000,
+     "ret": 1250,
+     "lines": [
+      {
+       "label": "3連単 1-3-5",
+       "payout": 1250
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 4,
+     "chaku": "1-4-3",
+     "stake": 1000,
+     "ret": 310,
+     "lines": [
+      {
+       "label": "3連単 1-4-3",
+       "payout": 310
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 6,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 350,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 350
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 7,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 880,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 880
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 8,
+     "chaku": "1-2-6",
+     "stake": 1000,
+     "ret": 460,
+     "lines": [
+      {
+       "label": "3連単 1-2-6",
+       "payout": 460
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 10,
+     "chaku": "1-4-3",
+     "stake": 1000,
+     "ret": 3800,
+     "lines": [
+      {
+       "label": "3連単 1-4-3",
+       "payout": 3800
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 11,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 520,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 520
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 5,
+     "chaku": "3-1-2",
+     "stake": 1000,
+     "ret": 3030,
+     "lines": [
+      {
+       "label": "3連単 3-1-2",
+       "payout": 3030
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 6,
+     "chaku": "1-5-6",
+     "stake": 1000,
+     "ret": 1010,
+     "lines": [
+      {
+       "label": "3連単 1-5-6",
+       "payout": 1010
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 7,
+     "chaku": "1-4-5",
+     "stake": 1000,
+     "ret": 860,
+     "lines": [
+      {
+       "label": "3連単 1-4-5",
+       "payout": 860
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 8,
+     "chaku": "1-3-6",
+     "stake": 1000,
+     "ret": 1340,
+     "lines": [
+      {
+       "label": "3連単 1-3-6",
+       "payout": 1340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 9,
+     "chaku": "4-1-2",
+     "stake": 1000,
+     "ret": 8020,
+     "lines": [
+      {
+       "label": "3連単 4-1-2",
+       "payout": 8020
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 10,
+     "chaku": "3-1-2",
+     "stake": 1000,
+     "ret": 5130,
+     "lines": [
+      {
+       "label": "3連単 3-1-2",
+       "payout": 5130
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 11,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 1210,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 1210
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 12,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 980,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 980
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 5,
+     "chaku": "1-2-5",
+     "stake": 1000,
+     "ret": 470,
+     "lines": [
+      {
+       "label": "3連単 1-2-5",
+       "payout": 470
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 6,
+     "chaku": "1-3-5",
+     "stake": 1000,
+     "ret": 1630,
+     "lines": [
+      {
+       "label": "3連単 1-3-5",
+       "payout": 1630
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 7,
+     "chaku": "1-5-6",
+     "stake": 1000,
+     "ret": 650,
+     "lines": [
+      {
+       "label": "3連単 1-5-6",
+       "payout": 650
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 10,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 570,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 570
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "びわこ",
+     "race_no": 12,
+     "chaku": "1-5-2",
+     "stake": 1000,
+     "ret": 2030,
+     "lines": [
+      {
+       "label": "3連単 1-5-2",
+       "payout": 2030
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 4,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 270,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 270
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 6,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 770,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 770
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 8,
+     "chaku": "5-1-2",
+     "stake": 1000,
+     "ret": 3110,
+     "lines": [
+      {
+       "label": "3連単 5-1-2",
+       "payout": 3110
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 9,
+     "chaku": "1-4-2",
+     "stake": 1000,
+     "ret": 1150,
+     "lines": [
+      {
+       "label": "3連単 1-4-2",
+       "payout": 1150
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "尼崎",
+     "race_no": 10,
+     "chaku": "1-4-2",
+     "stake": 1000,
+     "ret": 930,
+     "lines": [
+      {
+       "label": "3連単 1-4-2",
+       "payout": 930
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 1,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 880,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 880
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 8,
+     "chaku": "1-4-3",
+     "stake": 1000,
+     "ret": 1110,
+     "lines": [
+      {
+       "label": "3連単 1-4-3",
+       "payout": 1110
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 4,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 480,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 480
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 5,
+     "chaku": "4-1-5",
+     "stake": 1000,
+     "ret": 1030,
+     "lines": [
+      {
+       "label": "3連単 4-1-5",
+       "payout": 1030
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 9,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 440,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 440
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 10,
+     "chaku": "1-3-6",
+     "stake": 1000,
+     "ret": 1740,
+     "lines": [
+      {
+       "label": "3連単 1-3-6",
+       "payout": 1740
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "児島",
+     "race_no": 11,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 940,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 940
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 8,
+     "chaku": "2-1-4",
+     "stake": 1000,
+     "ret": 1170,
+     "lines": [
+      {
+       "label": "3連単 2-1-4",
+       "payout": 1170
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 10,
+     "chaku": "1-3-2",
+     "stake": 1000,
+     "ret": 970,
+     "lines": [
+      {
+       "label": "3連単 1-3-2",
+       "payout": 970
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 12,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 630,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 630
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 1,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 370,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 370
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 2,
+     "chaku": "1-4-3",
+     "stake": 1000,
+     "ret": 760,
+     "lines": [
+      {
+       "label": "3連単 1-4-3",
+       "payout": 760
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 3,
+     "chaku": "1-4-2",
+     "stake": 1000,
+     "ret": 950,
+     "lines": [
+      {
+       "label": "3連単 1-4-2",
+       "payout": 950
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 6,
+     "chaku": "1-3-2",
+     "stake": 1000,
+     "ret": 670,
+     "lines": [
+      {
+       "label": "3連単 1-3-2",
+       "payout": 670
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 7,
+     "chaku": "1-5-2",
+     "stake": 1000,
+     "ret": 3340,
+     "lines": [
+      {
+       "label": "3連単 1-5-2",
+       "payout": 3340
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 8,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 440,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 440
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 9,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 710,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 710
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 10,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 420,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 420
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "若松",
+     "race_no": 1,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 630,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 630
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "若松",
+     "race_no": 4,
+     "chaku": "1-5-2",
+     "stake": 1000,
+     "ret": 1490,
+     "lines": [
+      {
+       "label": "3連単 1-5-2",
+       "payout": 1490
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 7,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 780,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 780
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 8,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 2380,
+     "lines": [
+      {
+       "label": "3連単 1-3-4",
+       "payout": 2380
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 10,
+     "chaku": "1-3-2",
+     "stake": 1000,
+     "ret": 1140,
+     "lines": [
+      {
+       "label": "3連単 1-3-2",
+       "payout": 1140
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 11,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 1660,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 1660
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 12,
+     "chaku": "1-4-5",
+     "stake": 1000,
+     "ret": 1680,
+     "lines": [
+      {
+       "label": "3連単 1-4-5",
+       "payout": 1680
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 7,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 1090,
+     "lines": [
+      {
+       "label": "3連単 1-2-4",
+       "payout": 1090
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 9,
+     "chaku": "2-1-3",
+     "stake": 1000,
+     "ret": 1630,
+     "lines": [
+      {
+       "label": "3連単 2-1-3",
+       "payout": 1630
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 10,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 330,
+     "lines": [
+      {
+       "label": "3連単 1-2-3",
+       "payout": 330
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 11,
+     "chaku": "1-2-5",
+     "stake": 1000,
+     "ret": 440,
+     "lines": [
+      {
+       "label": "3連単 1-2-5",
+       "payout": 440
+      }
+     ]
+    }
+   ],
+   "c": [
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 8,
+     "chaku": "5-6-1",
+     "stake": 500,
+     "ret": 3550,
+     "lines": [
+      {
+       "label": "3連単 5-6-1",
+       "payout": 3550
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 7,
+     "chaku": "2-3-4",
+     "stake": 500,
+     "ret": 29240,
+     "lines": [
+      {
+       "label": "3連単 2-3-4",
+       "payout": 29240
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 11,
+     "chaku": "4-5-2",
+     "stake": 500,
+     "ret": 4130,
+     "lines": [
+      {
+       "label": "3連単 4-5-2",
+       "payout": 4130
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 12,
+     "chaku": "4-2-1",
+     "stake": 500,
+     "ret": 21680,
+     "lines": [
+      {
+       "label": "3連単 4-2-1",
+       "payout": 21680
+      }
+     ]
+    }
+   ],
+   "ken": [
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 1,
+     "chaku": "1-3-2",
+     "stake": 1000,
+     "ret": 580,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（200円）",
+       "payout": 580,
+       "conf": 0.220803,
+       "odds": 2.9,
+       "implied": 3.3966929797149494
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 2,
+     "chaku": "1-2-5",
+     "stake": 1000,
+     "ret": 2420,
+     "lines": [
+      {
+       "label": "3連複 1=2=5（300円）",
+       "payout": 1020,
+       "conf": 0.215969,
+       "odds": 3.4,
+       "implied": 3.472720621941112
+      },
+      {
+       "label": "3連単 1-2-5（200円）",
+       "payout": 1400,
+       "conf": 0.062091,
+       "odds": 7.0,
+       "implied": 12.07904527226168
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 3,
+     "chaku": "4-2-6",
+     "stake": 1000,
+     "ret": 470,
+     "lines": [
+      {
+       "label": "3連複 2=4=6（100円）",
+       "payout": 470,
+       "conf": 0.058395,
+       "odds": 4.7,
+       "implied": 12.843565373747753
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 4,
+     "chaku": "3-4-1",
+     "stake": 1000,
+     "ret": 510,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（300円）",
+       "payout": 510,
+       "conf": 0.353748,
+       "odds": 1.7,
+       "implied": 2.1201533294887884
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 5,
+     "chaku": "1-2-5",
+     "stake": 1000,
+     "ret": 1310,
+     "lines": [
+      {
+       "label": "3連複 1=2=5（200円）",
+       "payout": 600,
+       "conf": 0.241886,
+       "odds": 3.0,
+       "implied": 3.100634183044906
+      },
+      {
+       "label": "3連単 1-2-5（100円）",
+       "payout": 710,
+       "conf": 0.061403,
+       "odds": 7.1,
+       "implied": 12.214386919205902
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "戸田",
+     "race_no": 8,
+     "chaku": "1-4-6",
+     "stake": 1000,
+     "ret": 6180,
+     "lines": [
+      {
+       "label": "3連複 1=4=6（200円）",
+       "payout": 2180,
+       "conf": 0.106906,
+       "odds": 10.9,
+       "implied": 7.015508951789422
+      },
+      {
+       "label": "3連単 1-4-6（100円）",
+       "payout": 4000,
+       "conf": 0.022031,
+       "odds": 40.0,
+       "implied": 34.04293949434887
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 6,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 2600,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（300円）",
+       "payout": 900,
+       "conf": 0.185525,
+       "odds": 3.0,
+       "implied": 4.042581862282711
+      },
+      {
+       "label": "3連単 1-2-3（200円）",
+       "payout": 1700,
+       "conf": 0.051825,
+       "odds": 8.5,
+       "implied": 14.47178002894356
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 8,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 2810,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（300円）",
+       "payout": 870,
+       "conf": 0.273098,
+       "odds": 2.9,
+       "implied": 2.7462669078499293
+      },
+      {
+       "label": "3連単 1-3-4（200円）",
+       "payout": 1940,
+       "conf": 0.060855,
+       "odds": 9.7,
+       "implied": 12.324377618930244
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "浜名湖",
+     "race_no": 9,
+     "chaku": "2-1-5",
+     "stake": 1000,
+     "ret": 720,
+     "lines": [
+      {
+       "label": "3連複 1=2=5（200円）",
+       "payout": 720,
+       "conf": 0.211456,
+       "odds": 3.6,
+       "implied": 3.5468371670702177
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 7,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 2600,
+     "lines": [
+      {
+       "label": "3連複 1=2=4（300円）",
+       "payout": 840,
+       "conf": 0.200202,
+       "odds": 2.8,
+       "implied": 3.74621632151527
+      },
+      {
+       "label": "3連単 1-2-4（200円）",
+       "payout": 1760,
+       "conf": 0.046644,
+       "odds": 8.8,
+       "implied": 16.079238487265243
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 8,
+     "chaku": "1-2-6",
+     "stake": 1000,
+     "ret": 1880,
+     "lines": [
+      {
+       "label": "3連複 1=2=6（300円）",
+       "payout": 960,
+       "conf": 0.236619,
+       "odds": 3.2,
+       "implied": 3.169652479302169
+      },
+      {
+       "label": "3連単 1-2-6（200円）",
+       "payout": 920,
+       "conf": 0.068878,
+       "odds": 4.6,
+       "implied": 10.888817909927699
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "常滑",
+     "race_no": 9,
+     "chaku": "3-1-4",
+     "stake": 1000,
+     "ret": 2830,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（100円）",
+       "payout": 2830,
+       "conf": 0.090207,
+       "odds": 28.3,
+       "implied": 8.314210648841
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "津",
+     "race_no": 7,
+     "chaku": "1-4-5",
+     "stake": 1000,
+     "ret": 2650,
+     "lines": [
+      {
+       "label": "3連複 1=4=5（300円）",
+       "payout": 930,
+       "conf": 0.245568,
+       "odds": 3.1,
+       "implied": 3.054143862392494
+      },
+      {
+       "label": "3連単 1-4-5（200円）",
+       "payout": 1720,
+       "conf": 0.064477,
+       "odds": 8.6,
+       "implied": 11.632054841261224
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "丸亀",
+     "race_no": 7,
+     "chaku": "5-4-1",
+     "stake": 1000,
+     "ret": 840,
+     "lines": [
+      {
+       "label": "3連複 1=4=5（200円）",
+       "payout": 840,
+       "conf": 0.189739,
+       "odds": 4.2,
+       "implied": 3.952798317689036
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 8,
+     "chaku": "2-1-4",
+     "stake": 1000,
+     "ret": 480,
+     "lines": [
+      {
+       "label": "3連複 1=2=4（200円）",
+       "payout": 480,
+       "conf": 0.193911,
+       "odds": 2.4,
+       "implied": 3.8677537633244117
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "徳山",
+     "race_no": 10,
+     "chaku": "1-3-2",
+     "stake": 1000,
+     "ret": 2900,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（300円）",
+       "payout": 960,
+       "conf": 0.236443,
+       "odds": 3.2,
+       "implied": 3.172011859095004
+      },
+      {
+       "label": "3連単 1-3-2（200円）",
+       "payout": 1940,
+       "conf": 0.063683,
+       "odds": 9.7,
+       "implied": 11.777083366047453
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "下関",
+     "race_no": 2,
+     "chaku": "1-4-3",
+     "stake": 1000,
+     "ret": 2240,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（300円）",
+       "payout": 720,
+       "conf": 0.229531,
+       "odds": 2.4,
+       "implied": 3.267532490164727
+      },
+      {
+       "label": "3連単 1-4-3（200円）",
+       "payout": 1520,
+       "conf": 0.062101,
+       "odds": 7.6,
+       "implied": 12.077100207726122
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "若松",
+     "race_no": 1,
+     "chaku": "1-2-3",
+     "stake": 1000,
+     "ret": 2220,
+     "lines": [
+      {
+       "label": "3連複 1=2=3（300円）",
+       "payout": 960,
+       "conf": 0.250374,
+       "odds": 3.2,
+       "implied": 2.9955187040187883
+      },
+      {
+       "label": "3連単 1-2-3（200円）",
+       "payout": 1260,
+       "conf": 0.071565,
+       "odds": 6.3,
+       "implied": 10.479983232026829
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "芦屋",
+     "race_no": 7,
+     "chaku": "1-3-4",
+     "stake": 1000,
+     "ret": 2760,
+     "lines": [
+      {
+       "label": "3連複 1=3=4（300円）",
+       "payout": 1200,
+       "conf": 0.279933,
+       "odds": 4.0,
+       "implied": 2.679212525854401
+      },
+      {
+       "label": "3連単 1-3-4（200円）",
+       "payout": 1560,
+       "conf": 0.076779,
+       "odds": 7.8,
+       "implied": 9.768296018442543
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "venue": "唐津",
+     "race_no": 7,
+     "chaku": "1-2-4",
+     "stake": 1000,
+     "ret": 3410,
+     "lines": [
+      {
+       "label": "3連複 1=2=4（300円）",
+       "payout": 1230,
+       "conf": 0.184394,
+       "odds": 4.1,
+       "implied": 4.06737746347495
+      },
+      {
+       "label": "3連単 1-2-4（200円）",
+       "payout": 2180,
+       "conf": 0.047209,
+       "odds": 10.9,
+       "implied": 15.886801245525218
+      }
+     ]
+    }
+   ],
+   "ken_hon": [],
+   "ken_konsen": [],
+   "ken_jissai": [],
+   "ken_extra": [],
+   "ken_jun": [
+    {
+     "date": "2026-12-23",
+     "venue": "桐生",
+     "race_no": 3,
+     "chaku": "4-2-6",
+     "stake": 1000,
+     "ret": 470,
+     "lines": [
+      {
+       "label": "3連複 2=4=6（100円）",
+       "payout": 470,
+       "conf": 0.058395,
+       "odds": 4.7,
+       "implied": 12.843565373747753
+      }
+     ]
+    }
+   ]
+  },
+  "gaps": [
+   {
+    "venue": "桐生",
+    "race_no": 9,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 4,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "戸田",
+    "race_no": 6,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "浜名湖",
+    "race_no": 3,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "常滑",
+    "race_no": 5,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   },
+   {
+    "venue": "児島",
+    "race_no": 7,
+    "reason": "購入記録なし(紙上)",
+    "stake": 1000,
+    "ret": 0
+   }
+  ],
+  "late": {
+   "published_at": "2026-12-23 11:26:42",
+   "races": 34,
+   "recommended": [
+    {
+     "venue": "戸田",
+     "race_no": 1,
+     "shobusho": "本命",
+     "stake": 1000,
+     "ret": 0
+    },
+    {
+     "venue": "浜名湖",
+     "race_no": 2,
+     "shobusho": "本命",
+     "stake": 1000,
+     "ret": 330
+    },
+    {
+     "venue": "常滑",
+     "race_no": 3,
+     "shobusho": "本命",
+     "stake": 1000,
+     "ret": 0
+    }
+   ]
+  }
  }
 ]
