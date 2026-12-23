@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-23 若松 買い目予想</title>
+<style>
+  body { font-family: sans-serif; margin: 0; padding: 8px; background: #f6f8fa; }
+  h1 { font-size: 1.15rem; margin: 8px 4px; }
+  .nav { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 10px; }
+  .nav a { text-decoration: none; font-size: .82rem; padding: 5px 10px; border-radius: 14px;
+           background: #fff; color: #0969da; border: 1px solid #d0d7de; }
+  .nav a.active { background: #0969da; color: #fff; border-color: #0969da; }
+  .note { font-size: .75rem; color: #57606a; margin: 0 4px 12px; }
+  .card { background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 12px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .rno { font-size: 1.3rem; font-weight: bold; }
+  .deadline { color: #57606a; font-size: .85rem; }
+  .conf { margin-left: auto; color: #fff; font-size: .75rem; padding: 3px 10px;
+          border-radius: 12px; }
+  .sho { font-size: .75rem; padding: 3px 10px; border-radius: 12px; color: #fff; font-weight: bold; }
+  .sho.hon { background: #cf222e; }
+  .sho.kon { background: #6f42c1; }
+  .sho.att { background: #6e7781; }
+  .sho.blk { background: #8250df; border: 2px solid #fff; }
+  .sec-h { font-size: .95rem; margin: 14px 4px 8px; }
+  .venue-tag { font-size: .8rem; color: #57606a; font-weight: bold; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  td { padding: 4px 6px; border-bottom: 1px solid #eee; }
+  .lane { width: 2em; text-align: center; font-weight: bold; border-radius: 4px; }
+  .l1 { background: #fff; border: 1px solid #ccc; } .l2 { background: #222; color: #fff; }
+  .l3 { background: #d32f2f; color: #fff; } .l4 { background: #1565c0; color: #fff; }
+  .l5 { background: #fbc02d; } .l6 { background: #2e7d32; color: #fff; }
+  .prob { text-align: right; font-weight: bold; }
+  .weather { font-size: .78rem; color: #57606a; background: #f0f6ff; border-radius: 6px;
+             padding: 5px 8px; margin-bottom: 8px; }
+  .wx-note { display: block; font-size: .68rem; color: #8c959f; }
+  .summary { background: #fff8c5; border: 1px solid #d4a72c66; border-radius: 8px;
+             padding: 10px 12px; margin: 0 0 12px; font-size: .9rem; }
+  .picks { margin-top: 8px; border-radius: 8px; padding: 8px 10px; background: #f6f8fa; }
+  .picks h3 { margin: 0 0 4px; font-size: .8rem; }
+  .picks .items { font-size: .88rem; line-height: 1.8; }
+  .picks .p { color: #57606a; font-size: .75rem; }
+  .ken { margin-top: 8px; background: #d6efff; border: 1px solid #54aeff88;
+         border-radius: 8px; padding: 8px 10px; }
+  .ken h3 { margin: 0 0 6px; font-size: .85rem; }
+  .ken-table td { border: none; padding: 2px 6px; font-size: .95rem; }
+  .ken-table .src { font-size: .7rem; color: #57606a; width: 5em; }
+  .ken-table .bt { font-size: .8rem; color: #57606a; width: 4em; }
+  .ken-table .yen { text-align: right; font-weight: bold; }
+  .ken-table .cf { text-align: right; font-size: .8rem; color: #0969da; width: 3.5em; }
+  .ken-table .io { text-align: right; font-size: .8rem; color: #57606a; width: 5em; }
+  .ken-table th { font-size: .68rem; color: #8c959f; font-weight: normal; padding: 0 6px; }
+  .ken-note { font-size: .68rem; color: #57606a; margin: 6px 0 0; }
+  .rising { color: #bf5b04; font-size: .72rem; font-weight: bold; }
+  .rising-note { font-size: .68rem; color: #8c959f; margin: 4px 0 0; }
+  .tabs { display: flex; gap: 6px; margin-top: 10px; }
+  .tabbtn { font-size: .8rem; padding: 5px 12px; border-radius: 14px 14px 0 0;
+            border: 1px solid #d0d7de; border-bottom: none; background: #eef1f4;
+            color: #57606a; cursor: pointer; }
+  .tabbtn.active { background: #fff; color: #0969da; font-weight: bold;
+                   border-color: #0969da; }
+  .pane { display: none; }
+  .pane.active { display: block; }
+  .odds-view { margin-top: 6px; background: #fff8f0; border: 1px solid #bc4c0044;
+               border-radius: 8px; padding: 8px 10px; }
+  .odds-meta { font-size: .72rem; color: #bc4c00; margin: 0 0 6px; }
+  .odds-table th { font-size: .72rem; background: #fff3e8; padding: 3px 6px; }
+  .odds-table td { font-size: .88rem; padding: 3px 6px; border-bottom: 1px solid #f0e0d0; }
+  .odds-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .odds-note { font-size: .68rem; color: #8c959f; margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<h1>2026-12-23 若松 買い目予想</h1>
+<div class="nav"><a href="index.html">本日の買い目</a><a href="heiwajima.html">平和島・休</a><a href="edogawa.html">江戸川・休</a><a href="tokoname.html">常滑</a><a href="amagasaki.html">尼崎</a><a href="wakamatsu.html" class="active">若松</a><a href="stats.html">通算成績</a><a href="status.html">🔄更新チェック</a></div>
+<div class="summary">🔴本命(全場・1位勝率22.5〜30%・10件): <b>桐生9R(1号艇)、戸田1R(1号艇)、戸田4R(1号艇)、戸田5R(1号艇)、戸田6R(1号艇)、浜名湖2R(1号艇)、浜名湖3R(1号艇)、常滑3R(1号艇)、常滑5R(2号艇)、児島7R(1号艇)</b><br>購入予算 10,000円(本命1,000円のみ)</div>
+<p class="note">A/B/Cは3人の予想者の視点(購入額なし・通算成績は「通算成績」ページ)。
+水色枠の予想屋kenが実際の購入プラン(本命1,000円/超混戦2,000円)。「本命勝負所」だけ買うのが検証済みの推奨運用。
+確率はモデル予測値。購入は自己責任で。</p>
+
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">1R</span>
+      <span class="deadline">締切 17:41</span>
+      
+      <span class="conf" style="background:#9a6700">標準</span>
+    </summary>
+    <div class='weather'>予報: 風速2.8m/s(北の風) 波高目安2.8cm 気温12℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>桂林 寛</td><td>B1</td><td class='prob'>44%</td></tr><tr><td class='lane l2'>2</td><td>井上 大輔</td><td>B1</td><td class='prob'>20%</td></tr><tr><td class='lane l3'>3</td><td>加藤 啓太</td><td>B1</td><td class='prob'>13%</td></tr><tr><td class='lane l4'>4</td><td>中島 真二</td><td>B1</td><td class='prob'>8%</td></tr><tr><td class='lane l5'>5</td><td>長野 道臣</td><td>B1</td><td class='prob'>3%</td></tr><tr><td class='lane l6'>6</td><td>嶋田 有里</td><td>B1</td><td class='prob'>1%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=2<span class='p'>(29.985%)</span> / 3連複1=2=3<span class='p'>(25.037%)</span> / 2連複1=3<span class='p'>(20.364%)</span> / 3連複1=2=4<span class='p'>(17.580%)</span> / 2連複1=4<span class='p'>(13.769%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-2-3<span class='p'>(7.157%)</span> / 3連単1-3-2<span class='p'>(5.970%)</span> / 3連単1-2-4<span class='p'>(5.651%)</span> / 3連単2-1-3<span class='p'>(4.362%)</span> / 3連単1-4-2<span class='p'>(3.995%)</span> / 3連単1-3-4<span class='p'>(3.770%)</span> / 3連単1-2-5<span class='p'>(3.594%)</span> / 3連単2-1-4<span class='p'>(3.445%)</span> / 3連単1-4-3<span class='p'>(3.195%)</span> / 3連単3-1-2<span class='p'>(2.953%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単1-5-6<span class='p'>(0.483%)</span> / 3連単3-5-1<span class='p'>(0.472%)</span> / 3連単2-4-5<span class='p'>(0.460%)</span> / 3連単5-1-3<span class='p'>(0.452%)</span> / 3連単2-5-3<span class='p'>(0.451%)</span></div></div><div class='ken'><h3>予想屋ken のポートフォリオ(計1,000円)</h3><table class='ken-table'><tr><th></th><th></th><th></th><th class='yen'>金額</th><th class='cf'>自信</th><th class='io'>想定配当</th></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=2=3</td><td class='yen'>300円</td><td class='cf'>25.0%</td><td class='io'>約3倍</td></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=2=4</td><td class='yen'>200円</td><td class='cf'>17.6%</td><td class='io'>約4倍</td></tr><tr><td class='src'>山田</td><td class='bt'>3連単</td><td>1-2-3</td><td class='yen'>200円</td><td class='cf'>7.2%</td><td class='io'>約10倍</td></tr><tr><td class='src'>山田</td><td class='bt'>3連単</td><td>1-3-2</td><td class='yen'>200円</td><td class='cf'>6.0%</td><td class='io'>約13倍</td></tr><tr><td class='src'>勝万舟</td><td class='bt'>3連単</td><td>1-5-6</td><td class='yen'>100円</td><td class='cf'>0.5%</td><td class='io'>約155倍</td></tr></table><p class='ken-note'>自信=モデルが見た的中確率。想定配当=自信から逆算(オッズは見ない設計)。実際の配当は市場しだいで前後します</p></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">2R</span>
+      <span class="deadline">締切 18:08</span>
+      
+      <span class="conf" style="background:#9a6700">標準</span>
+    </summary>
+    <div class='weather'>予報: 風速2.5m/s(北の風) 波高目安2.5cm 気温11℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>坂東 満</td><td>B2</td><td class='prob'>46%</td></tr><tr><td class='lane l2'>2</td><td>寺田 空詩</td><td>B1</td><td class='prob'>25%</td></tr><tr><td class='lane l3'>3</td><td>中野 仁照</td><td>B2</td><td class='prob'>22%</td></tr><tr><td class='lane l5'>5</td><td>末永 祐輝</td><td>A1</td><td class='prob'>13%</td></tr><tr><td class='lane l4'>4</td><td>内田 壮</td><td>B1</td><td class='prob'>3%</td></tr><tr><td class='lane l6'>6</td><td>北川 敏弘</td><td>B1</td><td class='prob'>1%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>3連複1=2=3<span class='p'>(25.222%)</span> / 2連複1=2<span class='p'>(24.543%)</span> / 2連複1=3<span class='p'>(21.268%)</span> / 3連複1=2=5<span class='p'>(16.808%)</span> / 3連複1=3=5<span class='p'>(14.536%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-2-3<span class='p'>(5.933%)</span> / 3連単1-3-2<span class='p'>(5.556%)</span> / 3連単1-2-5<span class='p'>(4.610%)</span> / 3連単2-1-3<span class='p'>(4.214%)</span> / 3連単1-3-5<span class='p'>(3.987%)</span> / 3連単3-1-2<span class='p'>(3.650%)</span> / 3連単1-5-2<span class='p'>(3.584%)</span> / 3連単1-5-3<span class='p'>(3.310%)</span> / 3連単2-1-5<span class='p'>(3.275%)</span> / 3連単2-3-1<span class='p'>(3.049%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単3-2-6<span class='p'>(0.484%)</span> / 3連単2-4-3<span class='p'>(0.465%)</span> / 3連単1-6-5<span class='p'>(0.441%)</span> / 3連単5-1-6<span class='p'>(0.434%)</span> / 3連単3-5-4<span class='p'>(0.430%)</span></div></div><div class='ken'><h3>予想屋ken のポートフォリオ(計1,000円)</h3><table class='ken-table'><tr><th></th><th></th><th></th><th class='yen'>金額</th><th class='cf'>自信</th><th class='io'>想定配当</th></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=2=3</td><td class='yen'>300円</td><td class='cf'>25.2%</td><td class='io'>約3倍</td></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=2=5</td><td class='yen'>200円</td><td class='cf'>16.8%</td><td class='io'>約4倍</td></tr><tr><td class='src'>山田</td><td class='bt'>3連単</td><td>1-2-3</td><td class='yen'>200円</td><td class='cf'>5.9%</td><td class='io'>約13倍</td></tr><tr><td class='src'>山田</td><td class='bt'>3連単</td><td>1-3-2</td><td class='yen'>200円</td><td class='cf'>5.6%</td><td class='io'>約13倍</td></tr><tr><td class='src'>勝万舟</td><td class='bt'>3連単</td><td>3-2-6</td><td class='yen'>100円</td><td class='cf'>0.5%</td><td class='io'>約155倍</td></tr></table><p class='ken-note'>自信=モデルが見た的中確率。想定配当=自信から逆算(オッズは見ない設計)。実際の配当は市場しだいで前後します</p></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">3R</span>
+      <span class="deadline">締切 18:34</span>
+      
+      <span class="conf" style="background:#cf222e">荒れ注意</span>
+    </summary>
+    <div class='weather'>予報: 風速2.5m/s(北の風) 波高目安2.5cm 気温11℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>横田 茂</td><td>B1</td><td class='prob'>33%</td></tr><tr><td class='lane l3'>3</td><td>山田 佑樹</td><td>B1</td><td class='prob'>17%</td></tr><tr><td class='lane l6'>6</td><td>柳生 泰二</td><td>A1</td><td class='prob'>17%</td></tr><tr><td class='lane l2'>2</td><td>岡瀬 正人</td><td>A2</td><td class='prob'>9%</td></tr><tr><td class='lane l5'>5</td><td>鳥飼 眞</td><td>A2</td><td class='prob'>6%</td></tr><tr><td class='lane l4'>4</td><td>佐藤 駿介</td><td>B1</td><td class='prob'>5%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=3<span class='p'>(18.488%)</span> / 2連複1=6<span class='p'>(18.136%)</span> / 3連複1=3=6<span class='p'>(16.905%)</span> / 2連複1=2<span class='p'>(10.898%)</span> / 3連複1=2=3<span class='p'>(10.549%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-3-6<span class='p'>(3.789%)</span> / 3連単1-6-3<span class='p'>(3.758%)</span> / 3連単1-3-2<span class='p'>(2.822%)</span> / 3連単1-6-2<span class='p'>(2.770%)</span> / 3連単3-1-6<span class='p'>(2.669%)</span> / 3連単6-1-3<span class='p'>(2.621%)</span> / 3連単1-2-3<span class='p'>(2.285%)</span> / 3連単1-2-6<span class='p'>(2.261%)</span> / 3連単1-3-5<span class='p'>(2.192%)</span> / 3連単1-6-5<span class='p'>(2.151%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単5-1-2<span class='p'>(0.499%)</span> / 3連単3-2-4<span class='p'>(0.482%)</span> / 3連単6-2-4<span class='p'>(0.469%)</span> / 3連単4-3-1<span class='p'>(0.453%)</span> / 3連単3-5-2<span class='p'>(0.446%)</span></div></div><div class='ken'><h3>予想屋ken のポートフォリオ(計1,000円)</h3><table class='ken-table'><tr><th></th><th></th><th></th><th class='yen'>金額</th><th class='cf'>自信</th><th class='io'>想定配当</th></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=3=6</td><td class='yen'>200円</td><td class='cf'>16.9%</td><td class='io'>約4倍</td></tr><tr><td class='src'>保険複</td><td class='bt'>3連複</td><td>2=3=6</td><td class='yen'>100円</td><td class='cf'>5.3%</td><td class='io'>約14倍</td></tr><tr><td class='src'>ドンピシャ</td><td class='bt'>3連単</td><td>1-3-6</td><td class='yen'>100円</td><td class='cf'>3.8%</td><td class='io'>約20倍</td></tr><tr><td class='src'>差され</td><td class='bt'>3連単</td><td>6-1-3</td><td class='yen'>200円</td><td class='cf'>2.6%</td><td class='io'>約29倍</td></tr><tr><td class='src'>差され</td><td class='bt'>3連単</td><td>2-1-3</td><td class='yen'>200円</td><td class='cf'>1.2%</td><td class='io'>約61倍</td></tr><tr><td class='src'>入替</td><td class='bt'>3連単</td><td>2-3-1</td><td class='yen'>200円</td><td class='cf'>1.0%</td><td class='io'>約78倍</td></tr></table><p class='ken-note'>📱入力ガイド: ①3連複 1=3=6 200円 ②3連複 3=6=2 100円 ③3連単 1-3-6 100円 ④3連単F [6,2]−1−3 各200円 ⑤3連単 2-3-1 200円(5操作)</p><p class='ken-note'>自信=モデルが見た的中確率。想定配当=自信から逆算(オッズは見ない設計)。実際の配当は市場しだいで前後します</p></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">4R</span>
+      <span class="deadline">締切 19:03</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速2.1m/s(北北西の風) 波高目安2.2cm 気温11℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>森永 淳</td><td>A1</td><td class='prob'>81%</td></tr><tr><td class='lane l3'>3</td><td>畑 竜生</td><td>A2</td><td class='prob'>20%</td></tr><tr><td class='lane l5'>5</td><td>堤 昇</td><td>B1</td><td class='prob'>11%</td></tr><tr><td class='lane l2'>2</td><td>山田 和佐</td><td>B1</td><td class='prob'>10%</td></tr><tr><td class='lane l4'>4</td><td>菊池 宏志<span class=rising> ★伸び盛り</span></td><td>B1</td><td class='prob'>7%</td></tr><tr><td class='lane l6'>6</td><td>伊藤 栞</td><td>B1</td><td class='prob'>1%</td></tr></table>
+    <p class='rising-note'>★伸び盛り=直近90日の実測2連対率が番組表を10pt超上回る選手(市場の値付けが古い可能性。表示のみ・買い目には未反映)</p>
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=3<span class='p'>(31.077%)</span> / 3連複1=3=5<span class='p'>(20.153%)</span> / 2連複1=5<span class='p'>(18.900%)</span> / 3連複1=2=3<span class='p'>(18.635%)</span> / 2連複1=2<span class='p'>(17.326%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-3-5<span class='p'>(7.243%)</span> / 3連単1-3-2<span class='p'>(6.857%)</span> / 3連単1-3-4<span class='p'>(5.839%)</span> / 3連単1-5-3<span class='p'>(5.732%)</span> / 3連単1-2-3<span class='p'>(5.227%)</span> / 3連単1-4-3<span class='p'>(4.010%)</span> / 3連単1-5-2<span class='p'>(3.998%)</span> / 3連単1-2-5<span class='p'>(3.850%)</span> / 3連単1-5-4<span class='p'>(3.404%)</span> / 3連単1-2-4<span class='p'>(3.104%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単1-6-4<span class='p'>(0.454%)</span> / 3連単3-5-2<span class='p'>(0.452%)</span> / 3連単3-2-5<span class='p'>(0.437%)</span> / 3連単5-4-1<span class='p'>(0.432%)</span> / 3連単3-5-4<span class='p'>(0.385%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">5R</span>
+      <span class="deadline">締切 19:30</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速2.1m/s(北北西の風) 波高目安2.2cm 気温11℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>西野 翔太</td><td>A1</td><td class='prob'>74%</td></tr><tr><td class='lane l2'>2</td><td>池田 雄一</td><td>A2</td><td class='prob'>26%</td></tr><tr><td class='lane l3'>3</td><td>村松 栄太</td><td>B1</td><td class='prob'>10%</td></tr><tr><td class='lane l4'>4</td><td>平田 健之佑</td><td>A2</td><td class='prob'>9%</td></tr><tr><td class='lane l5'>5</td><td>深見 亜由美</td><td>B1</td><td class='prob'>2%</td></tr><tr><td class='lane l6'>6</td><td>古園井 綾南</td><td>B2</td><td class='prob'>0%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=2<span class='p'>(41.504%)</span> / 3連複1=2=3<span class='p'>(30.088%)</span> / 3連複1=2=4<span class='p'>(27.327%)</span> / 2連複1=3<span class='p'>(19.357%)</span> / 2連複1=4<span class='p'>(17.358%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-2-3<span class='p'>(11.128%)</span> / 3連単1-2-4<span class='p'>(10.390%)</span> / 3連単1-3-2<span class='p'>(7.502%)</span> / 3連単1-4-2<span class='p'>(6.671%)</span> / 3連単2-1-3<span class='p'>(5.415%)</span> / 3連単2-1-4<span class='p'>(5.055%)</span> / 3連単1-2-5<span class='p'>(4.448%)</span> / 3連単1-3-4<span class='p'>(4.416%)</span> / 3連単1-4-3<span class='p'>(4.207%)</span> / 3連単3-1-2<span class='p'>(2.418%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単4-2-3<span class='p'>(0.456%)</span> / 3連単3-4-2<span class='p'>(0.351%)</span> / 3連単4-3-2<span class='p'>(0.333%)</span> / 3連単1-6-3<span class='p'>(0.327%)</span> / 3連単2-3-5<span class='p'>(0.324%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">6R</span>
+      <span class="deadline">締切 19:56</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速2.1m/s(北北西の風) 波高目安2.2cm 気温11℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>妹尾 忠幸</td><td>A2</td><td class='prob'>73%</td></tr><tr><td class='lane l5'>5</td><td>水摩 敦</td><td>A2</td><td class='prob'>10%</td></tr><tr><td class='lane l4'>4</td><td>三川 昂暁</td><td>A2</td><td class='prob'>8%</td></tr><tr><td class='lane l3'>3</td><td>木山 和幸</td><td>B1</td><td class='prob'>8%</td></tr><tr><td class='lane l2'>2</td><td>井川 大作</td><td>B1</td><td class='prob'>5%</td></tr><tr><td class='lane l6'>6</td><td>吉川 颯汰</td><td>B2</td><td class='prob'>0%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=5<span class='p'>(27.092%)</span> / 2連複1=4<span class='p'>(23.065%)</span> / 2連複1=3<span class='p'>(21.841%)</span> / 3連複1=4=5<span class='p'>(19.383%)</span> / 3連複1=3=5<span class='p'>(18.418%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-5-4<span class='p'>(7.258%)</span> / 3連単1-5-3<span class='p'>(7.009%)</span> / 3連単1-4-5<span class='p'>(6.717%)</span> / 3連単1-3-5<span class='p'>(6.325%)</span> / 3連単1-4-3<span class='p'>(5.856%)</span> / 3連単1-3-4<span class='p'>(5.710%)</span> / 3連単1-5-2<span class='p'>(5.506%)</span> / 3連単1-4-2<span class='p'>(4.600%)</span> / 3連単1-3-2<span class='p'>(4.331%)</span> / 3連単1-2-5<span class='p'>(4.223%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単1-6-5<span class='p'>(0.453%)</span> / 3連単1-6-4<span class='p'>(0.409%)</span> / 3連単4-2-1<span class='p'>(0.403%)</span> / 3連単1-6-3<span class='p'>(0.395%)</span> / 3連単2-5-1<span class='p'>(0.386%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">7R</span>
+      <span class="deadline">締切 20:25</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速1.7m/s(北北西の風) 波高目安1.7cm 気温11℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>井内 将太郎</td><td>A1</td><td class='prob'>75%</td></tr><tr><td class='lane l4'>4</td><td>峰重 力也</td><td>A2</td><td class='prob'>15%</td></tr><tr><td class='lane l5'>5</td><td>桂林 寛</td><td>B1</td><td class='prob'>5%</td></tr><tr><td class='lane l2'>2</td><td>森 陽多</td><td>B1</td><td class='prob'>5%</td></tr><tr><td class='lane l3'>3</td><td>北川 敏弘</td><td>B1</td><td class='prob'>4%</td></tr><tr><td class='lane l6'>6</td><td>松田 真実</td><td>B1</td><td class='prob'>1%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=4<span class='p'>(37.801%)</span> / 3連複1=4=5<span class='p'>(19.792%)</span> / 3連複1=2=4<span class='p'>(18.825%)</span> / 3連複1=3=4<span class='p'>(17.266%)</span> / 2連複1=5<span class='p'>(16.527%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-4-5<span class='p'>(8.473%)</span> / 3連単1-4-2<span class='p'>(8.161%)</span> / 3連単1-4-3<span class='p'>(7.642%)</span> / 3連単1-5-4<span class='p'>(5.686%)</span> / 3連単1-2-4<span class='p'>(5.346%)</span> / 3連単1-3-4<span class='p'>(4.804%)</span> / 3連単1-4-6<span class='p'>(3.986%)</span> / 3連単1-5-2<span class='p'>(3.236%)</span> / 3連単1-2-5<span class='p'>(3.159%)</span> / 3連単1-5-3<span class='p'>(3.031%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単3-4-1<span class='p'>(0.474%)</span> / 3連単5-1-6<span class='p'>(0.350%)</span> / 3連単2-1-6<span class='p'>(0.320%)</span> / 3連単4-6-1<span class='p'>(0.293%)</span> / 3連単3-1-6<span class='p'>(0.274%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">8R</span>
+      <span class="deadline">締切 21:00</span>
+      
+      <span class="conf" style="background:#9a6700">標準</span>
+    </summary>
+    <div class='weather'>予報: 風速1.2m/s(北東の風) 波高目安1.2cm 気温10℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>広次 修</td><td>A2</td><td class='prob'>49%</td></tr><tr><td class='lane l3'>3</td><td>溝口 海義也</td><td>A1</td><td class='prob'>26%</td></tr><tr><td class='lane l2'>2</td><td>山本 梨菜</td><td>A2</td><td class='prob'>16%</td></tr><tr><td class='lane l4'>4</td><td>加藤 啓太</td><td>B1</td><td class='prob'>5%</td></tr><tr><td class='lane l5'>5</td><td>坂東 満</td><td>B2</td><td class='prob'>3%</td></tr><tr><td class='lane l6'>6</td><td>福嶋 智之</td><td>B1</td><td class='prob'>1%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=3<span class='p'>(35.368%)</span> / 3連複1=2=3<span class='p'>(34.967%)</span> / 2連複1=2<span class='p'>(22.988%)</span> / 3連複1=3=4<span class='p'>(14.214%)</span> / 2連複2=3<span class='p'>(11.776%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-3-2<span class='p'>(9.625%)</span> / 3連単1-2-3<span class='p'>(7.760%)</span> / 3連単3-1-2<span class='p'>(6.497%)</span> / 3連単1-3-4<span class='p'>(5.127%)</span> / 3連単2-1-3<span class='p'>(4.112%)</span> / 3連単1-3-5<span class='p'>(4.034%)</span> / 3連単3-2-1<span class='p'>(3.907%)</span> / 3連単3-1-4<span class='p'>(3.461%)</span> / 3連単1-2-4<span class='p'>(3.242%)</span> / 3連単2-3-1<span class='p'>(3.067%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単2-5-1<span class='p'>(0.500%)</span> / 3連単4-2-1<span class='p'>(0.436%)</span> / 3連単2-3-6<span class='p'>(0.428%)</span> / 3連単3-6-1<span class='p'>(0.426%)</span> / 3連単5-1-2<span class='p'>(0.395%)</span></div></div><div class='ken'><h3>予想屋ken のポートフォリオ(計1,000円)</h3><table class='ken-table'><tr><th></th><th></th><th></th><th class='yen'>金額</th><th class='cf'>自信</th><th class='io'>想定配当</th></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=2=3</td><td class='yen'>300円</td><td class='cf'>35.0%</td><td class='io'>約2倍</td></tr><tr><td class='src'>本線</td><td class='bt'>3連複</td><td>1=3=4</td><td class='yen'>200円</td><td class='cf'>14.2%</td><td class='io'>約5倍</td></tr><tr><td class='src'>山田</td><td class='bt'>3連単</td><td>1-3-2</td><td class='yen'>200円</td><td class='cf'>9.6%</td><td class='io'>約8倍</td></tr><tr><td class='src'>山田</td><td class='bt'>3連単</td><td>1-2-3</td><td class='yen'>200円</td><td class='cf'>7.8%</td><td class='io'>約10倍</td></tr><tr><td class='src'>勝万舟</td><td class='bt'>3連単</td><td>2-5-1</td><td class='yen'>100円</td><td class='cf'>0.5%</td><td class='io'>約150倍</td></tr></table><p class='ken-note'>自信=モデルが見た的中確率。想定配当=自信から逆算(オッズは見ない設計)。実際の配当は市場しだいで前後します</p></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">9R</span>
+      <span class="deadline">締切 21:27</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速1.2m/s(北東の風) 波高目安1.2cm 気温10℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>中野 仁照</td><td>B2</td><td class='prob'>56%</td></tr><tr><td class='lane l2'>2</td><td>森永 淳</td><td>A1</td><td class='prob'>39%</td></tr><tr><td class='lane l3'>3</td><td>末永 祐輝</td><td>A1</td><td class='prob'>17%</td></tr><tr><td class='lane l4'>4</td><td>鳥飼 眞</td><td>A2</td><td class='prob'>7%</td></tr><tr><td class='lane l5'>5</td><td>井上 大輔</td><td>B1</td><td class='prob'>2%</td></tr><tr><td class='lane l6'>6</td><td>岡瀬 正人</td><td>A2</td><td class='prob'>1%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=2<span class='p'>(39.713%)</span> / 3連複1=2=3<span class='p'>(35.773%)</span> / 2連複1=3<span class='p'>(18.922%)</span> / 3連複1=2=4<span class='p'>(18.820%)</span> / 2連複2=3<span class='p'>(12.621%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-2-3<span class='p'>(9.971%)</span> / 3連単2-1-3<span class='p'>(7.846%)</span> / 3連単1-3-2<span class='p'>(6.876%)</span> / 3連単1-2-4<span class='p'>(6.334%)</span> / 3連単2-1-4<span class='p'>(4.984%)</span> / 3連単2-3-1<span class='p'>(4.536%)</span> / 3連単3-1-2<span class='p'>(3.560%)</span> / 3連単1-2-5<span class='p'>(3.479%)</span> / 3連単1-4-2<span class='p'>(3.215%)</span> / 3連単3-2-1<span class='p'>(2.984%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単1-6-3<span class='p'>(0.497%)</span> / 3連単4-3-1<span class='p'>(0.479%)</span> / 3連単2-5-3<span class='p'>(0.472%)</span> / 3連単2-4-5<span class='p'>(0.413%)</span> / 3連単3-2-6<span class='p'>(0.403%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">10R</span>
+      <span class="deadline">締切 21:53</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速1.2m/s(北東の風) 波高目安1.2cm 気温10℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>堤 昇</td><td>B1</td><td class='prob'>56%</td></tr><tr><td class='lane l3'>3</td><td>西野 翔太</td><td>A1</td><td class='prob'>14%</td></tr><tr><td class='lane l2'>2</td><td>平田 健之佑</td><td>A2</td><td class='prob'>9%</td></tr><tr><td class='lane l4'>4</td><td>畑 竜生</td><td>A2</td><td class='prob'>6%</td></tr><tr><td class='lane l5'>5</td><td>山田 佑樹</td><td>B1</td><td class='prob'>4%</td></tr><tr><td class='lane l6'>6</td><td>妹尾 忠幸</td><td>A2</td><td class='prob'>2%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=3<span class='p'>(28.962%)</span> / 2連複1=2<span class='p'>(21.363%)</span> / 3連複1=2=3<span class='p'>(20.735%)</span> / 3連複1=3=4<span class='p'>(14.197%)</span> / 2連複1=4<span class='p'>(14.029%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-3-2<span class='p'>(6.987%)</span> / 3連単1-2-3<span class='p'>(6.063%)</span> / 3連単1-3-4<span class='p'>(5.364%)</span> / 3連単1-3-5<span class='p'>(4.542%)</span> / 3連単1-4-3<span class='p'>(3.898%)</span> / 3連単1-2-4<span class='p'>(3.867%)</span> / 3連単1-3-6<span class='p'>(3.484%)</span> / 3連単1-2-5<span class='p'>(3.274%)</span> / 3連単1-4-2<span class='p'>(3.238%)</span> / 3連単1-5-3<span class='p'>(2.984%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単5-1-4<span class='p'>(0.493%)</span> / 3連単4-1-6<span class='p'>(0.472%)</span> / 3連単3-6-1<span class='p'>(0.468%)</span> / 3連単4-2-1<span class='p'>(0.465%)</span> / 3連単2-5-1<span class='p'>(0.442%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">11R</span>
+      <span class="deadline">締切 22:22</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速1.4m/s(東南東の風) 波高目安1.5cm 気温10℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>柳生 泰二</td><td>A1</td><td class='prob'>83%</td></tr><tr><td class='lane l3'>3</td><td>水摩 敦</td><td>A2</td><td class='prob'>9%</td></tr><tr><td class='lane l4'>4</td><td>寺田 空詩</td><td>B1</td><td class='prob'>7%</td></tr><tr><td class='lane l2'>2</td><td>菊池 宏志<span class=rising> ★伸び盛り</span></td><td>B1</td><td class='prob'>6%</td></tr><tr><td class='lane l5'>5</td><td>井内 将太郎</td><td>A1</td><td class='prob'>3%</td></tr><tr><td class='lane l6'>6</td><td>池田 雄一</td><td>A2</td><td class='prob'>3%</td></tr></table>
+    <p class='rising-note'>★伸び盛り=直近90日の実測2連対率が番組表を10pt超上回る選手(市場の値付けが古い可能性。表示のみ・買い目には未反映)</p>
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=3<span class='p'>(25.924%)</span> / 2連複1=4<span class='p'>(22.800%)</span> / 2連複1=2<span class='p'>(20.352%)</span> / 3連複1=3=4<span class='p'>(16.950%)</span> / 3連複1=2=3<span class='p'>(15.252%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-3-4<span class='p'>(6.596%)</span> / 3連単1-4-3<span class='p'>(6.211%)</span> / 3連単1-3-2<span class='p'>(6.126%)</span> / 3連単1-2-3<span class='p'>(5.480%)</span> / 3連単1-4-2<span class='p'>(5.310%)</span> / 3連単1-2-4<span class='p'>(5.044%)</span> / 3連単1-3-5<span class='p'>(4.150%)</span> / 3連単1-3-6<span class='p'>(3.953%)</span> / 3連単1-4-5<span class='p'>(3.597%)</span> / 3連単1-4-6<span class='p'>(3.426%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単5-1-3<span class='p'>(0.480%)</span> / 3連単2-3-1<span class='p'>(0.449%)</span> / 3連単5-1-4<span class='p'>(0.441%)</span> / 3連単6-1-3<span class='p'>(0.430%)</span> / 3連単4-2-1<span class='p'>(0.417%)</span></div></div>
+  </details>
+  <details class="card">
+    <summary class="head" style="cursor:pointer">
+      <span class="rno">12R</span>
+      <span class="deadline">締切 22:50</span>
+      
+      <span class="conf" style="background:#1a7f37">堅め</span>
+    </summary>
+    <div class='weather'>予報: 風速1.4m/s(東南東の風) 波高目安1.5cm 気温10℃<span class='wx-note'>※参考情報・予測には未使用</span></div>
+    <table><tr><td class='lane l1'>1</td><td>溝口 海義也</td><td>A1</td><td class='prob'>72%</td></tr><tr><td class='lane l3'>3</td><td>峰重 力也</td><td>A2</td><td class='prob'>9%</td></tr><tr><td class='lane l4'>4</td><td>山田 和佐</td><td>B1</td><td class='prob'>5%</td></tr><tr><td class='lane l5'>5</td><td>広次 修</td><td>A2</td><td class='prob'>5%</td></tr><tr><td class='lane l2'>2</td><td>木山 和幸</td><td>B1</td><td class='prob'>5%</td></tr><tr><td class='lane l6'>6</td><td>村松 栄太</td><td>B1</td><td class='prob'>1%</td></tr></table>
+    
+    
+    <div class='picks'><h3>A 石橋渡(堅実・2連複/3連複)</h3><div class='items'>2連複1=3<span class='p'>(29.488%)</span> / 2連複1=4<span class='p'>(19.790%)</span> / 2連複1=5<span class='p'>(18.231%)</span> / 2連複1=2<span class='p'>(17.968%)</span> / 3連複1=3=4<span class='p'>(17.209%)</span></div></div><div class='picks'><h3>B 山田三連単(のびのび3連単)</h3><div class='items'>3連単1-3-4<span class='p'>(7.072%)</span> / 3連単1-3-5<span class='p'>(6.703%)</span> / 3連単1-3-2<span class='p'>(6.639%)</span> / 3連単1-4-3<span class='p'>(5.859%)</span> / 3連単1-5-3<span class='p'>(5.357%)</span> / 3連単1-2-3<span class='p'>(5.274%)</span> / 3連単1-4-5<span class='p'>(4.294%)</span> / 3連単1-4-2<span class='p'>(4.253%)</span> / 3連単1-5-4<span class='p'>(4.142%)</span> / 3連単1-2-4<span class='p'>(4.078%)</span></div></div><div class='picks'><h3>C 勝万舟(万舟圏・発生率順)</h3><div class='items'>3連単5-3-1<span class='p'>(0.449%)</span> / 3連単2-3-1<span class='p'>(0.440%)</span> / 3連単4-1-6<span class='p'>(0.402%)</span> / 3連単5-1-6<span class='p'>(0.354%)</span> / 3連単2-1-6<span class='p'>(0.346%)</span></div></div>
+  </details>
+
+<script>
+function swTab(btn, paneId) {
+  const card = btn.closest('.card');
+  card.querySelectorAll('.tabbtn').forEach(b => b.classList.remove('active'));
+  card.querySelectorAll('.pane').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(paneId).classList.add('active');
+}
+</script>
+
+
+<script>
+(function() {
+  const pageDate = "2026-12-23";
+  const now = new Date(Date.now() + 9 * 3600 * 1000);
+  const today = now.getUTCFullYear() + "-" +
+    String(now.getUTCMonth() + 1).padStart(2, "0") + "-" +
+    String(now.getUTCDate()).padStart(2, "0");
+  if (pageDate === today) return;
+  fetch("data/picks_" + today + ".json?_=" + Date.now(), {cache: "no-store"})
+    .then(r => {
+      if (r.ok && sessionStorage.getItem("reloaded-" + today) !== "1") {
+        sessionStorage.setItem("reloaded-" + today, "1");
+        location.reload();
+        return;
+      }
+      const div = document.createElement("div");
+      div.style.cssText = "position:sticky;top:0;z-index:99;background:#fff8c5;" +
+        "border-bottom:2px solid #d4a72c;padding:10px 14px;font-size:.9rem;";
+      div.innerHTML = r.ok
+        ? "⚠️ この予想は" + pageDate + "のものです。<a href=''>タップで最新(" + today + ")に更新</a>"
+        : "⚠️ この予想は" + pageDate + "のものです。本日分は未配信 " +
+          "<a href='status.html'>🔄配信状況を確認</a>";
+      document.body.prepend(div);
+    }).catch(() => {});
+})();
+</script>
+
+</body>
+</html>
